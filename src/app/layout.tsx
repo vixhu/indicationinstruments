@@ -29,7 +29,7 @@ export default function RootLayout({
     >
       <head>
         <link href="/assets/css/indication.shared.e4311248f.min.css" rel="stylesheet" type="text/css" />
-        <link href="/assets/Favicon%20WHITE%2032X32.png" rel="shortcut icon" type="image/x-icon" />
+        <link href="/assets/indication/favicon.webp" rel="shortcut icon" type="image/x-icon" />
       </head>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
