@@ -681,21 +681,21 @@ export default function Page() {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', width: '100%' }}>
                 
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Bus" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=400&h=300&fit=crop&auto=format" data-slot="Bus" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Bus</div>
             </div>
         </div>
         
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Truck" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=400&h=300&fit=crop&auto=format" data-slot="Truck" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Truck</div>
             </div>
         </div>
         
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Three Wheeler" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1626149637281-4e227308da18?w=400&h=400&fit=crop&auto=format" data-slot="Three Wheeler" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Three Wheeler</div>
             </div>
@@ -708,31 +708,31 @@ export default function Page() {
     <div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item">
         <div className="case-studies-slider-slide_component" style={{ display: 'flex', flexDirection: 'column', gap: '2rem', padding: '2rem', background: 'var(--color--black)' }}>
             <h3 className="t-heading-3-md" style={{ textAlign: 'left', margin: 0, color: 'white' }}>Off Road</h3>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '1.5rem', width: 'calc(66.666% - 0.5rem)' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', width: '100%' }}>
                 
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Farm Tractor" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1530267981375-f0de937f5f13?w=400&h=300&fit=crop&auto=format" data-slot="Farm Tractor" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Farm Tractor</div>
             </div>
         </div>
         
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Construction" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400&h=300&fit=crop&auto=format" data-slot="Construction" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Construction</div>
             </div>
         </div>
         
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Forklift" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1697163253622-91902b24a271?w=400&h=400&fit=crop&auto=format" data-slot="Forklift" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Forklift</div>
             </div>
         </div>
         
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Marine" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=300&fit=crop&auto=format" data-slot="Marine" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Marine</div>
             </div>
@@ -748,35 +748,35 @@ export default function Page() {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', width: '100%' }}>
                 
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="EV" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=400&h=300&fit=crop&auto=format" data-slot="EV" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>EV</div>
             </div>
         </div>
         
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Hydrogen" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1487875961445-47a00398c267?w=400&h=400&fit=crop&auto=format" data-slot="Hydrogen" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Hydrogen</div>
             </div>
         </div>
         
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Aircraft" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?w=400&h=300&fit=crop&auto=format" data-slot="Aircraft" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Aircraft</div>
             </div>
         </div>
         
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Defence" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1714381634802-5951069bd792?w=400&h=400&fit=crop&auto=format" data-slot="Defence" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Defence</div>
             </div>
         </div>
         
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Lawn Mower" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1629335493470-f22db7852d39?w=400&h=400&fit=crop&auto=format" data-slot="Lawn Mower" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Lawn Mower</div>
             </div>
@@ -792,21 +792,21 @@ export default function Page() {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', width: '100%' }}>
                 
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Compressor" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1655165312002-9d781ad4046e?w=400&h=400&fit=crop&auto=format" data-slot="Compressor" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Compressor</div>
             </div>
         </div>
         
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Genset" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1509390144018-eeaf65052242?w=400&h=400&fit=crop&auto=format" data-slot="Genset" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Genset</div>
             </div>
         </div>
         
         <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="" data-slot="Welding" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&h=300&fit=crop&auto=format" data-slot="Welding" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
             <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
                 <div className="t-heading-6-rg" style={{ color: 'white' }}>Welding</div>
             </div>
