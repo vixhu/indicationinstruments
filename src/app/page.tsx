@@ -1,4 +1,6 @@
 import React from 'react';
+import { FaqSection } from "@/components/FaqSection";
+
 
 export default function Page() {
   return (
@@ -1026,136 +1028,7 @@ export default function Page() {
         </svg></div></div></div></div><div className="w-embed w-script">
             <style dangerouslySetInnerHTML={{ __html: "\n.case-studies-slider .swiper-slide {\n  transition: transform 0.6s cubic-bezier(0.42, 0, 0.2, 1), opacity 0.6s cubic-bezier(0.42, 0, 0.2, 1);\n  opacity: 0.5;\n}\n.case-studies-slider .swiper-slide-active {\n  opacity: 1;\n}\n" }} /></div></div></section>
 
-<section data-theme="light" className="faq-section" style={{ backgroundColor: "#ffffff", padding: "4rem 0" }}>
-  <div className="padding-global">
-    <div className="container-large">
-      <div className="faq_component" style={{ display: "grid", gridTemplateColumns: "1fr 1.5fr", gap: "4rem", alignItems: "start" }}>
-        
-        {/* LEFT COLUMN */}
-        <div className="faq-heading" style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
-          <div style={{ display: "inline-block", backgroundColor: "#67FCF1", padding: "0.5rem 1rem", borderRadius: "100px", alignSelf: "flex-start" }}>
-            <div className="t-label-1-rg text-weight-semibold" style={{ color: "#000" }}>STILL HAVE QUESTIONS?</div>
-          </div>
-          <div className="faq-heading-wrapper">
-            <h2 className="t-heading-2-md" style={{ color: "#111", lineHeight: "1.2" }}>Questions, answered with clarity.</h2>
-          </div>
-          <div style={{ marginTop: "1rem", display: "flex", gap: "1rem", flexWrap: "wrap" }}>
-            <a href="/lets-talk" className="btn-icon-link w-inline-block">
-              <div className="btn-icon-content is-medium is-black">
-                <div className="btn-icon-content__mask">
-                  <span data-button-anim-target="true" className="btn-icon-content__text">Talk to our team</span>
-                </div>
-                <div data-icon-size="normal" className="btn-icon-icon is-medium">
-                  <div data-button-anim-target="true" className="btn-icon-icon__bg is-medium" />
-                  <div className="btn-icon-icon__wrap">
-                    <div className="btn-icon-icon__list">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 10 8" fill="none" data-button-anim-target="true" className="btn-icon-icon__arrow">
-                        <path d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z" fill="currentColor" />
-                      </svg>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-            <a href="#" className="btn-icon-link w-inline-block">
-              <div className="btn-icon-content is-medium is-black" style={{ backgroundColor: "#25D366" }}>
-                <div className="btn-icon-content__mask">
-                  <span data-button-anim-target="true" className="btn-icon-content__text" style={{ color: "white" }}>WhatsApp</span>
-                </div>
-                <div data-icon-size="normal" className="btn-icon-icon is-medium">
-                  <div data-button-anim-target="true" className="btn-icon-icon__bg is-medium" style={{ backgroundColor: "white" }} />
-                  <div className="btn-icon-icon__wrap">
-                    <div className="btn-icon-icon__list" style={{ color: "#25D366" }}>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 24 24" fill="currentColor" data-button-anim-target="true" className="btn-icon-icon__arrow">
-                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.487-1.761-1.66-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-                      </svg>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-        
-        {/* RIGHT COLUMN */}
-        <div className="faq-content" style={{ display: "flex", flexDirection: "column", gap: "2rem" }}>
-          
-          {/* TABS */}
-          <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
-            <div className="t-label-1-rg text-weight-semibold" style={{ backgroundColor: "#111", color: "white", padding: "0.75rem 1.25rem", borderRadius: "100px", border: "1px solid #111", cursor: "pointer" }}>Products (4)</div>
-            <div className="t-label-1-rg text-weight-semibold" style={{ backgroundColor: "transparent", color: "#666", padding: "0.75rem 1.25rem", borderRadius: "100px", border: "1px solid #ddd", cursor: "pointer", transition: "0.2s" }}>Company (2)</div>
-            <div className="t-label-1-rg text-weight-semibold" style={{ backgroundColor: "transparent", color: "#666", padding: "0.75rem 1.25rem", borderRadius: "100px", border: "1px solid #ddd", cursor: "pointer", transition: "0.2s" }}>Orders &amp; Support (3)</div>
-          </div>
-          
-          {/* ACCORDION ITEMS */}
-          <div className="faq6_list-grid w-dyn-items" style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
-            
-            {/* Accordion 1 */}
-            <div role="listitem" className="faq6_list-grid w-dyn-item" style={{ backgroundColor: "#fafafa", border: "1px solid #eaeaea", borderRadius: "1rem", overflow: "hidden", transition: "box-shadow 0.2s ease" }}>
-              <div data-hover="false" data-delay={400} className="faq6_accordion w-dropdown" style={{ backgroundColor: "transparent" }}>
-                <div className="faq6_question w-dropdown-toggle" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "1.75rem 2rem", cursor: "pointer" }}>
-                  <div className="t-paragraph-1-rg is-question" style={{ fontWeight: "600", color: "#111", margin: 0 }}>What are the types of instruments offered by Indication Instruments?</div>
-                  <div className="t-heading-4-md" style={{ marginLeft: "1rem", fontWeight: "300", color: "#666" }}>+</div>
-                </div>
-                <nav style={{ width: '100%', height: 0 }} className="faq6_answer w-dropdown-list">
-                  <div style={{ padding: "0 2rem 1.75rem 2rem" }}>
-                    <p className="t-paragraph-2-rg" style={{ color: "#666", margin: 0 }}></p>
-                  </div>
-                </nav>
-              </div>
-            </div>
-
-            {/* Accordion 2 */}
-            <div role="listitem" className="faq6_list-grid w-dyn-item" style={{ backgroundColor: "#fafafa", border: "1px solid #eaeaea", borderRadius: "1rem", overflow: "hidden", transition: "box-shadow 0.2s ease" }}>
-              <div data-hover="false" data-delay={400} className="faq6_accordion w-dropdown" style={{ backgroundColor: "transparent" }}>
-                <div className="faq6_question w-dropdown-toggle" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "1.75rem 2rem", cursor: "pointer" }}>
-                  <div className="t-paragraph-1-rg is-question" style={{ fontWeight: "600", color: "#111", margin: 0 }}>Is Indication Instruments making instruments cluster for commercial vehicles?</div>
-                  <div className="t-heading-4-md" style={{ marginLeft: "1rem", fontWeight: "300", color: "#666" }}>+</div>
-                </div>
-                <nav style={{ width: '100%', height: 0 }} className="faq6_answer w-dropdown-list">
-                  <div style={{ padding: "0 2rem 1.75rem 2rem" }}>
-                    <p className="t-paragraph-2-rg" style={{ color: "#666", margin: 0 }}></p>
-                  </div>
-                </nav>
-              </div>
-            </div>
-
-            {/* Accordion 3 */}
-            <div role="listitem" className="faq6_list-grid w-dyn-item" style={{ backgroundColor: "#fafafa", border: "1px solid #eaeaea", borderRadius: "1rem", overflow: "hidden", transition: "box-shadow 0.2s ease" }}>
-              <div data-hover="false" data-delay={400} className="faq6_accordion w-dropdown" style={{ backgroundColor: "transparent" }}>
-                <div className="faq6_question w-dropdown-toggle" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "1.75rem 2rem", cursor: "pointer" }}>
-                  <div className="t-paragraph-1-rg is-question" style={{ fontWeight: "600", color: "#111", margin: 0 }}>Is Indication Instruments making customized products?</div>
-                  <div className="t-heading-4-md" style={{ marginLeft: "1rem", fontWeight: "300", color: "#666" }}>+</div>
-                </div>
-                <nav style={{ width: '100%', height: 0 }} className="faq6_answer w-dropdown-list">
-                  <div style={{ padding: "0 2rem 1.75rem 2rem" }}>
-                    <p className="t-paragraph-2-rg" style={{ color: "#666", margin: 0 }}></p>
-                  </div>
-                </nav>
-              </div>
-            </div>
-
-            {/* Accordion 4 */}
-            <div role="listitem" className="faq6_list-grid w-dyn-item" style={{ backgroundColor: "#fafafa", border: "1px solid #eaeaea", borderRadius: "1rem", overflow: "hidden", transition: "box-shadow 0.2s ease" }}>
-              <div data-hover="false" data-delay={400} className="faq6_accordion w-dropdown" style={{ backgroundColor: "transparent" }}>
-                <div className="faq6_question w-dropdown-toggle" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "1.75rem 2rem", cursor: "pointer" }}>
-                  <div className="t-paragraph-1-rg is-question" style={{ fontWeight: "600", color: "#111", margin: 0 }}>What certifications do your products hold?</div>
-                  <div className="t-heading-4-md" style={{ marginLeft: "1rem", fontWeight: "300", color: "#666" }}>+</div>
-                </div>
-                <nav style={{ width: '100%', height: 0 }} className="faq6_answer w-dropdown-list">
-                  <div style={{ padding: "0 2rem 1.75rem 2rem" }}>
-                    <p className="t-paragraph-2-rg" style={{ color: "#666", margin: 0 }}></p>
-                  </div>
-                </nav>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<FaqSection />
 
 </main><footer data-theme="light" className="footer-section"><div className="footer-top"><div id="w-node-_0a13feda-581c-2b2b-0a8e-8756bb3923ce-bb3923cc" className="footer-top-brand"><img src="/assets/indication/logo.png" alt="Indication Instruments Logo" className="navbar14_logo" style={{ maxHeight: '64px', width: 'auto', objectFit: 'contain', backgroundColor: 'white', padding: '6px', borderRadius: '6px' }} /><div className="t-heading-5-md">Engineering the Intelligence <br />Behind Every Journey.</div><div className="footer-contact-details" style={{ marginTop: '2rem', display: 'flex', flexDirection: 'column', gap: '12px' }}><a href="tel:+911294195300" style={{ backgroundColor: '#111', padding: '12px 16px', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.1)', color: 'rgba(255,255,255,0.7)', textDecoration: 'none', display: 'inline-block', width: 'fit-content', fontSize: '14px' }}>+91 129 4195300</a><a href="mailto:contact@indicationinstruments.com" style={{ backgroundColor: '#111', padding: '12px 16px', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.1)', color: 'rgba(255,255,255,0.7)', textDecoration: 'none', display: 'inline-block', width: 'fit-content', fontSize: '14px' }}>contact@indicationinstruments.com</a><a href="https://maps.google.com/?q=Plot+No.+19,+Sector+6,+Faridabad+121006,+Haryana+India" target="_blank" style={{ backgroundColor: '#111', padding: '12px 16px', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.1)', color: 'rgba(255,255,255,0.7)', textDecoration: 'none', display: 'inline-block', width: 'fit-content', fontSize: '14px' }}>Plot No. 19, Sector 6, Faridabad 121006, Haryana · India</a></div></div><div id="w-node-_0a13feda-581c-2b2b-0a8e-8756bb3923d4-bb3923cc" className="footer-top-navigation"><div className="footer-top-navigation-column"><a href="#" className="btn-icon-link w-inline-block"><div className="btn-icon-content _w-auto is-footer"><div className="btn-icon-content__mask"><span data-button-anim-target className="btn-icon-content__text lowercase">Digital Displays</span></div><div data-button-anim-target className="btn-icon-content__bg _w-full is-footer" /></div></a><a href="#" className="btn-icon-link w-inline-block"><div className="btn-icon-content _w-auto is-footer"><div className="btn-icon-content__mask"><span data-button-anim-target className="btn-icon-content__text lowercase">Instrument Clusters</span></div><div data-button-anim-target className="btn-icon-content__bg _w-full is-footer" /></div></a><a href="#" className="btn-icon-link w-inline-block"><div className="btn-icon-content _w-auto is-footer"><div className="btn-icon-content__mask"><span data-button-anim-target className="btn-icon-content__text lowercase">Gauges</span></div><div data-button-anim-target className="btn-icon-content__bg _w-full is-footer" /></div></a><a href="#" className="btn-icon-link w-inline-block"><div className="btn-icon-content _w-auto is-footer"><div className="btn-icon-content__mask"><span data-button-anim-target className="btn-icon-content__text lowercase">Sensors & Switches</span></div><div data-button-anim-target className="btn-icon-content__bg _w-full is-footer" /></div></a></div><div className="footer-top-navigation-column"><a href="#" className="btn-icon-link w-inline-block"><div className="btn-icon-content _w-auto is-footer"><div className="btn-icon-content__mask"><span data-button-anim-target className="btn-icon-content__text lowercase">Company Profile</span></div><div data-button-anim-target className="btn-icon-content__bg _w-full is-footer" /></div></a><a href="#" className="btn-icon-link w-inline-block"><div className="btn-icon-content _w-auto is-footer"><div className="btn-icon-content__mask"><span data-button-anim-target className="btn-icon-content__text lowercase">Blog</span></div><div data-button-anim-target className="btn-icon-content__bg _w-full is-footer" /></div></a><a href="#" className="btn-icon-link w-inline-block"><div className="btn-icon-content _w-auto is-footer"><div className="btn-icon-content__mask"><span data-button-anim-target className="btn-icon-content__text lowercase">Market</span></div><div data-button-anim-target className="btn-icon-content__bg _w-full is-footer" /></div></a><a href="#" className="btn-icon-link w-inline-block"><div className="btn-icon-content _w-auto is-footer"><div className="btn-icon-content__mask"><span data-button-anim-target className="btn-icon-content__text lowercase">Technology</span></div><div data-button-anim-target className="btn-icon-content__bg _w-full is-footer" /></div></a><a href="#" className="btn-icon-link w-inline-block"><div className="btn-icon-content _w-auto is-footer"><div className="btn-icon-content__mask"><span data-button-anim-target className="btn-icon-content__text lowercase">Career</span></div><div data-button-anim-target className="btn-icon-content__bg _w-full is-footer" /></div></a></div><div id="w-node-_0a13feda-581c-2b2b-0a8e-8756bb3923ef-bb3923cc" className="footer-top-navigation-column span-2"><a href="../lets-talk" className="btn-icon-link _w-full w-inline-block"><div className="btn-icon-content"><div className="btn-icon-content__mask"><span data-button-anim-target className="btn-icon-content__text">Talk to our Team</span></div><div data-icon-size="normal" className="btn-icon-icon"><div data-button-anim-target className="btn-icon-icon__bg" /><div className="btn-icon-icon__wrap"><div className="btn-icon-icon__list"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 10 8" fill="none" data-button-anim-target className="btn-icon-icon__arrow"><path d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z" fill="currentColor" /></svg><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 10 8" fill="none" data-button-anim-target className="btn-icon-icon__arrow"><path d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z" fill="currentColor" /></svg><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 10 8" fill="none" data-button-anim-target className="btn-icon-icon__arrow"><path d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z" fill="currentColor" /></svg></div></div></div><div data-button-anim-target className="btn-icon-content__bg" /></div></a></div></div><div id="w-node-_0a13feda-581c-2b2b-0a8e-8756bb392400-bb3923cc" className="footer-top-newsletter"><div className="form-block w-form"><form id="email-form" name="email-form" data-name="Email Form" method="get" className="newsletter-form" data-wf-page-id="690345facff0cc74e96f02ac" data-wf-element-id="0a13feda-581c-2b2b-0a8e-8756bb392404" data-turnstile-sitekey="0x4AAAAAAAQTptj2So4dx43e"><input className="newsletter-form-input w-input" maxLength={256} name="email" data-name="Email" placeholder="Your work email" type="email" id="email" required /><div className="newsletter-form-button-wrapper"><input type="submit" data-wait="Please wait..." aria-label="Newsletter" className="newsletter-form-button w-button" defaultValue="" /><button data-w-id="7aebad65-dc75-a2d7-24ef-6c2875ff7861" aria-label="Newsletter" className="button-block-13 newsletter-button"><div className="button-icon-wrap-13"><div className="button-text-13-icon w-embed"><svg width={9} height={6} viewBox="0 0 9 6" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M7.00915 3.38784L0 3.38784L0 1.94549L7.00915 1.94549L5.50853 0L6.96177 0L8.88889 2.41509V2.91824L6.96177 5.33333H5.50853L7.00915 3.38784Z" fill="#0C0C0C" />
