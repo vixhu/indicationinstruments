@@ -674,32 +674,62 @@ export default function Page() {
     </div>
 </div>
 </div>
-</div></div></section><section data-theme="dark" className="case-studies-section"><div className="case-studies_component"><div className="padding-global"><div className="container-large"><div className="case-studies-heading-grid"><div className="case-studies-heading"><h2 className="t-heading-3-md">Four markets, seventeen vehicle classes, one set of standards.</h2></div><div className="case-studies-content"></div></div></div></div><div className="case-studies-slider-wrapper"><div className="case-studies-slider swiper w-dyn-list"><div role="list" className="case-studies-slider-wrapper swiper-wrapper w-dyn-items">
+</div></div></section><section data-theme="dark" className="case-studies-section"><div className="case-studies_component" style={{ padding: "4rem 0" }}><div className="padding-global"><div className="container-large"><div className="case-studies-heading-grid"><div className="case-studies-heading"><h2 className="t-heading-3-md">Four markets, seventeen vehicle classes, one set of standards.</h2></div></div></div></div><div className="case-studies-slider-wrapper" style={{ marginTop: "-2rem" }}><div className="case-studies-slider swiper w-dyn-list"><div role="list" className="case-studies-slider-wrapper swiper-wrapper w-dyn-items">
     <div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item">
         <div className="case-studies-slider-slide_component" style={{ display: 'flex', flexDirection: 'column', gap: '2rem', padding: '2rem', background: 'var(--color--black)' }}>
             <h3 className="t-heading-3-md" style={{ textAlign: 'left', margin: 0, color: 'white' }}>Automotive</h3>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', width: '100%' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', width: '100%', maxWidth: '1000px', margin: '0 auto' }}>
                 
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=400&h=300&fit=crop&auto=format" data-slot="Bus" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Bus</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=400&h=300&fit=crop&auto=format" data-slot="Bus" loading="lazy" alt="Bus" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Bus</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=400&h=300&fit=crop&auto=format" data-slot="Truck" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Truck</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=400&h=300&fit=crop&auto=format" data-slot="Truck" loading="lazy" alt="Truck" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Truck</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1626149637281-4e227308da18?w=400&h=400&fit=crop&auto=format" data-slot="Three Wheeler" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Three Wheeler</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1626149637281-4e227308da18?w=400&h=400&fit=crop&auto=format" data-slot="Three Wheeler" loading="lazy" alt="Three Wheeler" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Three Wheeler</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
             </div>
         </div>
@@ -708,35 +738,75 @@ export default function Page() {
     <div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item">
         <div className="case-studies-slider-slide_component" style={{ display: 'flex', flexDirection: 'column', gap: '2rem', padding: '2rem', background: 'var(--color--black)' }}>
             <h3 className="t-heading-3-md" style={{ textAlign: 'left', margin: 0, color: 'white' }}>Off Road</h3>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', width: '100%' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', width: '100%', maxWidth: '1000px', margin: '0 auto' }}>
                 
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1530267981375-f0de937f5f13?w=400&h=300&fit=crop&auto=format" data-slot="Farm Tractor" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Farm Tractor</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1530267981375-f0de937f5f13?w=400&h=300&fit=crop&auto=format" data-slot="Farm Tractor" loading="lazy" alt="Farm Tractor" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Farm Tractor</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400&h=300&fit=crop&auto=format" data-slot="Construction" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Construction</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400&h=300&fit=crop&auto=format" data-slot="Construction" loading="lazy" alt="Construction" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Construction</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1697163253622-91902b24a271?w=400&h=400&fit=crop&auto=format" data-slot="Forklift" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Forklift</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1697163253622-91902b24a271?w=400&h=400&fit=crop&auto=format" data-slot="Forklift" loading="lazy" alt="Forklift" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Forklift</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=300&fit=crop&auto=format" data-slot="Marine" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Marine</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=300&fit=crop&auto=format" data-slot="Marine" loading="lazy" alt="Marine" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Marine</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
             </div>
         </div>
@@ -745,42 +815,92 @@ export default function Page() {
     <div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item">
         <div className="case-studies-slider-slide_component" style={{ display: 'flex', flexDirection: 'column', gap: '2rem', padding: '2rem', background: 'var(--color--black)' }}>
             <h3 className="t-heading-3-md" style={{ textAlign: 'left', margin: 0, color: 'white' }}>Speciality</h3>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', width: '100%' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', width: '100%', maxWidth: '1000px', margin: '0 auto' }}>
                 
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=400&h=300&fit=crop&auto=format" data-slot="EV" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>EV</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=400&h=300&fit=crop&auto=format" data-slot="EV" loading="lazy" alt="EV" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>EV</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1487875961445-47a00398c267?w=400&h=400&fit=crop&auto=format" data-slot="Hydrogen" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Hydrogen</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1487875961445-47a00398c267?w=400&h=400&fit=crop&auto=format" data-slot="Hydrogen" loading="lazy" alt="Hydrogen" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Hydrogen</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?w=400&h=300&fit=crop&auto=format" data-slot="Aircraft" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Aircraft</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?w=400&h=300&fit=crop&auto=format" data-slot="Aircraft" loading="lazy" alt="Aircraft" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Aircraft</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1714381634802-5951069bd792?w=400&h=400&fit=crop&auto=format" data-slot="Defence" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Defence</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1714381634802-5951069bd792?w=400&h=400&fit=crop&auto=format" data-slot="Defence" loading="lazy" alt="Defence" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Defence</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1629335493470-f22db7852d39?w=400&h=400&fit=crop&auto=format" data-slot="Lawn Mower" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Lawn Mower</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1629335493470-f22db7852d39?w=400&h=400&fit=crop&auto=format" data-slot="Lawn Mower" loading="lazy" alt="Lawn Mower" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Lawn Mower</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
             </div>
         </div>
@@ -789,28 +909,58 @@ export default function Page() {
     <div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item">
         <div className="case-studies-slider-slide_component" style={{ display: 'flex', flexDirection: 'column', gap: '2rem', padding: '2rem', background: 'var(--color--black)' }}>
             <h3 className="t-heading-3-md" style={{ textAlign: 'left', margin: 0, color: 'white' }}>Non Mobility</h3>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', width: '100%' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', width: '100%', maxWidth: '1000px', margin: '0 auto' }}>
                 
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1655165312002-9d781ad4046e?w=400&h=400&fit=crop&auto=format" data-slot="Compressor" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Compressor</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1655165312002-9d781ad4046e?w=400&h=400&fit=crop&auto=format" data-slot="Compressor" loading="lazy" alt="Compressor" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Compressor</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1509390144018-eeaf65052242?w=400&h=400&fit=crop&auto=format" data-slot="Genset" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Genset</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1509390144018-eeaf65052242?w=400&h=400&fit=crop&auto=format" data-slot="Genset" loading="lazy" alt="Genset" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Genset</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
-        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
-            <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&h=300&fit=crop&auto=format" data-slot="Welding" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
-            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
-                <div className="t-heading-6-rg" style={{ color: 'white' }}>Welding</div>
-            </div>
-        </div>
+        <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
+    <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&h=300&fit=crop&auto=format" data-slot="Welding" loading="lazy" alt="Welding" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 50%)', pointerEvents: 'none' }}></div>
+    <div style={{ position: 'absolute', bottom: '16px', left: '16px', right: '16px', zIndex: 10 }}>
+        <div className="t-heading-5-rg" style={{ color: "white" }}>Welding</div>
+    </div>
+    <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+        </svg></div></div>
+</div>
         
             </div>
         </div>
