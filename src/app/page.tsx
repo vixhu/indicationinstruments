@@ -204,27 +204,27 @@ export default function Page() {
         </svg></div></div></div><div data-reveal="true" className="the-solution-content-item-content"><h3 className="t-heading-3-md" style={{ color: "#67FCF1", marginBottom: "0.25rem" }}>40+</h3><p className="t-label-1-rg text-weight-semibold" style={{ letterSpacing: "0.05em" }}>YEARS OF J1939</p></div></div></div><div style={{ marginTop: '3rem' }}></div><div className="solution_content-item" style={{ width: "100%", backgroundColor: "transparent", overflow: "hidden" }}>
     <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)" }}>
         <div style={{ padding: "3rem 1.5rem", textAlign: "center", borderRight: "1px dashed rgba(255,255,255,0.1)", borderBottom: "1px dashed rgba(255,255,255,0.1)" }}>
-            <h3 className="t-heading-3-md" style={{ color: "#00A4EF", marginBottom: "0.5rem", fontWeight: "700" }}>1976</h3>
+            <h3 className="t-heading-3-md" style={{ color: "#67FCF1", marginBottom: "0.5rem", fontWeight: "700" }}>1976</h3>
             <p className="t-paragraph-3-rg" style={{ color: "#fff", opacity: 0.8, lineHeight: "1.4", margin: 0 }}>Founded by<br/>T.M. Lalani</p>
         </div>
         <div style={{ padding: "3rem 1.5rem", textAlign: "center", borderRight: "1px dashed rgba(255,255,255,0.1)", borderBottom: "1px dashed rgba(255,255,255,0.1)" }}>
-            <h3 className="t-heading-3-md" style={{ color: "#00A4EF", marginBottom: "0.5rem", fontWeight: "700" }}>50+</h3>
+            <h3 className="t-heading-3-md" style={{ color: "#67FCF1", marginBottom: "0.5rem", fontWeight: "700" }}>50+</h3>
             <p className="t-paragraph-3-rg" style={{ color: "#fff", opacity: 0.8, lineHeight: "1.4", margin: 0 }}>Countries<br/>served</p>
         </div>
         <div style={{ padding: "3rem 1.5rem", textAlign: "center", borderBottom: "1px dashed rgba(255,255,255,0.1)" }}>
-            <h3 className="t-heading-3-md" style={{ color: "#00A4EF", marginBottom: "0.5rem", fontWeight: "700" }}>6</h3>
+            <h3 className="t-heading-3-md" style={{ color: "#67FCF1", marginBottom: "0.5rem", fontWeight: "700" }}>6</h3>
             <p className="t-paragraph-3-rg" style={{ color: "#fff", opacity: 0.8, lineHeight: "1.4", margin: 0 }}>Continents<br/>reached</p>
         </div>
         <div style={{ padding: "3rem 1.5rem", textAlign: "center", borderRight: "1px dashed rgba(255,255,255,0.1)", borderBottom: "none" }}>
-            <h3 className="t-heading-3-md" style={{ color: "#00A4EF", marginBottom: "0.5rem", fontWeight: "700" }}>1,000+</h3>
+            <h3 className="t-heading-3-md" style={{ color: "#67FCF1", marginBottom: "0.5rem", fontWeight: "700" }}>1,000+</h3>
             <p className="t-paragraph-3-rg" style={{ color: "#fff", opacity: 0.8, lineHeight: "1.4", margin: 0 }}>Employees<br/>company-wide</p>
         </div>
         <div style={{ padding: "3rem 1.5rem", textAlign: "center", borderRight: "1px dashed rgba(255,255,255,0.1)", borderBottom: "none" }}>
-            <h3 className="t-heading-3-md" style={{ color: "#00A4EF", marginBottom: "0.5rem", fontWeight: "700" }}>10M+</h3>
+            <h3 className="t-heading-3-md" style={{ color: "#67FCF1", marginBottom: "0.5rem", fontWeight: "700" }}>10M+</h3>
             <p className="t-paragraph-3-rg" style={{ color: "#fff", opacity: 0.8, lineHeight: "1.4", margin: 0 }}>Units shipped<br/>per year</p>
         </div>
         <div style={{ padding: "3rem 1.5rem", textAlign: "center" }}>
-            <h3 className="t-heading-3-md" style={{ color: "#00A4EF", marginBottom: "0.5rem", fontWeight: "700" }}>200K</h3>
+            <h3 className="t-heading-3-md" style={{ color: "#67FCF1", marginBottom: "0.5rem", fontWeight: "700" }}>200K</h3>
             <p className="t-paragraph-3-rg" style={{ color: "#fff", opacity: 0.8, lineHeight: "1.4", margin: 0 }}>Sq ft of<br/>facilities</p>
         </div>
     </div>
@@ -469,27 +469,27 @@ export default function Page() {
         </svg></div></div></div><h3 data-reveal="true" className="t-heading-4-md" style={{ color: "#67FCF1", marginBottom: "0.25rem" }}>40+</h3><p data-reveal="true" className="t-label-1-rg text-weight-semibold" style={{ letterSpacing: "0.05em" }}>YEARS OF J1939</p></div></div><div style={{ marginTop: '2rem' }}></div><div className="solution_content-item" style={{ width: "100%", backgroundColor: "transparent", overflow: "hidden" }}>
     <div style={{ display: "grid", gridTemplateColumns: "1fr" }}>
         <div style={{ padding: "3rem 1.5rem", textAlign: "center", borderRight: "none", borderBottom: "1px dashed rgba(255,255,255,0.1)" }}>
-            <h3 className="t-heading-3-md" style={{ color: "#00A4EF", marginBottom: "0.5rem", fontWeight: "700" }}>1976</h3>
+            <h3 className="t-heading-3-md" style={{ color: "#67FCF1", marginBottom: "0.5rem", fontWeight: "700" }}>1976</h3>
             <p className="t-paragraph-3-rg" style={{ color: "#fff", opacity: 0.8, lineHeight: "1.4", margin: 0 }}>Founded by<br/>T.M. Lalani</p>
         </div>
         <div style={{ padding: "3rem 1.5rem", textAlign: "center", borderRight: "none", borderBottom: "1px dashed rgba(255,255,255,0.1)" }}>
-            <h3 className="t-heading-3-md" style={{ color: "#00A4EF", marginBottom: "0.5rem", fontWeight: "700" }}>50+</h3>
+            <h3 className="t-heading-3-md" style={{ color: "#67FCF1", marginBottom: "0.5rem", fontWeight: "700" }}>50+</h3>
             <p className="t-paragraph-3-rg" style={{ color: "#fff", opacity: 0.8, lineHeight: "1.4", margin: 0 }}>Countries<br/>served</p>
         </div>
         <div style={{ padding: "3rem 1.5rem", textAlign: "center", borderBottom: "1px dashed rgba(255,255,255,0.1)" }}>
-            <h3 className="t-heading-3-md" style={{ color: "#00A4EF", marginBottom: "0.5rem", fontWeight: "700" }}>6</h3>
+            <h3 className="t-heading-3-md" style={{ color: "#67FCF1", marginBottom: "0.5rem", fontWeight: "700" }}>6</h3>
             <p className="t-paragraph-3-rg" style={{ color: "#fff", opacity: 0.8, lineHeight: "1.4", margin: 0 }}>Continents<br/>reached</p>
         </div>
         <div style={{ padding: "3rem 1.5rem", textAlign: "center", borderRight: "none", borderBottom: "1px dashed rgba(255,255,255,0.1)" }}>
-            <h3 className="t-heading-3-md" style={{ color: "#00A4EF", marginBottom: "0.5rem", fontWeight: "700" }}>1,000+</h3>
+            <h3 className="t-heading-3-md" style={{ color: "#67FCF1", marginBottom: "0.5rem", fontWeight: "700" }}>1,000+</h3>
             <p className="t-paragraph-3-rg" style={{ color: "#fff", opacity: 0.8, lineHeight: "1.4", margin: 0 }}>Employees<br/>company-wide</p>
         </div>
         <div style={{ padding: "3rem 1.5rem", textAlign: "center", borderRight: "none", borderBottom: "1px dashed rgba(255,255,255,0.1)" }}>
-            <h3 className="t-heading-3-md" style={{ color: "#00A4EF", marginBottom: "0.5rem", fontWeight: "700" }}>10M+</h3>
+            <h3 className="t-heading-3-md" style={{ color: "#67FCF1", marginBottom: "0.5rem", fontWeight: "700" }}>10M+</h3>
             <p className="t-paragraph-3-rg" style={{ color: "#fff", opacity: 0.8, lineHeight: "1.4", margin: 0 }}>Units shipped<br/>per year</p>
         </div>
         <div style={{ padding: "3rem 1.5rem", textAlign: "center" }}>
-            <h3 className="t-heading-3-md" style={{ color: "#00A4EF", marginBottom: "0.5rem", fontWeight: "700" }}>200K</h3>
+            <h3 className="t-heading-3-md" style={{ color: "#67FCF1", marginBottom: "0.5rem", fontWeight: "700" }}>200K</h3>
             <p className="t-paragraph-3-rg" style={{ color: "#fff", opacity: 0.8, lineHeight: "1.4", margin: 0 }}>Sq ft of<br/>facilities</p>
         </div>
     </div>
