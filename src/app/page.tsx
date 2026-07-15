@@ -674,43 +674,148 @@ export default function Page() {
     </div>
 </div>
 </div>
-</div></div></section><section data-theme="light" className="case-studies-section"><div className="case-studies_component"><div className="padding-global"><div className="container-large"><div className="case-studies-heading-grid"><div className="case-studies-heading"><h2 className="t-heading-3-md">See how scientists are using Trilobio today </h2></div><div id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f35031-f0f35027" className="case-studies-content"><div className="t-paragraph-2-rg opacity-06">From calibration-free workflows to faster protocol design, data shows Trilobio consistently outperforms traditional lab automation systems. </div><div className="case-studies-button"><a href="/customers" className="btn-icon-link w-inline-block"><div className="btn-icon-content is-medium is-semi-white"><div className="btn-icon-content__mask"><span data-button-anim-target className="btn-icon-content__text">See customers</span></div><div data-icon-size="normal" className="btn-icon-icon is-medium"><div data-button-anim-target className="btn-icon-icon__bg is-medium" /><div className="btn-icon-icon__wrap"><div className="btn-icon-icon__list"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 10 8" fill="none" data-button-anim-target className="btn-icon-icon__arrow"><path d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z" fill="currentColor" /></svg><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 10 8" fill="none" data-button-anim-target className="btn-icon-icon__arrow"><path d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z" fill="currentColor" /></svg><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 10 8" fill="none" data-button-anim-target className="btn-icon-icon__arrow"><path d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z" fill="currentColor" /></svg></div></div></div><div data-button-anim-target className="btn-icon-content__bg is-semi-white" /></div></a></div></div></div></div></div><div className="case-studies-slider-wrapper"><div className="case-studies-slider swiper w-dyn-list"><div role="list" className="case-studies-slider-wrapper swiper-wrapper w-dyn-items"><div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item"><div className="case-studies-slider-slide_component"><div id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f350da-f0f35027" className="case-studies-slider-slide-left"><div className="case-studies-slider-slide-image-wrapper"><img src="https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/69089571cf9c6e184bbd7146_synthetic-biology-microorganisms-microscopy-bioresearch-automation.webp" loading="lazy" alt="" sizes="100vw" srcSet="https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/69089571cf9c6e184bbd7146_synthetic-biology-microorganisms-microscopy-bioresearch-automation-p-500.webp 500w, https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/69089571cf9c6e184bbd7146_synthetic-biology-microorganisms-microscopy-bioresearch-automation-p-800.webp 800w, https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/69089571cf9c6e184bbd7146_synthetic-biology-microorganisms-microscopy-bioresearch-automation.webp 968w" className="case-studies-slider-slide-image" /></div><div className="case-studies-slider-slide-author-wrapper"><div className="case-studies-slider-slide-author-top"><div className="case-studies-slider-slide-author-avatar-wrapper"><img src="https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/6908959e01a4948f7a2755b5_male-biotech-executive-portrait-laboratory-automation.webp" loading="lazy" alt="" className="case-studies-slider-slide-author-avatar" /></div><div className="case-studies-slider-slide-author"><div className="t-paragraph-4-md">Lorenzo DΓÇÖAmico</div><div className="t-paragraph-5-rg opacity-06">CEO @ Triton Bio</div></div></div><div className="case-studies-slider-slide-author-bottom"><div className="t-paragraph-3-rg">ΓÇ£The Trilobot is far more capable than the competition and has the potential to offer true walk-away automation.ΓÇ¥</div></div></div></div><div id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f350e6-f0f35027" className="case-studies-slider-slide-right"><div className="case-studies-slider-slide-right-top"><div className="case-studies-slider-slide-right-top-caption"><div className="t-label-1-rg opacity-06">Use case:</div></div><div className="case-studies-slider-slide-right-top-text"><div className="icon-embed-custom w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-          <circle cx={2} cy={2} r={2} fill="currentColor" />
-        </svg></div><div className="t-label-1-rg">Microbiology</div></div></div><div className="case-studies-slider-slide-right-center"><div className="t-paragraph-2-rg">Triton Bio needs to scale up their bioprospecting with a scalable, cost-effective platform to automate manual processes</div></div><div className="case-studies-slider-slide-right-results"><div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
-        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
-        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
-        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
-        </svg></div></div><div className="case-studies-slider-slide-right-top-text"><div className="icon-embed-custom w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-          <circle cx={2} cy={2} r={2} fill="currentColor" />
-        </svg></div><div className="t-label-1-rg">Results</div></div><div className="case-studies-slider-slide-right-results-items"><div className="case-studies-slider-slide-right-results-item"><div className="the-solution-content-item-number is-blue"><div className="t-label-1-rg text-weight-semibold">01</div></div><div className="t-paragraph-2-rg">Reduced manual research time by 25%.</div></div><div className="case-studies-slider-slide-right-results-item"><div className="the-solution-content-item-number is-blue"><div className="t-label-1-rg text-weight-semibold">02</div></div><div className="t-paragraph-2-rg">Increased data production by 25%.</div></div><div className="case-studies-slider-slide-right-results-item w-condition-invisible"><div className="the-solution-content-item-number is-blue"><div className="t-label-1-rg text-weight-semibold">03</div></div><div className="t-paragraph-2-rg w-dyn-bind-empty" /></div><div className="case-studies-slider-slide-right-results-item w-condition-invisible"><div className="the-solution-content-item-number is-blue"><div className="t-label-1-rg text-weight-semibold">04</div></div><div className="t-paragraph-2-rg w-dyn-bind-empty" /></div></div></div></div></div></div><div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item"><div className="case-studies-slider-slide_component"><div id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f350da-f0f35027" className="case-studies-slider-slide-left"><div className="case-studies-slider-slide-image-wrapper"><img src="https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/690894c3e86875b85e27c3c9_genetic-engineering-laboratory-chromosomes-microscope%20(1).webp" loading="lazy" alt="" sizes="100vw" srcSet="https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/690894c3e86875b85e27c3c9_genetic-engineering-laboratory-chromosomes-microscope%20(1)-p-500.webp 500w, https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/690894c3e86875b85e27c3c9_genetic-engineering-laboratory-chromosomes-microscope%20(1)-p-800.webp 800w, https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/690894c3e86875b85e27c3c9_genetic-engineering-laboratory-chromosomes-microscope%20(1).webp 816w" className="case-studies-slider-slide-image" /></div><div className="case-studies-slider-slide-author-wrapper"><div className="case-studies-slider-slide-author-top"><div className="case-studies-slider-slide-author-avatar-wrapper"><img src="https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/6908950202290ec53360c8e5_male-scientist-portrait-laboratory-research-biotech.webp" loading="lazy" alt="" className="case-studies-slider-slide-author-avatar" /></div><div className="case-studies-slider-slide-author"><div className="t-paragraph-4-md">Aaron Leconte</div><div className="t-paragraph-5-rg opacity-06">Professor @ W.M. Keck Science Department</div></div></div><div className="case-studies-slider-slide-author-bottom"><div className="t-paragraph-3-rg">ΓÇ£This is the first low-cost automation system I could genuinely see giving over more of the experimental responsibility toΓÇ¥</div></div></div></div><div id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f350e6-f0f35027" className="case-studies-slider-slide-right"><div className="case-studies-slider-slide-right-top"><div className="case-studies-slider-slide-right-top-caption"><div className="t-label-1-rg opacity-06">Use case:</div></div><div className="case-studies-slider-slide-right-top-text"><div className="icon-embed-custom w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-          <circle cx={2} cy={2} r={2} fill="currentColor" />
-        </svg></div><div className="t-label-1-rg">Genetic Engineering</div></div></div><div className="case-studies-slider-slide-right-center"><div className="t-paragraph-2-rg">Leconte Group needs cost-effective, reliable and no-code flexible automation for hit picking mutants for biomedicines.</div></div><div className="case-studies-slider-slide-right-results"><div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
-        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
-        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
-        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
-        </svg></div></div><div className="case-studies-slider-slide-right-top-text"><div className="icon-embed-custom w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-          <circle cx={2} cy={2} r={2} fill="currentColor" />
-        </svg></div><div className="t-label-1-rg">Results</div></div><div className="case-studies-slider-slide-right-results-items"><div className="case-studies-slider-slide-right-results-item"><div className="the-solution-content-item-number is-blue"><div className="t-label-1-rg text-weight-semibold">01</div></div><div className="t-paragraph-2-rg">Increased data production by 2x</div></div><div className="case-studies-slider-slide-right-results-item"><div className="the-solution-content-item-number is-blue"><div className="t-label-1-rg text-weight-semibold">02</div></div><div className="t-paragraph-2-rg">Eliminated human monitoring of protocol</div></div><div className="case-studies-slider-slide-right-results-item w-condition-invisible"><div className="the-solution-content-item-number is-blue"><div className="t-label-1-rg text-weight-semibold">03</div></div><div className="t-paragraph-2-rg w-dyn-bind-empty" /></div><div className="case-studies-slider-slide-right-results-item w-condition-invisible"><div className="the-solution-content-item-number is-blue"><div className="t-label-1-rg text-weight-semibold">04</div></div><div className="t-paragraph-2-rg w-dyn-bind-empty" /></div></div></div></div></div></div><div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item"><div className="case-studies-slider-slide_component"><div id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f350da-f0f35027" className="case-studies-slider-slide-left"><div className="case-studies-slider-slide-image-wrapper"><img src="https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/6908937bee05a2bc4a754f64_synthetic-biology-cell-structure-microscopy-ai-antibody-research.webp" loading="lazy" alt="" sizes="100vw" srcSet="https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/6908937bee05a2bc4a754f64_synthetic-biology-cell-structure-microscopy-ai-antibody-research-p-500.webp 500w, https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/6908937bee05a2bc4a754f64_synthetic-biology-cell-structure-microscopy-ai-antibody-research-p-800.webp 800w, https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/6908937bee05a2bc4a754f64_synthetic-biology-cell-structure-microscopy-ai-antibody-research.webp 970w" className="case-studies-slider-slide-image" /></div><div className="case-studies-slider-slide-author-wrapper"><div className="case-studies-slider-slide-author-top"><div className="case-studies-slider-slide-author-avatar-wrapper"><img src="https://cdn.prod.website-files.com/68fa3e2c4d1024787c099075/690893f7b0d4fe3f0bfd3360_female-scientist-portrait-laboratory-biotech.webp" loading="lazy" alt="" className="case-studies-slider-slide-author-avatar" /></div><div className="case-studies-slider-slide-author"><div className="t-paragraph-4-md">Monica Schwartz</div><div className="t-paragraph-5-rg opacity-06">VP of Antibody Discovery @ Abalone Bio</div></div></div><div className="case-studies-slider-slide-author-bottom"><div className="t-paragraph-3-rg">ΓÇ£Trilobio ensures that our cultures are moved to the correct well and that we pipette the correct volume every timeΓÇ¥</div></div></div></div><div id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f350e6-f0f35027" className="case-studies-slider-slide-right"><div className="case-studies-slider-slide-right-top"><div className="case-studies-slider-slide-right-top-caption"><div className="t-label-1-rg opacity-06">Use case:</div></div><div className="case-studies-slider-slide-right-top-text"><div className="icon-embed-custom w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-          <circle cx={2} cy={2} r={2} fill="currentColor" />
-        </svg></div><div className="t-label-1-rg">Synthetic Biology</div></div></div><div className="case-studies-slider-slide-right-center"><div className="t-paragraph-2-rg">Abalone Bio needs to accelerate data production for their AI-enabled antibody discovery platform targeting rare cancers</div></div><div className="case-studies-slider-slide-right-results"><div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-          <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
-        </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
-        </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
-        </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
-        </svg></div></div><div className="case-studies-slider-slide-right-top-text"><div className="icon-embed-custom w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-          <circle cx={2} cy={2} r={2} fill="currentColor" />
-        </svg></div><div className="t-label-1-rg">Results</div></div><div className="case-studies-slider-slide-right-results-items"><div className="case-studies-slider-slide-right-results-item"><div className="the-solution-content-item-number is-blue"><div className="t-label-1-rg text-weight-semibold">01</div></div><div className="t-paragraph-2-rg">Increased testing throughput by 33%</div></div><div className="case-studies-slider-slide-right-results-item"><div className="the-solution-content-item-number is-blue"><div className="t-label-1-rg text-weight-semibold">02</div></div><div className="t-paragraph-2-rg">Improved consistency and accuracy</div></div><div className="case-studies-slider-slide-right-results-item w-condition-invisible"><div className="the-solution-content-item-number is-blue"><div className="t-label-1-rg text-weight-semibold">03</div></div><div className="t-paragraph-2-rg w-dyn-bind-empty" /></div><div className="case-studies-slider-slide-right-results-item w-condition-invisible"><div className="the-solution-content-item-number is-blue"><div className="t-label-1-rg text-weight-semibold">04</div></div><div className="t-paragraph-2-rg w-dyn-bind-empty" /></div></div></div></div></div></div></div></div><div className="case-studies-slider-navigation"><div className="case-studies-slider-navigation-item is-prev-button"><div className="case-studies-slider-navigation-item-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 18 18" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+</div></div></section><section data-theme="dark" className="case-studies-section"><div className="case-studies_component"><div className="padding-global"><div className="container-large"><div className="case-studies-heading-grid"><div className="case-studies-heading"><h2 className="t-heading-3-md">Four markets, seventeen vehicle classes, one set of standards.</h2></div><div className="case-studies-content"></div></div></div></div><div className="case-studies-slider-wrapper"><div className="case-studies-slider swiper w-dyn-list"><div role="list" className="case-studies-slider-wrapper swiper-wrapper w-dyn-items">
+    <div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item">
+        <div className="case-studies-slider-slide_component" style={{ display: 'flex', flexDirection: 'column', gap: '2rem', padding: '2rem', background: 'var(--color--black)' }}>
+            <h3 className="t-heading-3-md" style={{ textAlign: 'left', margin: 0, color: 'white' }}>Automotive</h3>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', width: '100%' }}>
+                
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Bus" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Bus</div>
+            </div>
+        </div>
+        
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Truck" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Truck</div>
+            </div>
+        </div>
+        
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Three Wheeler" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Three Wheeler</div>
+            </div>
+        </div>
+        
+            </div>
+        </div>
+    </div>
+    
+    <div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item">
+        <div className="case-studies-slider-slide_component" style={{ display: 'flex', flexDirection: 'column', gap: '2rem', padding: '2rem', background: 'var(--color--black)' }}>
+            <h3 className="t-heading-3-md" style={{ textAlign: 'left', margin: 0, color: 'white' }}>Off Road</h3>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '1.5rem', width: 'calc(66.666% - 0.5rem)' }}>
+                
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Farm Tractor" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Farm Tractor</div>
+            </div>
+        </div>
+        
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Construction" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Construction</div>
+            </div>
+        </div>
+        
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Forklift" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Forklift</div>
+            </div>
+        </div>
+        
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Marine" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Marine</div>
+            </div>
+        </div>
+        
+            </div>
+        </div>
+    </div>
+    
+    <div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item">
+        <div className="case-studies-slider-slide_component" style={{ display: 'flex', flexDirection: 'column', gap: '2rem', padding: '2rem', background: 'var(--color--black)' }}>
+            <h3 className="t-heading-3-md" style={{ textAlign: 'left', margin: 0, color: 'white' }}>Speciality</h3>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', width: '100%' }}>
+                
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="EV" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>EV</div>
+            </div>
+        </div>
+        
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Hydrogen" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Hydrogen</div>
+            </div>
+        </div>
+        
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Aircraft" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Aircraft</div>
+            </div>
+        </div>
+        
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Defence" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Defence</div>
+            </div>
+        </div>
+        
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Lawn Mower" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Lawn Mower</div>
+            </div>
+        </div>
+        
+            </div>
+        </div>
+    </div>
+    
+    <div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item">
+        <div className="case-studies-slider-slide_component" style={{ display: 'flex', flexDirection: 'column', gap: '2rem', padding: '2rem', background: 'var(--color--black)' }}>
+            <h3 className="t-heading-3-md" style={{ textAlign: 'left', margin: 0, color: 'white' }}>Non Mobility</h3>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', width: '100%' }}>
+                
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Compressor" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Compressor</div>
+            </div>
+        </div>
+        
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Genset" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Genset</div>
+            </div>
+        </div>
+        
+        <div className="vehicle-class-card" style={{ position: 'relative', overflow: 'hidden', borderRadius: '1rem', aspectRatio: '4/3' }}>
+            <img src="" data-slot="Welding" style={{ width: '100%', height: '100%', objectFit: 'cover' }} className="case-studies-slider-slide-image" />
+            <div style={{ position: 'absolute', bottom: 0, left: 0, width: '100%', padding: '1rem 1.5rem', background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)' }}>
+                <div className="t-heading-6-rg" style={{ color: 'white' }}>Welding</div>
+            </div>
+        </div>
+        
+            </div>
+        </div>
+    </div>
+    </div></div><div className="case-studies-slider-navigation"><div className="case-studies-slider-navigation-item is-prev-button"><div className="case-studies-slider-navigation-item-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 18 18" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
           <path d="M6.37904 9.84513L14 9.84513V8.15487L6.37904 8.15487L8.27827 5.875H6.43901L4 8.70519V9.29481L6.43901 12.125H8.27827L6.37904 9.84513Z" fill="currentColor" />
         </svg></div></div><div className="case-studies-slider-navigation-item is-next-button"><div className="case-studies-slider-navigation-item-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 18 18" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
           <path d="M11.621 9.84513L4 9.84513L4 8.15487L11.621 8.15487L9.72173 5.875H11.561L14 8.70519V9.29481L11.561 12.125H9.72173L11.621 9.84513Z" fill="currentColor" />
