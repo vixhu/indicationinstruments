@@ -69,6 +69,7 @@ setTimeout(() => {
     loop: true,
     speed: 600,
     grabCursor: true,
+    mousewheel: { forceToAxis: true },
     watchSlidesProgress: true,
 
     pagination: {
@@ -98,12 +99,12 @@ setTimeout(() => {
       1024: {
         slidesPerView: 1.5,
         spaceBetween: 120,
-        allowTouchMove: false,  // ⛔ brak dragowania, tylko strzałki
+        allowTouchMove: true,  // ⛔ brak dragowania, tylko strzałki
       },
       1921: {
         slidesPerView: 2.2,
         spaceBetween: 120,
-        allowTouchMove: false,  // ⛔ brak dragowania
+        allowTouchMove: true,  // ⛔ brak dragowania
       },
     },
 

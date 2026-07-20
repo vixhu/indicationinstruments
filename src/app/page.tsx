@@ -740,7 +740,7 @@ export default function Page() {
               <div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item">
                 <div className="case-studies-slider-slide_component" style={{ display: 'flex', flexDirection: 'column', gap: '2rem', padding: '2rem', background: 'var(--color--black)' }}>
                   <h3 className="t-heading-3-md" style={{ textAlign: 'left', margin: 0, color: 'white' }}>Automotive</h3>
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', width: '100%', maxWidth: '1000px', margin: '0 auto' }}>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', width: '100%', maxWidth: '1250px', margin: '0 auto' }}>
 
                     <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
                       <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=400&h=300&fit=crop&auto=format" data-slot="Bus" loading="lazy" alt="Bus" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
@@ -800,7 +800,7 @@ export default function Page() {
               <div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item">
                 <div className="case-studies-slider-slide_component" style={{ display: 'flex', flexDirection: 'column', gap: '2rem', padding: '2rem', background: 'var(--color--black)' }}>
                   <h3 className="t-heading-3-md" style={{ textAlign: 'left', margin: 0, color: 'white' }}>Off Road</h3>
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', width: '100%', maxWidth: '1000px', margin: '0 auto' }}>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', width: '100%', maxWidth: '1250px', margin: '0 auto' }}>
 
                     <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
                       <img src="https://images.unsplash.com/photo-1530267981375-f0de937f5f13?w=400&h=300&fit=crop&auto=format" data-slot="Farm Tractor" loading="lazy" alt="Farm Tractor" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
@@ -877,7 +877,7 @@ export default function Page() {
               <div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item">
                 <div className="case-studies-slider-slide_component" style={{ display: 'flex', flexDirection: 'column', gap: '2rem', padding: '2rem', background: 'var(--color--black)' }}>
                   <h3 className="t-heading-3-md" style={{ textAlign: 'left', margin: 0, color: 'white' }}>Speciality</h3>
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', width: '100%', maxWidth: '1000px', margin: '0 auto' }}>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', width: '100%', maxWidth: '1250px', margin: '0 auto' }}>
 
                     <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
                       <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=400&h=300&fit=crop&auto=format" data-slot="EV" loading="lazy" alt="EV" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
@@ -971,7 +971,7 @@ export default function Page() {
               <div role="listitem" className="case-studies-slider-slide swiper-slide w-dyn-item">
                 <div className="case-studies-slider-slide_component" style={{ display: 'flex', flexDirection: 'column', gap: '2rem', padding: '2rem', background: 'var(--color--black)' }}>
                   <h3 className="t-heading-3-md" style={{ textAlign: 'left', margin: 0, color: 'white' }}>Non Mobility</h3>
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', width: '100%', maxWidth: '1000px', margin: '0 auto' }}>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', width: '100%', maxWidth: '1250px', margin: '0 auto' }}>
 
                     <div style={{ position: "relative", width: "100%", aspectRatio: "1/1" }}>
                       <img src="https://images.unsplash.com/photo-1655165312002-9d781ad4046e?w=400&h=400&fit=crop&auto=format" data-slot="Compressor" loading="lazy" alt="Compressor" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
