@@ -4728,75 +4728,76 @@ export default function Page() {
                           </div>
                         </div>
                       </div>
-                      <div style={{ marginTop: "3rem" }}></div>
-                      <a href="#" className="btn-icon-link w-inline-block">
-                        <div className="btn-icon-content is-medium">
-                          <div className="btn-icon-content__mask">
-                            <span
-                              data-button-anim-target
-                              className="btn-icon-content__text"
-                            >
-                              Talk to our Team
-                            </span>
-                          </div>
-                          <div
-                            data-icon-size="normal"
-                            className="btn-icon-icon is-medium"
-                          >
+                      <div className="solution_content-item" style={{ width: "100%" }}>
+                        <a href="#" className="btn-icon-link w-inline-block">
+                          <div className="btn-icon-content is-medium">
+                            <div className="btn-icon-content__mask">
+                              <span
+                                data-button-anim-target
+                                className="btn-icon-content__text"
+                              >
+                                Talk to our Team
+                              </span>
+                            </div>
                             <div
-                              data-button-anim-target
-                              className="btn-icon-icon__bg is-medium"
-                            />
-                            <div className="btn-icon-icon__wrap">
-                              <div className="btn-icon-icon__list">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  viewBox="0 0 10 8"
-                                  fill="none"
-                                  data-button-anim-target
-                                  className="btn-icon-icon__arrow"
-                                >
-                                  <path
-                                    d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  viewBox="0 0 10 8"
-                                  fill="none"
-                                  data-button-anim-target
-                                  className="btn-icon-icon__arrow"
-                                >
-                                  <path
-                                    d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  viewBox="0 0 10 8"
-                                  fill="none"
-                                  data-button-anim-target
-                                  className="btn-icon-icon__arrow"
-                                >
-                                  <path
-                                    d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                    fill="currentColor"
-                                  />
-                                </svg>
+                              data-icon-size="normal"
+                              className="btn-icon-icon is-medium"
+                            >
+                              <div
+                                data-button-anim-target
+                                className="btn-icon-icon__bg is-medium"
+                              />
+                              <div className="btn-icon-icon__wrap">
+                                <div className="btn-icon-icon__list">
+                                  <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="100%"
+                                    viewBox="0 0 10 8"
+                                    fill="none"
+                                    data-button-anim-target
+                                    className="btn-icon-icon__arrow"
+                                  >
+                                    <path
+                                      d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
+                                      fill="currentColor"
+                                    />
+                                  </svg>
+                                  <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="100%"
+                                    viewBox="0 0 10 8"
+                                    fill="none"
+                                    data-button-anim-target
+                                    className="btn-icon-icon__arrow"
+                                  >
+                                    <path
+                                      d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
+                                      fill="currentColor"
+                                    />
+                                  </svg>
+                                  <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="100%"
+                                    viewBox="0 0 10 8"
+                                    fill="none"
+                                    data-button-anim-target
+                                    className="btn-icon-icon__arrow"
+                                  >
+                                    <path
+                                      d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
+                                      fill="currentColor"
+                                    />
+                                  </svg>
+                                </div>
                               </div>
                             </div>
+                            <div
+                              data-button-anim-target
+                              className="btn-icon-content__bg"
+                            />
                           </div>
-                          <div
-                            data-button-anim-target
-                            className="btn-icon-content__bg"
-                          />
-                        </div>
-                      </a>
+                        </a>
+                      </div>
                     </div>
                   </div>
                 </div>
