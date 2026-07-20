@@ -319,6 +319,28 @@ export default function Page() {
 
         </div>
 
+        <div style={{ marginTop: "4rem", backgroundColor: "transparent", color: "#0C0C0C", padding: "3rem", position: "relative", overflow: "hidden" }}>
+          <div className="corners is-number"><div className="corner is-top-left w-embed"><svg xmlns="http://www.w3.org/2000/svg" width={10} height={10} viewBox="0 0 10 10" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+            <path d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5" stroke="currentColor" />
+          </svg></div><div className="corner is-top-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5" stroke="currentColor" />
+          </svg></div><div className="corner is-bottom-left w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5" stroke="currentColor" />
+          </svg></div><div className="corner is-bottom-right w-embed"><svg width={11} height={11} viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5" stroke="currentColor" />
+          </svg></div></div>
+          <div>
+            <h3 className="t-heading-4-md" style={{ marginBottom: "1rem" }}>A thousand-strong team. Black-box design, end-to-end.</h3>
+            <p className="t-paragraph-2-rg" style={{ opacity: 0.78, margin: 0 }}>Over 1,000 employees including 100+ skilled engineers specialising in black-box design &mdash; integrating mechanical, hardware, software, graphic and styling expertise under one roof. Rigorous environmental, EMC and software testing ensure high reliability; customers consistently rank our embedded software performance above competitors.</p>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", borderTop: "1px dashed rgba(12,12,12,0.18)", borderLeft: "1px dashed rgba(12,12,12,0.18)", marginTop: "2rem" }}>
+              <div style={{ minWidth: 0, padding: "1.5rem", borderRight: "1px dashed rgba(12,12,12,0.18)", borderBottom: "1px dashed rgba(12,12,12,0.18)" }}><div className="t-label-1-rg text-weight-semibold" style={{ opacity: 0.55, marginBottom: "1rem" }}>01</div><div style={{ color: "#008C87", marginBottom: "0.25rem", fontSize: "clamp(2rem, 5vw, 3.5rem)", lineHeight: 1, fontWeight: 600, whiteSpace: "nowrap" }}>200,000</div><div className="t-label-1-rg text-weight-semibold" style={{ color: "#0C0C0C", letterSpacing: "0.05em" }}>SQ FT FACILITIES</div></div>
+              <div style={{ minWidth: 0, padding: "1.5rem", borderRight: "1px dashed rgba(12,12,12,0.18)", borderBottom: "1px dashed rgba(12,12,12,0.18)" }}><div className="t-label-1-rg text-weight-semibold" style={{ opacity: 0.55, marginBottom: "1rem" }}>02</div><div style={{ color: "#008C87", marginBottom: "0.25rem", fontSize: "clamp(2rem, 5vw, 3.5rem)", lineHeight: 1, fontWeight: 600, whiteSpace: "nowrap" }}>10M+</div><div className="t-label-1-rg text-weight-semibold" style={{ color: "#0C0C0C", letterSpacing: "0.05em" }}>UNITS ANNUALLY</div></div>
+              <div style={{ minWidth: 0, padding: "1.5rem", borderRight: "1px dashed rgba(12,12,12,0.18)", borderBottom: "1px dashed rgba(12,12,12,0.18)" }}><div className="t-label-1-rg text-weight-semibold" style={{ opacity: 0.55, marginBottom: "1rem" }}>03</div><div style={{ color: "#008C87", marginBottom: "0.25rem", fontSize: "clamp(2rem, 5vw, 3.5rem)", lineHeight: 1, fontWeight: 600, whiteSpace: "nowrap" }}>IATF</div><div className="t-label-1-rg text-weight-semibold" style={{ color: "#0C0C0C", letterSpacing: "0.05em" }}>16949 CERTIFIED</div></div>
+              <div style={{ minWidth: 0, padding: "1.5rem", borderRight: "1px dashed rgba(12,12,12,0.18)", borderBottom: "1px dashed rgba(12,12,12,0.18)" }}><div className="t-label-1-rg text-weight-semibold" style={{ opacity: 0.55, marginBottom: "1rem" }}>04</div><div style={{ color: "#008C87", marginBottom: "0.25rem", fontSize: "clamp(2rem, 5vw, 3.5rem)", lineHeight: 1, fontWeight: 600, whiteSpace: "nowrap" }}>40+</div><div className="t-label-1-rg text-weight-semibold" style={{ color: "#0C0C0C", letterSpacing: "0.05em" }}>YEARS OF J1939</div></div>
+            </div>
+          </div>
+        </div>
+
       </div>
     </div>
   </div>
