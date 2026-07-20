@@ -315,7 +315,7 @@ setTimeout(() => {
       const originalColor = window.getComputedStyle(element).color;
 
       const animateColor =
-        element.getAttribute("data-animate-color") || "#67fcf1";
+        element.getAttribute("data-animate-color") || "#C6203F";
 
       // Store it in a data attribute
       element.setAttribute("data-color-start", originalColor);

@@ -68,7 +68,7 @@ export function FaqSection() {
             
             {/* LEFT COLUMN */}
             <div className="faq-heading" style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
-              <div style={{ display: "inline-block", backgroundColor: "#67FCF1", padding: "0.5rem 1rem", borderRadius: "100px", alignSelf: "flex-start" }}>
+              <div style={{ display: "inline-block", backgroundColor: "#C6203F", padding: "0.5rem 1rem", borderRadius: "100px", alignSelf: "flex-start" }}>
                 <div className="t-label-1-rg text-weight-semibold" style={{ color: "#000" }}>STILL HAVE QUESTIONS?</div>
               </div>
               <div className="faq-heading-wrapper">
