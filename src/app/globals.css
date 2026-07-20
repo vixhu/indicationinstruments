@@ -14,8 +14,8 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #ffffff;
+    --foreground: #171717;
   }
 }
 
@@ -41,12 +41,23 @@ body {
   }
 }
 
-.page-wrapper, .main-wrapper {
-  overflow-x: hidden;
-}
+
 
 @media screen and (max-width: 767px) {
   .home-hero_bottom {
     display: none !important;
   }
+}
+
+.page-wrapper {
+  overflow-x: clip;
+}
+
+.automated-section {
+  background-color: #f1f7f6 !important;
+}
+
+.navbar14_container {
+  padding-left: 2rem !important;
+  padding-right: 2rem !important;
 }
