@@ -68,8 +68,11 @@ export function FaqSection() {
             
             {/* LEFT COLUMN */}
             <div className="faq-heading" style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
-              <div style={{ display: "inline-block", backgroundColor: "#C6203F", padding: "0.5rem 1rem", borderRadius: "100px", alignSelf: "flex-start" }}>
-                <div className="t-label-1-rg text-weight-semibold" style={{ color: "#000" }}>STILL HAVE QUESTIONS?</div>
+              <div style={{ display: "inline-flex", alignItems: "center", gap: "0.75rem", backgroundColor: "#C6203F", padding: "0.5rem 1rem", borderRadius: "0", alignSelf: "flex-start", color: "#000" }}>
+                <div className="icon-embed-custom w-embed" style={{ width: "4px", height: "4px", display: "flex" }}><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+                  <circle cx={2} cy={2} r={2} fill="currentColor" />
+                </svg></div>
+                <div className="t-label-1-rg text-weight-semibold">STILL HAVE QUESTIONS?</div>
               </div>
               <div className="faq-heading-wrapper">
                 <h2 className="t-heading-2-md" style={{ color: "#111", lineHeight: "1.2" }}>Questions, answered with clarity.</h2>
@@ -124,7 +127,7 @@ export function FaqSection() {
                     backgroundColor: activeTab === "products" ? "#111" : "transparent", 
                     color: activeTab === "products" ? "white" : "#666", 
                     padding: "0.5rem 1rem", 
-                    borderRadius: "100px", 
+                    borderRadius: "0", 
                     border: `1px solid ${activeTab === "products" ? "#111" : "#ddd"}`, 
                     cursor: "pointer",
                     transition: "0.2s"
@@ -139,7 +142,7 @@ export function FaqSection() {
                     backgroundColor: activeTab === "company" ? "#111" : "transparent", 
                     color: activeTab === "company" ? "white" : "#666", 
                     padding: "0.5rem 1rem", 
-                    borderRadius: "100px", 
+                    borderRadius: "0", 
                     border: `1px solid ${activeTab === "company" ? "#111" : "#ddd"}`, 
                     cursor: "pointer", 
                     transition: "0.2s"
@@ -154,7 +157,7 @@ export function FaqSection() {
                     backgroundColor: activeTab === "orders" ? "#111" : "transparent", 
                     color: activeTab === "orders" ? "white" : "#666", 
                     padding: "0.5rem 1rem", 
-                    borderRadius: "100px", 
+                    borderRadius: "0", 
                     border: `1px solid ${activeTab === "orders" ? "#111" : "#ddd"}`, 
                     cursor: "pointer", 
                     transition: "0.2s" 
