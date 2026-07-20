@@ -40,3 +40,7 @@ body {
     object-fit: cover;
   }
 }
+
+html, body {
+  overflow-x: hidden;
+}
