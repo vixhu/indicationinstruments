@@ -886,3 +886,23 @@ display: "flex",
       }
     });
   });
+
+  setTimeout(() => {
+    if (typeof ScrollTrigger !== 'undefined') {
+      ScrollTrigger.refresh(true);
+    }
+  }, 600);
+
+  window.addEventListener('load', () => {
+    if (typeof ScrollTrigger !== 'undefined') {
+      ScrollTrigger.refresh(true);
+    }
+  });
+
+  document.querySelectorAll('.solution_video video').forEach(video => {
+    video.addEventListener('loadedmetadata', () => {
+      if (typeof ScrollTrigger !== 'undefined') {
+        ScrollTrigger.refresh(true);
+      }
+    }, { once: true });
+  });
