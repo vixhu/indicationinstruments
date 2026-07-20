@@ -41,6 +41,12 @@ body {
   }
 }
 
-html, body {
+.page-wrapper, .main-wrapper {
   overflow-x: hidden;
+}
+
+@media screen and (max-width: 767px) {
+  .home-hero_bottom {
+    display: none !important;
+  }
 }
