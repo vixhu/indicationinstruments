@@ -7965,6 +7965,38 @@ export default function Page() {
           <FaqSection />
         </main>
         <footer data-theme="light" className="footer-section">
+          <style dangerouslySetInnerHTML={{ __html: `
+            @media (max-width: 991px) {
+              .footer-top {
+                display: flex !important;
+                flex-direction: column !important;
+                gap: 3rem !important;
+              }
+              .footer-top-brand {
+                display: contents !important;
+              }
+              .navbar14_logo { order: 1 !important; }
+              .footer-top-brand > .t-heading-5-md { order: 2 !important; }
+              .footer-top-navigation { order: 3 !important; }
+              .footer-contact-details { order: 4 !important; margin-top: 0 !important; }
+              .footer-top-newsletter { order: 5 !important; }
+
+              .footer-bottom-left {
+                display: flex !important;
+                flex-wrap: wrap !important;
+                gap: 0.75rem !important;
+                justify-content: center !important;
+                margin-bottom: 2rem !important;
+              }
+              .is-date {
+                display: flex !important;
+                flex-direction: column !important;
+                align-items: center !important;
+                gap: 0.5rem !important;
+                text-align: center !important;
+              }
+            }
+          `}} />
           <div className="footer-top">
             <div
               id="w-node-_0a13feda-581c-2b2b-0a8e-8756bb3923ce-bb3923cc"
@@ -8301,7 +8333,8 @@ export default function Page() {
                       data-wait="Please wait..."
                       aria-label="Newsletter"
                       className="newsletter-form-button w-button"
-                      defaultValue=""
+                      value=""
+                      style={{ color: "transparent" }}
                     />
                     <button
                       data-w-id="7aebad65-dc75-a2d7-24ef-6c2875ff7861"
@@ -8367,30 +8400,6 @@ export default function Page() {
               className="footer-bottom-left"
             >
               <a
-                aria-label="Linkedin"
-                href="https://www.linkedin.com/company/indication/"
-                target="_blank"
-                className="footer-link bottom is-social w-inline-block"
-              >
-                <div className="icon-embed-xsmall w-embed">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="100%"
-                    height="100%"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    preserveAspectRatio="xMidYMid meet"
-                    aria-hidden="true"
-                    role="img"
-                  >
-                    <path
-                      d="M18.8571 4H5.13929C4.51071 4 4 4.51786 4 5.15357V18.8464C4 19.4821 4.51071 20 5.13929 20H18.8571C19.4857 20 20 19.4821 20 18.8464V5.15357C20 4.51786 19.4857 4 18.8571 4ZM8.83571 17.7143H6.46429V10.0786H8.83929V17.7143H8.83571ZM7.65 9.03571C6.88929 9.03571 6.275 8.41786 6.275 7.66071C6.275 6.90357 6.88929 6.28571 7.65 6.28571C8.40714 6.28571 9.025 6.90357 9.025 7.66071C9.025 8.42143 8.41071 9.03571 7.65 9.03571ZM17.725 17.7143H15.3536V14C15.3536 13.1143 15.3357 11.975 14.1214 11.975C12.8857 11.975 12.6964 12.9393 12.6964 13.9357V17.7143H10.325V10.0786H12.6V11.1214H12.6321C12.95 10.5214 13.725 9.88929 14.8786 9.88929C17.2786 9.88929 17.725 11.4714 17.725 13.5286V17.7143Z"
-                      fill="currentColor"
-                    />
-                  </svg>
-                </div>
-              </a>
-              <a
                 aria-label="YouTube"
                 href="https://www.youtube.com/@indication"
                 target="_blank"
@@ -8409,25 +8418,6 @@ export default function Page() {
                   >
                     <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
                   </svg>
-                </div>
-              </a>
-              <a
-                href="/privacy"
-                className="btn-icon-link _w-auto w-inline-block"
-              >
-                <div className="btn-icon-content _w-auto is-footer">
-                  <div className="btn-icon-content__mask">
-                    <span
-                      data-button-anim-target
-                      className="btn-icon-content__text lowercase bottom"
-                    >
-                      Privacy Policy
-                    </span>
-                  </div>
-                  <div
-                    data-button-anim-target
-                    className="btn-icon-content__bg _w-full is-footer"
-                  />
                 </div>
               </a>
               <a href="/terms" className="btn-icon-link _w-auto w-inline-block">
@@ -8457,6 +8447,52 @@ export default function Page() {
                       className="btn-icon-content__text lowercase bottom"
                     >
                       CSR Policy
+                    </span>
+                  </div>
+                  <div
+                    data-button-anim-target
+                    className="btn-icon-content__bg _w-full is-footer"
+                  />
+                </div>
+              </a>
+
+              <div style={{ flexBasis: "100%", height: 0 }}></div>
+
+              <a
+                aria-label="Linkedin"
+                href="https://www.linkedin.com/company/indication/"
+                target="_blank"
+                className="footer-link bottom is-social w-inline-block"
+              >
+                <div className="icon-embed-xsmall w-embed">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    height="100%"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    preserveAspectRatio="xMidYMid meet"
+                    aria-hidden="true"
+                    role="img"
+                  >
+                    <path
+                      d="M18.8571 4H5.13929C4.51071 4 4 4.51786 4 5.15357V18.8464C4 19.4821 4.51071 20 5.13929 20H18.8571C19.4857 20 20 19.4821 20 18.8464V5.15357C20 4.51786 19.4857 4 18.8571 4ZM8.83571 17.7143H6.46429V10.0786H8.83929V17.7143H8.83571ZM7.65 9.03571C6.88929 9.03571 6.275 8.41786 6.275 7.66071C6.275 6.90357 6.88929 6.28571 7.65 6.28571C8.40714 6.28571 9.025 6.90357 9.025 7.66071C9.025 8.42143 8.41071 9.03571 7.65 9.03571ZM17.725 17.7143H15.3536V14C15.3536 13.1143 15.3357 11.975 14.1214 11.975C12.8857 11.975 12.6964 12.9393 12.6964 13.9357V17.7143H10.325V10.0786H12.6V11.1214H12.6321C12.95 10.5214 13.725 9.88929 14.8786 9.88929C17.2786 9.88929 17.725 11.4714 17.725 13.5286V17.7143Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </div>
+              </a>
+              <a
+                href="/privacy"
+                className="btn-icon-link _w-auto w-inline-block"
+              >
+                <div className="btn-icon-content _w-auto is-footer">
+                  <div className="btn-icon-content__mask">
+                    <span
+                      data-button-anim-target
+                      className="btn-icon-content__text lowercase bottom"
+                    >
+                      Privacy Policy
                     </span>
                   </div>
                   <div
@@ -8508,7 +8544,6 @@ export default function Page() {
             </div>
           </div>
         </footer>
-        <div style={{ height: "40px", backgroundColor: "#0a0a0a" }}></div>
       </div>
       {/*≡ƒñÖ https://slater.app/17512.js*/}
       {/*Text animation script BACKUP
