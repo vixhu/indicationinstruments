@@ -62,6 +62,14 @@ export function FaqSection() {
 
   return (
     <section data-theme="light" className="faq-section" style={{ backgroundColor: "#ffffff", padding: "4rem 0" }}>
+      <style dangerouslySetInnerHTML={{ __html: `
+        @media (max-width: 991px) {
+          .faq_component {
+            grid-template-columns: 1fr !important;
+            gap: 2rem !important;
+          }
+        }
+      `}} />
       <div className="padding-global">
         <div className="container-large">
           <div className="faq_component" style={{ display: "grid", gridTemplateColumns: "1fr 1.5fr", gap: "4rem", alignItems: "start" }}>
