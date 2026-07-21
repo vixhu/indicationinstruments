@@ -24,7 +24,7 @@ export default function Page() {
             <style
               dangerouslySetInnerHTML={{
                 __html:
-                  '\n\n  .circle-bg-gradient {\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n    z-index: 10;\n    background-color: #f1f7f6;\n\n    /* Mniejszy ┼¢rodek maski */\n    -webkit-mask-image: radial-gradient(\n      circle at var(--mx, 50%) var(--my, 50%),\n      transparent 0%,\n      transparent 0%,\n      #f1f7f6 25%\n    );\n    mask-image: radial-gradient(\n      circle at var(--mx, 50%) var(--my, 50%),\n      transparent 0%,\n      transparent 0%,\n      #f1f7f6 25%\n    );\n\n    -webkit-mask-repeat: no-repeat;\n    mask-repeat: no-repeat;\n    -webkit-mask-size: 100% 100%;\n    mask-size: 100% 100%;\n  }\n\n  .split-chars {\n    display: inline-block;\n    color: var(--c-light-light-gray);\n    transition: color 0.4s ease-out;\n  }\n\n  .split-chars.show {\n    animation: var(--animation-name, color-transition) 0.5s forwards;\n  }\n\n  .the-solution-mobile-video video,\n  .automated-platform-item-middle-img.is-mobile video {\n    z-index: 999;\n  }\n\n  .w-nav-brand,\n  .btn-icon-content,\n  .btn-icon-content__bg,\n  .navbar14_dropdown-toggle,\n  .navbar14_link,\n  .navbar23_menu-dropdown {\n    transition: 0.15s;\n  }\n\n  .theme--dark .w-nav-brand {\n    color: var(--_primitives---opacity--c-black);\n  }\n\n  .theme--dark .navbar14_container .btn-icon-content,\n  .theme--dark .navbar14_container .btn-icon-content__bg {\n    background-color: var(--_primitives---opacity--c-black);\n    color: white;\n  }\n\n  .theme--dark .navbar14_dropdown-toggle,\n  .theme--dark .navbar14_link,\n  .theme--dark .button-block-19,\n  .theme--dark .navbar14_dropdown-link,\n  .theme--dark .navbar23_menu-dropdown {\n    color: var(--_primitives---opacity--c-black);\n    background-color: rgba(0, 0, 0, 0.08)\n  }\n\n\n  .theme--dark .navbar14_dropdown-toggle:hover,\n  .theme--dark .navbar14_link:hover,\n  .theme--dark .button-block-19:hover,\n  .theme--dark .navbar14_dropdown-link:hover {\n    color: var(--_primitives---opacity--c-black);\n    background-color: #C6203F;\n  }\n\n\n  .blog-posts-filters-category.w--current {\n    background-color: #C6203F;\n  }\n\n  .team-list-item-img-desc {\n    transition: 0.3s;\n  }\n\n  .is-active .team-list-item .team-list-item-img-desc {\n    opacity: 1;\n  }\n  .team-list-item-content-bottom,\n  .team-list-item-content-txt {\n    transition: 0.525s cubic-bezier(0.625, 0.05, 0, 1);\n  }\n\n  .is-active .team-list-item-content .team-list-item-content-txt {\n    color: var(--_primitives---opacity--c-black);\n  }\n\n  .is-active .team-list-item-content .team-list-item-content-bottom {\n    height: 100%;\n  }\n\n  .is-active .team-list-item-img-desc-wrapper {\n    z-index: 99;\n  }\n\n  .form_message-success-wrapper.hide-success {\n    display: none !important;\n  } \n\n  .navbar14_link.w--current {\n    background: #C6203F;\n    color: white !important;\n    padding: 0.5rem 1.2rem;\n    border-radius: 4px;\n    font-weight: 500;\n  }\n\n  .navbar14_link, .navbar14_dropdown-toggle {\n    color: #111111 !important;\n    font-weight: 500;\n  }\n\n  .the-solution-content-item-inner.is-bullet:last-of-type {\n    border: none;\n  }\n\n  .cky-notice-btn-wrapper .cky-btn,\n  .cky-prefrence-btn-wrapper .cky-btn {\n    background-color: var(--_primitives---opacity--c-black) !important;\n    border-color: var(--_primitives---opacity--c-black) !important;\n  }\n\n  .cky-notice-btn-wrapper .cky-btn-customize {\n    background-color: transparent !important;\n    color: var(--_primitives---opacity--c-black) !important;\n  }\n\n  .cky-switch input[type="checkbox"]:checked {\n    background-color: var(--_primitives---opacity--c-black) !important;\n  }\n\n  .cky-btn-revisit-wrapper {\n    background-color: #C6203F !important;\n    color: var(--_primitives---opacity--c-black) !important;\n  }\n  .theme--dark .navbar14_dropdown-list.w--open a {\n    color: var(--_primitives---opacity--c-black);\n  }\n  .navbar14_dropdown-list.w--open a {\n    color: white;\n  }\n\n  @media screen and (max-width: 991px) {\n    .navbar14_dropdown-list.w--open a {\n      color: var(--_primitives---opacity--c-black);\n    }\n  }\n  #play-video {\n    display: none;\n  }\n  .blog-featured-item .blog-featured-item-image {\n    opacity: 1;\n    transition: opacity 0.3s ease;\n  }\n\n  .blog-featured-item:hover .blog-featured-item-image {\n    opacity: 0.8;\n  }\n\n  .blog-featured-item:hover h2 {\n    text-decoration: underline;\n  }\n\n  .blog-posts-item .blog-posts-item-img {\n    opacity: 1;\n    transition: opacity 0.3s ease;\n  }\n\n  .blog-posts-item:hover .blog-posts-item-img {\n    opacity: 0.8;\n  }\n\n  .blog-posts-item:hover .t-heading-6-rg{\n    text-decoration: underline;\n  }\n\n  .navbar14_dropdown-link:hover {\n    color: var(--_primitives---opacity--c-black) !important;\n  }\n  .navbar14_dropdown-link:hover + .navbar14_dropdown-toggle,\n  .navbar14_dropdown-link:hover + .navbar14_menu-dropdown{\n    color: var(--_primitives---opacity--c-black) !important;\n  }\n\n  @media screen and (min-width:992px) {\n    .navbar14_menu-dropdown:hover {\n      color: white !important;\n    }\n  }\n\n  @media screen and (max-width:991px) {\n    .navbar14_menu-dropdown:hover {\n      color: var(--_primitives---opacity--c-black) !important;\n    }\n  }\n\n  .navbar14_dropdown-link.w--current {\n    color: var(--_primitives---opacity--c-black) !important;\n  }\n  \n\n',
+                  '\n\n  .circle-bg-gradient {\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n    z-index: 10;\n    background-color: #f1f7f6;\n\n    /* Mniejszy ┼¢rodek maski */\n    -webkit-mask-image: radial-gradient(\n      circle at var(--mx, 50%) var(--my, 50%),\n      transparent 0%,\n      transparent 0%,\n      #f1f7f6 25%\n    );\n    mask-image: radial-gradient(\n      circle at var(--mx, 50%) var(--my, 50%),\n      transparent 0%,\n      transparent 0%,\n      #f1f7f6 25%\n    );\n\n    -webkit-mask-repeat: no-repeat;\n    mask-repeat: no-repeat;\n    -webkit-mask-size: 100% 100%;\n    mask-size: 100% 100%;\n  }\n\n  .split-chars {\n    display: inline-block;\n    color: var(--c-light-light-gray);\n    transition: color 0.4s ease-out;\n  }\n\n  .split-chars.show {\n    animation: var(--animation-name, color-transition) 0.5s forwards;\n  }\n\n  .the-solution-mobile-video video,\n  .automated-platform-item-middle-img.is-mobile video {\n    z-index: 999;\n  }\n\n  .w-nav-brand,\n  .btn-icon-content,\n  .btn-icon-content__bg,\n  .navbar14_dropdown-toggle,\n  .navbar14_link,\n  .navbar23_menu-dropdown {\n    transition: 0.15s;\n  }\n\n  .theme--dark .w-nav-brand {\n    color: var(--_primitives---opacity--c-black);\n  }\n\n  .theme--dark .navbar14_container .btn-icon-content,\n  .theme--dark .navbar14_container .btn-icon-content__bg {\n    background-color: var(--_primitives---opacity--c-black);\n    color: white;\n  }\n\n  .theme--dark .navbar14_dropdown-toggle,\n  .theme--dark .navbar14_link,\n  .theme--dark .button-block-19,\n  .theme--dark .navbar14_dropdown-link,\n  .theme--dark .navbar23_menu-dropdown {\n    color: var(--_primitives---opacity--c-black);\n    background-color: rgba(0, 0, 0, 0.08)\n  }\n\n\n  .theme--dark .navbar14_dropdown-toggle:hover,\n  .theme--dark .navbar14_link:hover,\n  .theme--dark .button-block-19:hover,\n  .theme--dark .navbar14_dropdown-link:hover {\n    color: var(--_primitives---opacity--c-black);\n    background-color: #C6203F;\n  }\n\n\n  .blog-posts-filters-category.w--current {\n    background-color: #C6203F;\n  }\n\n  .team-list-item-img-desc {\n    transition: 0.3s;\n  }\n\n  .is-active .team-list-item .team-list-item-img-desc {\n    opacity: 1;\n  }\n  .team-list-item-content-bottom,\n  .team-list-item-content-txt {\n    transition: 0.525s cubic-bezier(0.625, 0.05, 0, 1);\n  }\n\n  .is-active .team-list-item-content .team-list-item-content-txt {\n    color: var(--_primitives---opacity--c-black);\n  }\n\n  .is-active .team-list-item-content .team-list-item-content-bottom {\n    height: 100%;\n  }\n\n  .is-active .team-list-item-img-desc-wrapper {\n    z-index: 99;\n  }\n\n  .form_message-success-wrapper.hide-success {\n    display: none !important;\n  } \n\n  .navbar14_link.w--current {\n    background: #C6203F;\n    color: white !important;\n    padding: 0.5rem 1.2rem;\n    border-radius: 4px;\n    font-weight: 500;\n  }\n\n  .navbar14_link, .navbar14_dropdown-toggle {\n    color: #111111 !important;\n    font-weight: 500;\n  }\n\n  .the-solution-content-item-inner.is-bullet:last-of-type {\n    border: none;\n  }\n\n  .cky-notice-btn-wrapper .cky-btn,\n  .cky-prefrence-btn-wrapper .cky-btn {\n    background-color: var(--_primitives---opacity--c-black) !important;\n    border-color: var(--_primitives---opacity--c-black) !important;\n  }\n\n  .cky-notice-btn-wrapper .cky-btn-customize {\n    background-color: transparent !important;\n    color: var(--_primitives---opacity--c-black) !important;\n  }\n\n  .cky-switch input[type="checkbox"]:checked {\n    background-color: var(--_primitives---opacity--c-black) !important;\n  }\n\n  .cky-btn-revisit-wrapper {\n    background-color: #C6203F !important;\n    color: var(--_primitives---opacity--c-black) !important;\n  }\n  .theme--dark .navbar14_dropdown-list.w--open a {\n    color: var(--_primitives---opacity--c-black);\n  }\n  .navbar14_dropdown-list.w--open a {\n    color: white;\n  }\n\n  @media screen and (max-width: 991px) {\n    .navbar14_dropdown-list.w--open a {\n      color: var(--_primitives---opacity--c-black);\n    }\n    \n    /* Force left alignment on mobile for dropdown links */\n    .navbar14_dropdown-link, .w-dropdown-link {\n      text-align: left !important;\n      justify-content: flex-start !important;\n      align-items: flex-start !important;\n    }\n    .navbar14_dropdown-list {\n      text-align: left !important;\n    }\n  }\n  #play-video {\n    display: none;\n  }\n  .blog-featured-item .blog-featured-item-image {\n    opacity: 1;\n    transition: opacity 0.3s ease;\n  }\n\n  .blog-featured-item:hover .blog-featured-item-image {\n    opacity: 0.8;\n  }\n\n  .blog-featured-item:hover h2 {\n    text-decoration: underline;\n  }\n\n  .blog-posts-item .blog-posts-item-img {\n    opacity: 1;\n    transition: opacity 0.3s ease;\n  }\n\n  .blog-posts-item:hover .blog-posts-item-img {\n    opacity: 0.8;\n  }\n\n  .blog-posts-item:hover .t-heading-6-rg{\n    text-decoration: underline;\n  }\n\n  .navbar14_dropdown-link:hover {\n    color: var(--_primitives---opacity--c-black) !important;\n  }\n  .navbar14_dropdown-link:hover + .navbar14_dropdown-toggle,\n  .navbar14_dropdown-link:hover + .navbar14_menu-dropdown{\n    color: var(--_primitives---opacity--c-black) !important;\n  }\n\n  @media screen and (min-width:992px) {\n    .navbar14_menu-dropdown:hover {\n      color: white !important;\n    }\n  }\n\n  @media screen and (max-width:991px) {\n    .navbar14_menu-dropdown:hover {\n      color: var(--_primitives---opacity--c-black) !important;\n    }\n  }\n\n  .navbar14_dropdown-link.w--current {\n    color: var(--_primitives---opacity--c-black) !important;\n  }\n  \n\n',
               }}
             />
           </div>
@@ -60,7 +60,7 @@ export default function Page() {
           data-distance="-2em"
         >
           <div
-            className="navbar14_container"
+            className="navbar14_container relative"
             style={{
               display: "flex",
               justifyContent: "space-between",
@@ -94,7 +94,7 @@ export default function Page() {
             >
               <div className="navbar14_menu-link-wrapper">
                 <div
-                  className="navbar14_menu-links"
+                  className="navbar14_menu-links max-lg:hidden"
                   style={{
                     display: "flex",
                     alignItems: "center",
@@ -138,11 +138,8 @@ export default function Page() {
                     <nav
                       className="navbar14_dropdown-list w-dropdown-list"
                       style={{
-                        width: "max-content",
-                        minWidth: "min(900px, 95vw)",
-                        maxWidth: "95vw",
-                        padding: "2rem",
-                        left: "-200px",
+                        width: "320px",
+                        padding: "1rem",
                         backgroundColor: "#ffffff29",
                         color: "#ffffff",
                         borderRadius: "12px",
@@ -153,328 +150,84 @@ export default function Page() {
                       }}
                     >
                       {" "}
-                      <div style={{ display: "flex", gap: "2rem" }}>
+                      <div
+                        style={{
+                          display: "flex",
+                          flexDirection: "column",
+                          gap: "0.5rem",
+                          alignItems: "flex-start",
+                          textAlign: "left"
+                        }}
+                      >
                         {" "}
-                        <div
+                        <a
+                          href="/products/digital-displays"
+                          className="navbar14_dropdown-link w-dropdown-link"
                           style={{
                             display: "flex",
                             flexDirection: "column",
-                            flex: 1,
-                            gap: "0.5rem",
+                            gap: "0.2rem",
                           }}
                         >
                           {" "}
-                          <div
-                            className="t-label-1-rg text-weight-semibold"
-                            style={{
-                              padding: "0 1rem",
-                              marginBottom: "0.25rem",
-                              textTransform: "uppercase",
-                              fontSize: "11px",
-                              letterSpacing: "1px",
-                              opacity: 0.7,
-                            }}
+                          <span
+                            style={{ fontWeight: "bold", color: "inherit" }}
                           >
-                            PRODUCTS
-                          </div>{" "}
-                          <a
-                            href="/products/digital-displays"
-                            className="navbar14_dropdown-link w-dropdown-link"
-                            style={{
-                              display: "flex",
-                              justifyContent: "space-between",
-                              alignItems: "center",
-                            }}
+                            Digital Displays
+                          </span>{" "}
+                        </a>{" "}
+                        <a
+                          href="/products/instrument-clusters"
+                          className="navbar14_dropdown-link w-dropdown-link"
+                          style={{
+                            display: "flex",
+                            flexDirection: "column",
+                            gap: "0.2rem",
+                          }}
+                        >
+                          {" "}
+                          <span
+                            style={{ fontWeight: "bold", color: "inherit" }}
                           >
-                            Digital Displays <span>&rarr;</span>
-                          </a>{" "}
-                          <a
-                            href="/products/gauges"
-                            className="navbar14_dropdown-link w-dropdown-link"
+                            Instrument Cluster
+                          </span>{" "}
+                        </a>{" "}
+                        <a
+                          href="/products/gauges"
+                          className="navbar14_dropdown-link w-dropdown-link"
+                          style={{
+                            display: "flex",
+                            flexDirection: "column",
+                            gap: "0.2rem",
+                          }}
+                        >
+                          {" "}
+                          <span
+                            style={{ fontWeight: "bold", color: "inherit" }}
                           >
                             Gauges
-                          </a>{" "}
-                          <a
-                            href="/products/instrument-clusters"
-                            className="navbar14_dropdown-link w-dropdown-link"
-                          >
-                            Instrument Clusters
-                          </a>{" "}
-                          <a
-                            href="/products/sensors-switches"
-                            className="navbar14_dropdown-link w-dropdown-link"
-                          >
-                            Sensors &amp; Switches
-                          </a>{" "}
-                          <a
-                            href="/products/all"
-                            className="navbar14_dropdown-link w-dropdown-link"
-                            style={{ marginTop: "0.5rem", fontWeight: "bold" }}
-                          >
-                            BROWSE ALL PRODUCTS &rarr;
-                          </a>{" "}
-                        </div>{" "}
-                        <div
+                          </span>{" "}
+                        </a>{" "}
+                        <a
+                          href="/products/sensors-switches"
+                          className="navbar14_dropdown-link w-dropdown-link"
                           style={{
                             display: "flex",
                             flexDirection: "column",
-                            flex: 1,
-                            borderLeft: "1px solid rgba(255,255,255,0.2)",
-                            paddingLeft: "2rem",
-                            gap: "0.5rem",
+                            gap: "0.2rem",
                           }}
                         >
                           {" "}
-                          <div
-                            className="t-label-1-rg text-weight-semibold"
-                            style={{
-                              padding: "0 1rem",
-                              marginBottom: "0.25rem",
-                              textTransform: "uppercase",
-                              fontSize: "11px",
-                              letterSpacing: "1px",
-                              opacity: 0.7,
-                            }}
+                          <span
+                            style={{ fontWeight: "bold", color: "inherit" }}
                           >
-                            FAMILIES
-                          </div>{" "}
-                          <a
-                            href="/families/all"
-                            className="navbar14_dropdown-link w-dropdown-link"
-                            style={{
-                              display: "flex",
-                              justifyContent: "space-between",
-                              alignItems: "center",
-                            }}
-                          >
-                            All{" "}
-                            <span style={{ opacity: 0.5, fontSize: "12px" }}>
-                              21 models
-                            </span>
-                          </a>{" "}
-                          <a
-                            href="/families/made-in-usa"
-                            className="navbar14_dropdown-link w-dropdown-link"
-                            style={{
-                              display: "flex",
-                              justifyContent: "space-between",
-                              alignItems: "center",
-                            }}
-                          >
-                            Made in USA (with SDK){" "}
-                            <span style={{ opacity: 0.5, fontSize: "12px" }}>
-                              12 models
-                            </span>
-                          </a>{" "}
-                          <a
-                            href="/families/non-touch"
-                            className="navbar14_dropdown-link w-dropdown-link"
-                            style={{
-                              display: "flex",
-                              justifyContent: "space-between",
-                              alignItems: "center",
-                            }}
-                          >
-                            Non-Touch Screen{" "}
-                            <span style={{ opacity: 0.5, fontSize: "12px" }}>
-                              8 models
-                            </span>
-                          </a>{" "}
-                          <a
-                            href="/families/touch"
-                            className="navbar14_dropdown-link w-dropdown-link"
-                            style={{
-                              display: "flex",
-                              justifyContent: "space-between",
-                              alignItems: "center",
-                            }}
-                          >
-                            Touch Screen{" "}
-                            <span style={{ opacity: 0.5, fontSize: "12px" }}>
-                              1 models
-                            </span>
-                          </a>{" "}
-                        </div>{" "}
-                        <div
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            flex: 2,
-                            borderLeft: "1px solid rgba(255,255,255,0.2)",
-                            paddingLeft: "2rem",
-                          }}
-                        >
-                          {" "}
-                          <div
-                            className="t-label-1-rg text-weight-semibold"
-                            style={{
-                              padding: "0 1rem",
-                              marginBottom: "0.75rem",
-                              textTransform: "uppercase",
-                              fontSize: "11px",
-                              letterSpacing: "1px",
-                              opacity: 0.7,
-                            }}
-                          >
-                            MODELS - MADE IN USA (WITH SDK)
-                          </div>{" "}
-                          <div
-                            style={{
-                              display: "grid",
-                              gridTemplateColumns: "1fr 1fr",
-                              gap: "0.5rem 1rem",
-                            }}
-                          >
-                            {" "}
-                            <a
-                              href="/models/c3"
-                              className="navbar14_dropdown-link w-dropdown-link"
-                              style={{
-                                display: "flex",
-                                alignItems: "center",
-                                gap: "0.5rem",
-                                fontSize: "14px",
-                              }}
-                            >
-                              C3-3.5&quot; Color display
-                            </a>{" "}
-                            <a
-                              href="/models/c3t"
-                              className="navbar14_dropdown-link w-dropdown-link"
-                              style={{
-                                display: "flex",
-                                alignItems: "center",
-                                gap: "0.5rem",
-                                fontSize: "14px",
-                              }}
-                            >
-                              C3t / C3l
-                            </a>{" "}
-                            <a
-                              href="/models/c4-3"
-                              className="navbar14_dropdown-link w-dropdown-link"
-                              style={{
-                                display: "flex",
-                                alignItems: "center",
-                                gap: "0.5rem",
-                                fontSize: "14px",
-                              }}
-                            >
-                              C4.3
-                            </a>{" "}
-                            <a
-                              href="/models/c7"
-                              className="navbar14_dropdown-link w-dropdown-link"
-                              style={{
-                                display: "flex",
-                                alignItems: "center",
-                                gap: "0.5rem",
-                                fontSize: "14px",
-                              }}
-                            >
-                              C7-7&quot; Resistive Touch
-                            </a>{" "}
-                            <a
-                              href="/models/d7"
-                              className="navbar14_dropdown-link w-dropdown-link"
-                              style={{
-                                display: "flex",
-                                alignItems: "center",
-                                gap: "0.5rem",
-                                fontSize: "14px",
-                              }}
-                            >
-                              D7
-                            </a>{" "}
-                            <a
-                              href="/models/m2-3"
-                              className="navbar14_dropdown-link w-dropdown-link"
-                              style={{
-                                display: "flex",
-                                alignItems: "center",
-                                gap: "0.5rem",
-                                fontSize: "14px",
-                              }}
-                            >
-                              M2.3
-                            </a>{" "}
-                            <a
-                              href="/models/n5t"
-                              className="navbar14_dropdown-link w-dropdown-link"
-                              style={{
-                                display: "flex",
-                                alignItems: "center",
-                                gap: "0.5rem",
-                                fontSize: "14px",
-                              }}
-                            >
-                              N5T
-                            </a>{" "}
-                            <a
-                              href="/models/r2s"
-                              className="navbar14_dropdown-link w-dropdown-link"
-                              style={{
-                                display: "flex",
-                                alignItems: "center",
-                                gap: "0.5rem",
-                                fontSize: "14px",
-                              }}
-                            >
-                              R2s - 2&quot; Round LCD
-                            </a>{" "}
-                            <a
-                              href="/models/r3"
-                              className="navbar14_dropdown-link w-dropdown-link"
-                              style={{
-                                display: "flex",
-                                alignItems: "center",
-                                gap: "0.5rem",
-                                fontSize: "14px",
-                              }}
-                            >
-                              R3 - 3&quot; Round Touch
-                            </a>{" "}
-                            <a
-                              href="/models/r3s"
-                              className="navbar14_dropdown-link w-dropdown-link"
-                              style={{
-                                display: "flex",
-                                alignItems: "center",
-                                gap: "0.5rem",
-                                fontSize: "14px",
-                              }}
-                            >
-                              R3s - 3&quot; Round 2.8&quot; LCD
-                            </a>{" "}
-                            <a
-                              href="/models/t5"
-                              className="navbar14_dropdown-link w-dropdown-link"
-                              style={{
-                                display: "flex",
-                                alignItems: "center",
-                                gap: "0.5rem",
-                                fontSize: "14px",
-                              }}
-                            >
-                              T5 - 5&quot; PCAP Display
-                            </a>{" "}
-                            <a
-                              href="/models/t7i"
-                              className="navbar14_dropdown-link w-dropdown-link"
-                              style={{
-                                display: "flex",
-                                alignItems: "center",
-                                gap: "0.5rem",
-                                fontSize: "14px",
-                              }}
-                            >
-                              T7i - 7&quot; PCAP Digital
-                            </a>{" "}
-                          </div>{" "}
-                        </div>{" "}
+                            Sensor and Switches
+                          </span>{" "}
+                        </a>{" "}
                       </div>
                     </nav>{" "}
                   </div>{" "}
+
                   <div
                     data-delay={0}
                     data-hover="false"
@@ -521,6 +274,8 @@ export default function Page() {
                           display: "flex",
                           flexDirection: "column",
                           gap: "0.5rem",
+                          alignItems: "flex-start",
+                          textAlign: "left"
                         }}
                       >
                         {" "}
@@ -4728,7 +4483,10 @@ export default function Page() {
                           </div>
                         </div>
                       </div>
-                      <div className="solution_content-item" style={{ width: "100%" }}>
+                      <div
+                        className="solution_content-item"
+                        style={{ width: "100%" }}
+                      >
                         <a href="#" className="btn-icon-link w-inline-block">
                           <div className="btn-icon-content is-medium">
                             <div className="btn-icon-content__mask">
@@ -5606,7 +5364,7 @@ export default function Page() {
                       <div
                         style={{
                           display: "grid",
-                          gridTemplateColumns: "repeat(2, 1fr)",
+                          gridTemplateColumns: "repeat(3, 1fr)",
                         }}
                       >
                         <div
@@ -8152,7 +7910,7 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-                <div className="case-studies-slider-navigation">
+                <div className="case-studies-slider-navigation" style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
                   <div className="case-studies-slider-navigation-item is-prev-button">
                     <div className="case-studies-slider-navigation-item-arrow w-embed">
                       <svg
