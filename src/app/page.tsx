@@ -138,92 +138,96 @@ export default function Page() {
                     <nav
                       className="navbar14_dropdown-list w-dropdown-list"
                       style={{
-                        width: "320px",
-                        padding: "1rem",
-                        backgroundColor: "#ffffff29",
-                        color: "#ffffff",
-                        borderRadius: "12px",
-                        border: "1px solid rgba(255, 255, 255, 0.1)",
-                        boxShadow: "0 8px 32px rgba(0, 0, 0, 0.2)",
-                        backdropFilter: "saturate(180%) blur(1.5rem)",
-                        WebkitBackdropFilter: "saturate(180%) blur(1.5rem)",
+                        width: "920px",
+                        padding: "1.5rem",
+                        backgroundColor: "#ffffff",
+                        color: "#111111",
+                        borderRadius: "14px",
+                        border: "1px solid rgba(0,0,0,0.08)",
+                        boxShadow: "0 16px 48px rgba(0,0,0,0.14)",
+                        zIndex: 999999,
+                        position: "absolute",
+                        top: "100%",
+                        left: 0,
+                        marginTop: "0.5rem",
                       }}
                     >
-                      {" "}
-                      <div
-                        style={{
-                          display: "flex",
-                          flexDirection: "column",
-                          gap: "0.5rem",
-                          alignItems: "flex-start",
-                          textAlign: "left"
-                        }}
-                      >
-                        {" "}
-                        <a
-                          href="/products/digital-displays"
-                          className="navbar14_dropdown-link w-dropdown-link"
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: "0.2rem",
-                          }}
-                        >
-                          {" "}
-                          <span
-                            style={{ fontWeight: "bold", color: "inherit" }}
-                          >
-                            Digital Displays
-                          </span>{" "}
-                        </a>{" "}
-                        <a
-                          href="/products/instrument-clusters"
-                          className="navbar14_dropdown-link w-dropdown-link"
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: "0.2rem",
-                          }}
-                        >
-                          {" "}
-                          <span
-                            style={{ fontWeight: "bold", color: "inherit" }}
-                          >
-                            Instrument Cluster
-                          </span>{" "}
-                        </a>{" "}
-                        <a
-                          href="/products/gauges"
-                          className="navbar14_dropdown-link w-dropdown-link"
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: "0.2rem",
-                          }}
-                        >
-                          {" "}
-                          <span
-                            style={{ fontWeight: "bold", color: "inherit" }}
-                          >
-                            Gauges
-                          </span>{" "}
-                        </a>{" "}
-                        <a
-                          href="/products/sensors-switches"
-                          className="navbar14_dropdown-link w-dropdown-link"
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: "0.2rem",
-                          }}
-                        >
-                          {" "}
-                          <span
-                            style={{ fontWeight: "bold", color: "inherit" }}
-                          >
-                            Sensor and Switches
-                          </span>{" "}
-                        </a>{" "}
+                      <div style={{ display: "flex", gap: "1.5rem" }}>
+                        {/* Column 1: Products */}
+                        <div style={{ width: "180px", flexShrink: 0 }}>
+                          <div style={{ fontSize: "10px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(0,0,0,0.4)", marginBottom: "0.75rem" }}>
+                            Products
+                          </div>
+                          <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+                            {[
+                              { label: "Digital Displays", href: "/products/digital-displays" },
+                              { label: "Gauges", href: "/products/gauges" },
+                              { label: "Instrument Clusters", href: "/products/instrument-clusters" },
+                              { label: "Sensors & Switches", href: "/products/sensors-switches" },
+                            ].map((p) => (
+                              <a key={p.label} href={p.href} className="navbar14_dropdown-link w-dropdown-link"
+                                style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "0.5rem", color: "#111111" }}>
+                                <span style={{ fontWeight: "bold", color: "#111111" }}>{p.label}</span>
+                                <span style={{ color: "rgba(0,0,0,0.3)", fontSize: "12px", flexShrink: 0 }}>›</span>
+                              </a>
+                            ))}
+                          </div>
+                          <div style={{ marginTop: "1rem", paddingTop: "0.75rem", borderTop: "1px solid rgba(0,0,0,0.08)" }}>
+                            <a href="/products" className="navbar14_dropdown-link w-dropdown-link"
+                              style={{ fontSize: "11px", fontWeight: 700, color: "#C6203F", letterSpacing: "0.05em", display: "flex", alignItems: "center", gap: "0.3rem", padding: "0.25rem 0" }}>
+                              BROWSE ALL PRODUCTS →
+                            </a>
+                          </div>
+                        </div>
+                        {/* Divider */}
+                        <div style={{ width: "1px", backgroundColor: "rgba(0,0,0,0.08)", flexShrink: 0 }} />
+                        {/* Column 2: Families */}
+                        <div style={{ width: "200px", flexShrink: 0 }}>
+                          <div style={{ fontSize: "10px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(0,0,0,0.4)", marginBottom: "0.75rem" }}>
+                            Families
+                          </div>
+                          <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+                            {[
+                              { label: "All", count: "21 models", href: "/products/digital-displays" },
+                              { label: "Made in USA (with SDK)", count: "8 models", href: "/products/digital-displays/made-in-usa" },
+                              { label: "Non-Touch Screen", count: "8 models", href: "/products/digital-displays/non-touch" },
+                              { label: "Touch Screen", count: "1 model", href: "/products/digital-displays/touch-screen" },
+                            ].map((f) => (
+                              <a key={f.label} href={f.href} className="navbar14_dropdown-link w-dropdown-link"
+                                style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "0.5rem", color: "#111111" }}>
+                                <div style={{ display: "flex", flexDirection: "column", gap: "0.1rem" }}>
+                                  <span style={{ fontWeight: "bold", color: "#111111" }}>{f.label}</span>
+                                  <span style={{ fontSize: "12px", color: "rgba(0,0,0,0.5)" }}>{f.count}</span>
+                                </div>
+                                <span style={{ color: "rgba(0,0,0,0.3)", fontSize: "12px", flexShrink: 0 }}>›</span>
+                              </a>
+                            ))}
+                          </div>
+                        </div>
+                        {/* Divider */}
+                        <div style={{ width: "1px", backgroundColor: "rgba(0,0,0,0.08)", flexShrink: 0 }} />
+                        {/* Column 3: Models */}
+                        <div style={{ flex: 1 }}>
+                          <div style={{ fontSize: "10px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(0,0,0,0.4)", marginBottom: "0.75rem" }}>
+                            Models &nbsp;·&nbsp; <span style={{ color: "#C6203F" }}>Made in USA (with SDK)</span>
+                          </div>
+                          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.5rem 1.5rem" }}>
+                            {[
+                              "C3 - 3.5\" Color display", "C3t / C3I",
+                              "C4.3", "CT - 7\" Resistive Touch",
+                              "D7", "M2.3",
+                              "NST", "R2s - 2\" Round LCD",
+                              "R3 - 3\" Round Touch", "R3s - 2\" Round 2.8\" LCD",
+                              "T5 - 5\" PCAP Display", "T71 - 7\" PCAP Digital",
+                            ].map((model) => (
+                              <a key={model} href="/products/digital-displays/made-in-usa" className="navbar14_dropdown-link w-dropdown-link"
+                                style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "0.3rem", color: "#111111" }}>
+                                <span style={{ fontWeight: "bold", color: "#111111", fontSize: "12px", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{model}</span>
+                                <span style={{ color: "rgba(0,0,0,0.3)", fontSize: "11px", flexShrink: 0 }}>›</span>
+                              </a>
+                            ))}
+                          </div>
+                        </div>
                       </div>
                     </nav>{" "}
                   </div>{" "}
@@ -258,14 +262,12 @@ export default function Page() {
                       className="navbar14_dropdown-list w-dropdown-list"
                       style={{
                         width: "320px",
-                        padding: "1rem",
-                        backgroundColor: "#ffffff29",
-                        color: "#ffffff",
-                        borderRadius: "12px",
-                        border: "1px solid rgba(255, 255, 255, 0.1)",
-                        boxShadow: "0 8px 32px rgba(0, 0, 0, 0.2)",
-                        backdropFilter: "saturate(180%) blur(1.5rem)",
-                        WebkitBackdropFilter: "saturate(180%) blur(1.5rem)",
+                        padding: "1.5rem",
+                        backgroundColor: "#ffffff",
+                        color: "#111111",
+                        borderRadius: "14px",
+                        border: "1px solid rgba(0,0,0,0.08)",
+                        boxShadow: "0 16px 48px rgba(0,0,0,0.14)",
                       }}
                     >
                       {" "}
@@ -290,7 +292,7 @@ export default function Page() {
                         >
                           {" "}
                           <span
-                            style={{ fontWeight: "bold", color: "inherit" }}
+                            style={{ fontWeight: "bold", color: "#111111" }}
                           >
                             Company Profile
                           </span>{" "}
@@ -309,7 +311,7 @@ export default function Page() {
                         >
                           {" "}
                           <span
-                            style={{ fontWeight: "bold", color: "inherit" }}
+                            style={{ fontWeight: "bold", color: "#111111" }}
                           >
                             Our Markets
                           </span>{" "}
@@ -328,7 +330,7 @@ export default function Page() {
                         >
                           {" "}
                           <span
-                            style={{ fontWeight: "bold", color: "inherit" }}
+                            style={{ fontWeight: "bold", color: "#111111" }}
                           >
                             Annual Returns
                           </span>{" "}
@@ -347,7 +349,7 @@ export default function Page() {
                         >
                           {" "}
                           <span
-                            style={{ fontWeight: "bold", color: "inherit" }}
+                            style={{ fontWeight: "bold", color: "#111111" }}
                           >
                             Quality &amp; Certifications
                           </span>{" "}
@@ -366,7 +368,7 @@ export default function Page() {
                         >
                           {" "}
                           <span
-                            style={{ fontWeight: "bold", color: "inherit" }}
+                            style={{ fontWeight: "bold", color: "#111111" }}
                           >
                             Catalogues
                           </span>{" "}
@@ -385,7 +387,7 @@ export default function Page() {
                         >
                           {" "}
                           <span
-                            style={{ fontWeight: "bold", color: "inherit" }}
+                            style={{ fontWeight: "bold", color: "#111111" }}
                           >
                             Careers
                           </span>{" "}
@@ -404,7 +406,7 @@ export default function Page() {
                         >
                           {" "}
                           <span
-                            style={{ fontWeight: "bold", color: "inherit" }}
+                            style={{ fontWeight: "bold", color: "#111111" }}
                           >
                             Blogs
                           </span>{" "}
