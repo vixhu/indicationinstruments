@@ -7910,8 +7910,8 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-                <div className="case-studies-slider-navigation" style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
-                  <div className="case-studies-slider-navigation-item is-prev-button">
+                <div className="case-studies-slider-navigation" style={{ display: 'flex', flexDirection: 'row', gap: '1rem', alignItems: 'center' }}>
+                  <div className="case-studies-slider-navigation-item is-prev-button" style={{ display: 'flex', alignItems: 'center' }}>
                     <div className="case-studies-slider-navigation-item-arrow w-embed">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -7930,7 +7930,7 @@ export default function Page() {
                       </svg>
                     </div>
                   </div>
-                  <div className="case-studies-slider-navigation-item is-next-button">
+                  <div className="case-studies-slider-navigation-item is-next-button" style={{ display: 'flex', alignItems: 'center' }}>
                     <div className="case-studies-slider-navigation-item-arrow w-embed">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -7955,7 +7955,7 @@ export default function Page() {
                 <style
                   dangerouslySetInnerHTML={{
                     __html:
-                      "\n.case-studies-slider .swiper-slide {\n  transition: transform 0.6s cubic-bezier(0.42, 0, 0.2, 1), opacity 0.6s cubic-bezier(0.42, 0, 0.2, 1);\n  opacity: 0.5;\n}\n.case-studies-slider .swiper-slide-active {\n  opacity: 1;\n}\n",
+                      "\n.case-studies-slider .swiper-slide {\n  transition: transform 0.6s cubic-bezier(0.42, 0, 0.2, 1), opacity 0.6s cubic-bezier(0.42, 0, 0.2, 1);\n  opacity: 0.5;\n}\n.case-studies-slider .swiper-slide-active {\n  opacity: 1;\n}\n.case-studies-slider-navigation {\n  display: flex !important;\n  flex-direction: row !important;\n  align-items: center !important;\n  gap: 1rem !important;\n}\n.case-studies-slider-navigation-item {\n  display: flex !important;\n  align-items: center !important;\n}\n",
                   }}
                 />
               </div>
@@ -7966,6 +7966,12 @@ export default function Page() {
         </main>
         <footer data-theme="light" className="footer-section">
           <style dangerouslySetInnerHTML={{ __html: `
+            .footer-bottom {
+              display: flex !important;
+              flex-direction: column !important;
+              align-items: flex-start !important;
+              gap: 2rem !important;
+            }
             @media (max-width: 991px) {
               .footer-top {
                 display: flex !important;
@@ -7981,13 +7987,22 @@ export default function Page() {
               .footer-contact-details { order: 4 !important; margin-top: 0 !important; }
               .footer-top-newsletter { order: 5 !important; }
 
+              .footer-bottom {
+                align-items: center !important;
+              }
               .footer-bottom-left {
                 display: flex !important;
                 flex-wrap: wrap !important;
                 gap: 0.75rem !important;
                 justify-content: center !important;
-                margin-bottom: 2rem !important;
               }
+              .btn-youtube { order: 1 !important; }
+              .btn-terms { order: 2 !important; }
+              .btn-csr { order: 3 !important; }
+              .mobile-flex-break { order: 4 !important; display: block !important; }
+              .btn-linkedin { order: 5 !important; }
+              .btn-privacy { order: 6 !important; }
+              .btn-cookie { order: 7 !important; }
               .is-date {
                 display: flex !important;
                 flex-direction: column !important;
@@ -8400,69 +8415,10 @@ export default function Page() {
               className="footer-bottom-left"
             >
               <a
-                aria-label="YouTube"
-                href="https://www.youtube.com/@indication"
-                target="_blank"
-                className="footer-link bottom is-social w-inline-block"
-              >
-                <div className="icon-embed-xsmall w-embed">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="100%"
-                    height="100%"
-                    viewBox="0 0 24 24"
-                    fill="currentColor"
-                    preserveAspectRatio="xMidYMid meet"
-                    aria-hidden="true"
-                    role="img"
-                  >
-                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
-                  </svg>
-                </div>
-              </a>
-              <a href="/terms" className="btn-icon-link _w-auto w-inline-block">
-                <div className="btn-icon-content _w-auto is-footer">
-                  <div className="btn-icon-content__mask">
-                    <span
-                      data-button-anim-target
-                      className="btn-icon-content__text lowercase bottom"
-                    >
-                      Terms of Service
-                    </span>
-                  </div>
-                  <div
-                    data-button-anim-target
-                    className="btn-icon-content__bg _w-full is-footer"
-                  />
-                </div>
-              </a>
-              <a
-                href="/csr-policy"
-                className="btn-icon-link _w-auto w-inline-block"
-              >
-                <div className="btn-icon-content _w-auto is-footer">
-                  <div className="btn-icon-content__mask">
-                    <span
-                      data-button-anim-target
-                      className="btn-icon-content__text lowercase bottom"
-                    >
-                      CSR Policy
-                    </span>
-                  </div>
-                  <div
-                    data-button-anim-target
-                    className="btn-icon-content__bg _w-full is-footer"
-                  />
-                </div>
-              </a>
-
-              <div style={{ flexBasis: "100%", height: 0 }}></div>
-
-              <a
                 aria-label="Linkedin"
                 href="https://www.linkedin.com/company/indication/"
                 target="_blank"
-                className="footer-link bottom is-social w-inline-block"
+                className="footer-link bottom is-social w-inline-block btn-linkedin"
               >
                 <div className="icon-embed-xsmall w-embed">
                   <svg
@@ -8483,8 +8439,30 @@ export default function Page() {
                 </div>
               </a>
               <a
+                aria-label="YouTube"
+                href="https://www.youtube.com/@indication"
+                target="_blank"
+                className="footer-link bottom is-social w-inline-block btn-youtube"
+              >
+                <div className="icon-embed-xsmall w-embed">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    height="100%"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    preserveAspectRatio="xMidYMid meet"
+                    aria-hidden="true"
+                    role="img"
+                  >
+                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                  </svg>
+                </div>
+              </a>
+              <div style={{ flexBasis: "100%", height: 0, display: "none" }} className="mobile-flex-break"></div>
+              <a
                 href="/privacy"
-                className="btn-icon-link _w-auto w-inline-block"
+                className="btn-icon-link _w-auto w-inline-block btn-privacy"
               >
                 <div className="btn-icon-content _w-auto is-footer">
                   <div className="btn-icon-content__mask">
@@ -8501,9 +8479,44 @@ export default function Page() {
                   />
                 </div>
               </a>
+              <a href="/terms" className="btn-icon-link _w-auto w-inline-block btn-terms">
+                <div className="btn-icon-content _w-auto is-footer">
+                  <div className="btn-icon-content__mask">
+                    <span
+                      data-button-anim-target
+                      className="btn-icon-content__text lowercase bottom"
+                    >
+                      Terms of Service
+                    </span>
+                  </div>
+                  <div
+                    data-button-anim-target
+                    className="btn-icon-content__bg _w-full is-footer"
+                  />
+                </div>
+              </a>
+              <a
+                href="/csr-policy"
+                className="btn-icon-link _w-auto w-inline-block btn-csr"
+              >
+                <div className="btn-icon-content _w-auto is-footer">
+                  <div className="btn-icon-content__mask">
+                    <span
+                      data-button-anim-target
+                      className="btn-icon-content__text lowercase bottom"
+                    >
+                      CSR Policy
+                    </span>
+                  </div>
+                  <div
+                    data-button-anim-target
+                    className="btn-icon-content__bg _w-full is-footer"
+                  />
+                </div>
+              </a>
               <a
                 href="/cookie-policy"
-                className="btn-icon-link _w-auto w-inline-block"
+                className="btn-icon-link _w-auto w-inline-block btn-cookie"
               >
                 <div className="btn-icon-content _w-auto is-footer">
                   <div className="btn-icon-content__mask">
@@ -8525,7 +8538,7 @@ export default function Page() {
               id="w-node-_0a13feda-581c-2b2b-0a8e-8756bb39241e-bb3923cc"
               className="footer-bottom-right"
             >
-              <div className="is-date">
+              <div className="is-date" style={{ display: "flex", flexDirection: "row", flexWrap: "wrap", gap: "0.5rem", paddingBottom: "2rem" }}>
                 <div className="opacity-40 t-paragraph-4-rg">
                   © <span className="copyright-year">2026</span> Indication. All
                   Rights Reserved.
