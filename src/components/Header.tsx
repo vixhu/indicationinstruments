@@ -19,7 +19,7 @@ export default function Header() {
           data-easing2="ease"
           data-easing="ease"
           data-collapse="medium"
-          data-w-id="2564de9d-aa3b-bdce-121f-50b4dfb3390f"
+          
           role="banner"
           data-duration={400}
           data-distance="-2em"
@@ -70,7 +70,7 @@ export default function Header() {
                   <a
                     href="/"
                     aria-current="page"
-                    className="navbar14_link w-nav-link w--current"
+                    style={{ color: "#111111" }} className="navbar14_link w-nav-link w--current" style={{ color: "#111111" }}
                   >
                     Home
                   </a>{" "}
@@ -80,7 +80,7 @@ export default function Header() {
                     className="navbar14_menu-dropdown w-dropdown"
                   >
                     {" "}
-                    <div className="navbar14_dropdown-toggle w-dropdown-toggle">
+                    <div className="navbar14_dropdown-toggle w-dropdown-toggle" style={{ color: "#111111" }}>
                       {" "}
                       <div>Products</div>{" "}
                       <div className="dropdown-chevron is-nav w-embed">
@@ -203,7 +203,7 @@ export default function Header() {
                     className="navbar14_menu-dropdown w-dropdown"
                   >
                     {" "}
-                    <div className="navbar14_dropdown-toggle w-dropdown-toggle">
+                    <div className="navbar14_dropdown-toggle w-dropdown-toggle" style={{ color: "#111111" }}>
                       {" "}
                       <div>Company</div>{" "}
                       <div className="dropdown-chevron is-nav w-embed">
@@ -382,7 +382,7 @@ export default function Header() {
                       </div>
                     </nav>{" "}
                   </div>{" "}
-                  <a href="/technology" className="navbar14_link w-nav-link">
+                  <a href="/technology" style={{ color: "#111111" }} className="navbar14_link w-nav-link" style={{ color: "#111111" }}>
                     Technology
                   </a>
                 </div>
