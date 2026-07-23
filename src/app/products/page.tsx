@@ -128,7 +128,7 @@ export default function Page() {
                               data-button-anim-target
                               className="btn-icon-content__text"
                             >
-                              Talk to our Team
+                              Request Datasheet
                             </span>
                           </div>
                           <div
@@ -192,6 +192,9 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
+                <div className="t-paragraph-1-rg" style={{ marginTop: "25vh", width: "100%", textAlign: "left", position: "relative", zIndex: 10 }}>
+                  Indication Instruments offers the L4A Instrument Cluster, a robust and intelligent vehicle instrumentation solution designed for commercial vehicles, agricultural machinery, construction equipment, mining vehicles, and off-highway applications. The L4A combines four high-precision Sonceboz stepper motor gauges with a centrally positioned 5-inch monochrome EBN display, providing operators with accurate vehicle information, system diagnostics, and warning notifications in a single integrated dashboard.
+                </div>
                 <div className="home-hero_buttons">
                   <div className="home-hero_sticky-button-wrapper padding-global padding-section-small">
                     <div
@@ -250,12 +253,8 @@ export default function Page() {
                     <div
                       id="w-node-_864296f9-3b7e-3134-0cd7-4af987d45a70-bcfd0c37"
                       className="home-hero_subtext-text padding-bottom"
+                      style={{ display: "none" }}
                     >
-                      <p data-reveal="true" className="t-paragraph-1-rg">
-                        Your sidekick in the biology lab. It performs every
-                        physical task of your research with speed, precision,
-                        and reliability.
-                      </p>
                     </div>
                     <div className="margin-top margin-24">
                       <a
