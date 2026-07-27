@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -389,7 +389,7 @@ export default function Page() {
               <div className="container-large">
                 <div className="padding-vertical padding-mobile-48" style={{ paddingTop: '2rem', paddingBottom: '4rem' }}>
                   <div className="robot_component">
-<div className="team-heading" style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '1.5rem', marginBottom: '0rem' }}>
+                    <div className="team-heading" style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '1.5rem', marginBottom: '0rem' }}>
                       <div className="team-heading-left" style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '1rem', width: '100%' }}>
                         <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
                           <div className="icon-embed-custom w-embed">
@@ -447,7 +447,7 @@ export default function Page() {
                               </div>
                             </div>
                             <div className="robot_grid-item-right">
-                              <h3 className="t-heading-6-rg">Four Precision Gauges</h3>
+                              <h3 className="t-heading-6-rg">Technical Specifications</h3>
                               <div className="t-paragraph-3-rg hide-tablet">
                                 Equipped with Sonceboz stepper motor-driven gauges that provide smooth, accurate, and dependable readings of essential vehicle parameters.
                               </div>
@@ -797,118 +797,118 @@ export default function Page() {
                         </div>
                       </div>
                     </div>
-                    </div>
-                  </div>
-                  <div className="robot-btn-wrapper">
-                    <a
-                      href="#features"
-                      className="button scroll-to is-transparent is-dark w-inline-block"
-                    >
-                      <p>discover more</p>
-                      <div className="scroll-to-icon w-embed">
-                        <svg
-                          width={36}
-                          height={36}
-                          viewBox="0 0 36 36"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                        >
-                          <rect
-                            width={36}
-                            height={36}
-                            rx={2}
-                            fill="currentColor"
-                          />
-                          <path
-                            d="M17.1549 20.621L17.1549 13L18.8451 13L18.8451 20.621L21.125 18.7217L21.125 20.561L18.2948 23L17.7052 23L14.875 20.561L14.875 18.7217L17.1549 20.621Z"
-                            fill="#0C0C0C"
-                          />
-                        </svg>
-                      </div>
-                    </a>
-                    <div className="automated-platform-item-border" />
-                  </div>
-                  <div className="hide-embed-code w-embed w-script">
-                    <style
-                      dangerouslySetInnerHTML={{
-                        __html:
-                          "\n@media (min-width: 992px) {\n\n  /* IMAGES ΓÇö instant switch (no fade) */\n  .robot_grid-item-image-wrapper {\n    opacity: 0;\n    transition: none; /* ≡ƒöÑ removed fade */\n    will-change: auto;\n  }\n\n  .robot_grid-item.is-active .robot_grid-item-image-wrapper {\n    opacity: 1;\n  }\n\n  .robot_grid-item.is-leaving .robot_grid-item-image-wrapper {\n    opacity: 0;\n  }\n\n  /* underline stays animated */\n  .robot_grid-item-bottom-line {\n    transition: opacity 0.45s cubic-bezier(0.33, 0, 0.2, 1),\n                width 0.45s cubic-bezier(0.33, 0, 0.2, 1);\n    opacity: 0;\n    width: 0%;\n  }\n\n  .robot_grid-item.is-active .robot_grid-item-bottom-line {\n    width: 100%;\n    opacity: 1;\n  }\n  \n  .robot_grid-item.is-right .robot_grid-item-bottom-line {\n    align-self: end;\n  }\n}\n",
-                      }}
-                    />
-                    <style
-                      dangerouslySetInnerHTML={{
-                        __html:
-                          "\n@media (max-width: 991px) {\n\t.robot_grid-item-arrow-down {\n    transition: transform 0.3s ease;\n    transform: rotate(0deg);\n  }\n\n  .robot_grid-item.is-open .robot_grid-item-arrow-down {\n    transform: rotate(180deg);\n  }\n  .robot_grid-item-accordion-content {\n    max-height: 0px;\n    overflow: hidden;\n    transition: max-height 0.45s cubic-bezier(0.42, 0, 0.2, 1);\n  }\n\n  .robot_grid-item.is-open .robot_grid-item-accordion-content {\n    max-height: 1000px;\n  }\n\n}\n",
-                      }}
-                    />
                   </div>
                 </div>
+                <div className="robot-btn-wrapper">
+                  <a
+                    href="#features"
+                    className="button scroll-to is-transparent is-dark w-inline-block"
+                  >
+                    <p>discover more</p>
+                    <div className="scroll-to-icon w-embed">
+                      <svg
+                        width={36}
+                        height={36}
+                        viewBox="0 0 36 36"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <rect
+                          width={36}
+                          height={36}
+                          rx={2}
+                          fill="currentColor"
+                        />
+                        <path
+                          d="M17.1549 20.621L17.1549 13L18.8451 13L18.8451 20.621L21.125 18.7217L21.125 20.561L18.2948 23L17.7052 23L14.875 20.561L14.875 18.7217L17.1549 20.621Z"
+                          fill="#0C0C0C"
+                        />
+                      </svg>
+                    </div>
+                  </a>
+                  <div className="automated-platform-item-border" />
+                </div>
+                <div className="hide-embed-code w-embed w-script">
+                  <style
+                    dangerouslySetInnerHTML={{
+                      __html:
+                        "\n@media (min-width: 992px) {\n\n  /* IMAGES ΓÇö instant switch (no fade) */\n  .robot_grid-item-image-wrapper {\n    opacity: 0;\n    transition: none; /* ≡ƒöÑ removed fade */\n    will-change: auto;\n  }\n\n  .robot_grid-item.is-active .robot_grid-item-image-wrapper {\n    opacity: 1;\n  }\n\n  .robot_grid-item.is-leaving .robot_grid-item-image-wrapper {\n    opacity: 0;\n  }\n\n  /* underline stays animated */\n  .robot_grid-item-bottom-line {\n    transition: opacity 0.45s cubic-bezier(0.33, 0, 0.2, 1),\n                width 0.45s cubic-bezier(0.33, 0, 0.2, 1);\n    opacity: 0;\n    width: 0%;\n  }\n\n  .robot_grid-item.is-active .robot_grid-item-bottom-line {\n    width: 100%;\n    opacity: 1;\n  }\n  \n  .robot_grid-item.is-right .robot_grid-item-bottom-line {\n    align-self: end;\n  }\n}\n",
+                    }}
+                  />
+                  <style
+                    dangerouslySetInnerHTML={{
+                      __html:
+                        "\n@media (max-width: 991px) {\n\t.robot_grid-item-arrow-down {\n    transition: transform 0.3s ease;\n    transform: rotate(0deg);\n  }\n\n  .robot_grid-item.is-open .robot_grid-item-arrow-down {\n    transform: rotate(180deg);\n  }\n  .robot_grid-item-accordion-content {\n    max-height: 0px;\n    overflow: hidden;\n    transition: max-height 0.45s cubic-bezier(0.42, 0, 0.2, 1);\n  }\n\n  .robot_grid-item.is-open .robot_grid-item-accordion-content {\n    max-height: 1000px;\n  }\n\n}\n",
+                    }}
+                  />
+                </div>
               </div>
+            </div>
           </section>
-          
-  <section className="tech-specs-section padding-global padding-section-large" data-theme="light">
-    <div className="container-large">
-      <div className="margin-bottom margin-xlarge">
-        <h2 className="t-heading-2-md">Technical Specifications</h2>
-      </div>
-      <div className="w-layout-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '3rem 2rem' }}>
-        {[
-          { title: 'Gauges', desc: '4 Sonceboz stepper motor driven gauges' },
-          { title: 'Inputs', desc: '24 Digital Inputs, 5 Analog Inputs' },
-          { title: 'Display', desc: '100 mm × 75 mm Monochrome EBN Type 5' },
-          { title: 'Warning', desc: 'Multitone Buzzer' },
-          { title: 'Connectors', desc: '32-pin & 26-pin TE connectors' },
-          { title: 'Protection', desc: 'Water & Dust Protection (ISO 9000 Part 16)' },
-          { title: 'Communication', desc: '1 CAN 2.0B Channel' },
-          { title: 'Software Update', desc: 'UDS Boot Loader' },
-        ].map((item, index) => (
-          <div key={index} style={{ borderTop: '2px solid #C6203F', paddingTop: '1.5rem' }}>
-            <h3 className="t-heading-6-rg" style={{ fontWeight: '600', marginBottom: '0.75rem', color: '#000' }}>
-              {item.title}
-            </h3>
-            <p className="t-paragraph-1-rg" style={{ color: 'rgba(0, 0, 0, 0.7)', margin: 0 }}>
-              {item.desc}
-            </p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
 
-          
-  <section className="about-section padding-global padding-section-large" style={{ backgroundColor: '#111', color: '#fff' }}>
-    <div className="container-large">
-      <div className="w-layout-grid" style={{ gridTemplateColumns: '1fr 1fr', gap: '4rem' }}>
-        <div>
-          <h2 className="t-heading-2-md margin-bottom margin-medium">Why Choose L4A</h2>
-          <ul style={{ listStyleType: 'disc', paddingLeft: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1rem' }} className="t-paragraph-1-rg">
-            <li>Designed for commercial and heavy-duty vehicle applications</li>
-            <li>Combines analogue gauges with centralized digital display</li>
-            <li>High-quality Sonceboz stepper motor technology</li>
-            <li>Reliable CAN Bus communication architecture</li>
-            <li>Extensive analog & digital vehicle monitoring</li>
-            <li>Integrated multi-tone warning system</li>
-            <li>Firmware upgrade support via UDS Boot Loader</li>
-            <li>Plug-and-play installation</li>
-            <li>Rugged EMC-compliant construction</li>
-            <li>Backed by Indication Instruments' automotive instrumentation expertise</li>
-          </ul>
-        </div>
-        <div>
-          <h2 className="t-heading-2-md margin-bottom margin-medium">Suitable For</h2>
-          <ul style={{ listStyleType: 'disc', paddingLeft: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1rem' }} className="t-paragraph-1-rg">
-            <li>Commercial vehicles</li>
-            <li>Agricultural machinery</li>
-            <li>Construction equipment</li>
-            <li>Mining vehicles</li>
-            <li>Off-highway vehicles</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+          <section className="tech-specs-section padding-global padding-section-large" data-theme="light">
+            <div className="container-large">
+              <div className="margin-bottom margin-xlarge">
+                <h2 className="t-heading-2-md">Technical Specifications</h2>
+              </div>
+              <div className="w-layout-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '3rem 2rem' }}>
+                {[
+                  { title: 'Gauges', desc: '4 Sonceboz stepper motor driven gauges' },
+                  { title: 'Inputs', desc: '24 Digital Inputs, 5 Analog Inputs' },
+                  { title: 'Display', desc: '100 mm × 75 mm Monochrome EBN Type 5' },
+                  { title: 'Warning', desc: 'Multitone Buzzer' },
+                  { title: 'Connectors', desc: '32-pin & 26-pin TE connectors' },
+                  { title: 'Protection', desc: 'Water & Dust Protection (ISO 9000 Part 16)' },
+                  { title: 'Communication', desc: '1 CAN 2.0B Channel' },
+                  { title: 'Software Update', desc: 'UDS Boot Loader' },
+                ].map((item, index) => (
+                  <div key={index} style={{ borderTop: '2px solid #C6203F', paddingTop: '1.5rem' }}>
+                    <h3 className="t-heading-6-rg" style={{ fontWeight: '600', marginBottom: '0.75rem', color: '#000' }}>
+                      {item.title}
+                    </h3>
+                    <p className="t-paragraph-1-rg" style={{ color: 'rgba(0, 0, 0, 0.7)', margin: 0 }}>
+                      {item.desc}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
 
-          
+
+          <section className="about-section padding-global padding-section-large" style={{ backgroundColor: '#111', color: '#fff' }}>
+            <div className="container-large">
+              <div className="w-layout-grid" style={{ gridTemplateColumns: '1fr 1fr', gap: '4rem' }}>
+                <div>
+                  <h2 className="t-heading-2-md margin-bottom margin-medium">Why Choose L4A</h2>
+                  <ul style={{ listStyleType: 'disc', paddingLeft: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1rem' }} className="t-paragraph-1-rg">
+                    <li>Designed for commercial and heavy-duty vehicle applications</li>
+                    <li>Combines analogue gauges with centralized digital display</li>
+                    <li>High-quality Sonceboz stepper motor technology</li>
+                    <li>Reliable CAN Bus communication architecture</li>
+                    <li>Extensive analog & digital vehicle monitoring</li>
+                    <li>Integrated multi-tone warning system</li>
+                    <li>Firmware upgrade support via UDS Boot Loader</li>
+                    <li>Plug-and-play installation</li>
+                    <li>Rugged EMC-compliant construction</li>
+                    <li>Backed by Indication Instruments' automotive instrumentation expertise</li>
+                  </ul>
+                </div>
+                <div>
+                  <h2 className="t-heading-2-md margin-bottom margin-medium">Suitable For</h2>
+                  <ul style={{ listStyleType: 'disc', paddingLeft: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1rem' }} className="t-paragraph-1-rg">
+                    <li>Commercial vehicles</li>
+                    <li>Agricultural machinery</li>
+                    <li>Construction equipment</li>
+                    <li>Mining vehicles</li>
+                    <li>Off-highway vehicles</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </section>
+
+
           <div className="hide-embed-code w-embed w-script">
             <style
               dangerouslySetInnerHTML={{
@@ -950,48 +950,48 @@ export default function Page() {
               </div>
             </div>
           </div>
-        
-  <section className="datasheet-request-section padding-global padding-section-large" style={{ backgroundColor: '#fff', color: '#000' }}>
-    <div className="container-large">
-      <div className="w-layout-grid" style={{ gridTemplateColumns: '1fr 1fr', gap: '4rem' }}>
-        <div>
-          <h2 className="t-heading-2-md margin-bottom margin-medium">Request the Data Sheet</h2>
-          <p className="t-paragraph-1-rg margin-bottom margin-large">Send your information and receive the technical documentation and pricing structure.</p>
-          
-          <div className="contact-info t-paragraph-1-rg">
-            <p style={{ fontWeight: 'bold' }}>Email</p>
-            <p className="margin-bottom margin-medium"><a href="mailto:sales@indicationinstruments.com" style={{ textDecoration: 'underline' }}>sales@indicationinstruments.com</a></p>
-            
-            <p style={{ fontWeight: 'bold' }}>Phone</p>
-            <p>+91 9810607901</p>
-          </div>
-        </div>
-        
-        <div style={{ backgroundColor: '#f9f9f9', padding: '2rem', borderRadius: '12px', border: '1px solid #eee' }}>
-          <form style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-            <div>
-              <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500' }}>Full Name</label>
-              <input type="text" placeholder="John Doe" style={{ width: '100%', padding: '0.75rem', borderRadius: '6px', border: '1px solid #ccc' }} required />
+
+          <section className="datasheet-request-section padding-global padding-section-large" style={{ backgroundColor: '#fff', color: '#000' }}>
+            <div className="container-large">
+              <div className="w-layout-grid" style={{ gridTemplateColumns: '1fr 1fr', gap: '4rem' }}>
+                <div>
+                  <h2 className="t-heading-2-md margin-bottom margin-medium">Request the Data Sheet</h2>
+                  <p className="t-paragraph-1-rg margin-bottom margin-large">Send your information and receive the technical documentation and pricing structure.</p>
+
+                  <div className="contact-info t-paragraph-1-rg">
+                    <p style={{ fontWeight: 'bold' }}>Email</p>
+                    <p className="margin-bottom margin-medium"><a href="mailto:sales@indicationinstruments.com" style={{ textDecoration: 'underline' }}>sales@indicationinstruments.com</a></p>
+
+                    <p style={{ fontWeight: 'bold' }}>Phone</p>
+                    <p>+91 9810607901</p>
+                  </div>
+                </div>
+
+                <div style={{ backgroundColor: '#f9f9f9', padding: '2rem', borderRadius: '12px', border: '1px solid #eee' }}>
+                  <form style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+                    <div>
+                      <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500' }}>Full Name</label>
+                      <input type="text" placeholder="John Doe" style={{ width: '100%', padding: '0.75rem', borderRadius: '6px', border: '1px solid #ccc' }} required />
+                    </div>
+                    <div>
+                      <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500' }}>Email</label>
+                      <input type="email" placeholder="john@example.com" style={{ width: '100%', padding: '0.75rem', borderRadius: '6px', border: '1px solid #ccc' }} required />
+                    </div>
+                    <div>
+                      <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500' }}>Phone Number</label>
+                      <input type="tel" placeholder="+1 (555) 000-0000" style={{ width: '100%', padding: '0.75rem', borderRadius: '6px', border: '1px solid #ccc' }} required />
+                    </div>
+                    <div>
+                      <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500' }}>Message</label>
+                      <textarea rows={4} defaultValue="I would like to request the datasheet for L4A." style={{ width: '100%', padding: '0.75rem', borderRadius: '6px', border: '1px solid #ccc', resize: 'vertical' }} required></textarea>
+                    </div>
+                    <button type="button" style={{ backgroundColor: '#C6203F', color: 'white', padding: '1rem', borderRadius: '6px', fontWeight: '600', border: 'none', cursor: 'pointer', transition: 'background-color 0.2s' }}  >Request Datasheet</button>
+                  </form>
+                </div>
+              </div>
             </div>
-            <div>
-              <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500' }}>Email</label>
-              <input type="email" placeholder="john@example.com" style={{ width: '100%', padding: '0.75rem', borderRadius: '6px', border: '1px solid #ccc' }} required />
-            </div>
-            <div>
-              <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500' }}>Phone Number</label>
-              <input type="tel" placeholder="+1 (555) 000-0000" style={{ width: '100%', padding: '0.75rem', borderRadius: '6px', border: '1px solid #ccc' }} required />
-            </div>
-            <div>
-              <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500' }}>Message</label>
-              <textarea rows={4} defaultValue="I would like to request the datasheet for L4A." style={{ width: '100%', padding: '0.75rem', borderRadius: '6px', border: '1px solid #ccc', resize: 'vertical' }} required></textarea>
-            </div>
-            <button type="button" style={{ backgroundColor: '#C6203F', color: 'white', padding: '1rem', borderRadius: '6px', fontWeight: '600', border: 'none', cursor: 'pointer', transition: 'background-color 0.2s' }}  >Request Datasheet</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
+          </section>
+        </main>
       </div>
     </>
   );

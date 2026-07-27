@@ -59,3 +59,89 @@ body {
   padding-left: 2rem !important;
   padding-right: 2rem !important;
 }
+
+.l4a-specifications-grid {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+  border: 1px solid rgba(12, 12, 12, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.l4a-specifications-grid__item {
+  min-height: 9.25rem;
+  padding: 2rem 1.75rem;
+  border-right: 1px solid rgba(12, 12, 12, 0.1);
+  border-bottom: 1px solid rgba(12, 12, 12, 0.1);
+}
+
+.l4a-specifications-grid__item:nth-child(4n) {
+  border-right: 0;
+}
+
+.l4a-specifications-grid__item:nth-child(n + 5) {
+  border-bottom: 0;
+}
+
+.l4a-specifications-grid__label {
+  margin-bottom: 0.75rem;
+  color: #c6203f;
+  text-transform: uppercase;
+}
+
+.l4a-specifications-grid__value {
+  max-width: 15rem;
+  color: #0c0c0c;
+}
+
+@media screen and (max-width: 991px) {
+  .l4a-specifications-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .l4a-specifications-grid__item:nth-child(4n) {
+    border-right: 1px solid rgba(12, 12, 12, 0.1);
+  }
+
+  .l4a-specifications-grid__item:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .l4a-specifications-grid__item:nth-child(n + 5) {
+    border-bottom: 1px solid rgba(12, 12, 12, 0.1);
+  }
+
+  .l4a-specifications-grid__item:nth-child(n + 7) {
+    border-bottom: 0;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .l4a-specifications-grid {
+    grid-template-columns: 1fr;
+    margin-top: 2.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .l4a-specifications-grid__item,
+  .l4a-specifications-grid__item:nth-child(4n),
+  .l4a-specifications-grid__item:nth-child(2n),
+  .l4a-specifications-grid__item:nth-child(n + 5),
+  .l4a-specifications-grid__item:nth-child(n + 7) {
+    min-height: auto;
+    padding: 1.5rem;
+    border-right: 0;
+    border-bottom: 1px solid rgba(12, 12, 12, 0.1);
+  }
+
+  .l4a-specifications-grid__item:last-child {
+    border-bottom: 0;
+  }
+}
