@@ -1,4 +1,4 @@
-﻿import React from "react";
+import React from "react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -846,44 +846,31 @@ export default function Page() {
               </div>
           </section>
           
-  <section className="tech-specs-section padding-global padding-section-large" style={{ backgroundColor: '#f9f9f9', color: '#0c0c0c' }}>
+  <section className="tech-specs-section padding-global padding-section-large" data-theme="light">
     <div className="container-large">
       <div className="margin-bottom margin-xlarge">
         <h2 className="t-heading-2-md">Technical Specifications</h2>
       </div>
-      <div className="w-layout-grid" style={{ gridTemplateColumns: '1fr 1fr', gap: '2rem' }}>
-        <div style={{ padding: '1.5rem', border: '1px solid #e0e0e0', borderRadius: '8px' }}>
-          <h3 className="t-heading-6-rg">Gauges</h3>
-          <p className="t-paragraph-1-rg">4 Sonceboz stepper motor driven gauges</p>
-        </div>
-        <div style={{ padding: '1.5rem', border: '1px solid #e0e0e0', borderRadius: '8px' }}>
-          <h3 className="t-heading-6-rg">Inputs</h3>
-          <p className="t-paragraph-1-rg">24 Digital Inputs, 5 Analog Inputs</p>
-        </div>
-        <div style={{ padding: '1.5rem', border: '1px solid #e0e0e0', borderRadius: '8px' }}>
-          <h3 className="t-heading-6-rg">Display</h3>
-          <p className="t-paragraph-1-rg">100 mm ├ù 75 mm Monochrome EBN Type 5</p>
-        </div>
-        <div style={{ padding: '1.5rem', border: '1px solid #e0e0e0', borderRadius: '8px' }}>
-          <h3 className="t-heading-6-rg">Warning</h3>
-          <p className="t-paragraph-1-rg">Multitone Buzzer</p>
-        </div>
-        <div style={{ padding: '1.5rem', border: '1px solid #e0e0e0', borderRadius: '8px' }}>
-          <h3 className="t-heading-6-rg">Connectors</h3>
-          <p className="t-paragraph-1-rg">32-pin & 26-pin TE connectors</p>
-        </div>
-        <div style={{ padding: '1.5rem', border: '1px solid #e0e0e0', borderRadius: '8px' }}>
-          <h3 className="t-heading-6-rg">Protection</h3>
-          <p className="t-paragraph-1-rg">Water & Dust Protection (ISO 9000 Part 16)</p>
-        </div>
-        <div style={{ padding: '1.5rem', border: '1px solid #e0e0e0', borderRadius: '8px' }}>
-          <h3 className="t-heading-6-rg">Communication</h3>
-          <p className="t-paragraph-1-rg">1 CAN 2.0B Channel</p>
-        </div>
-        <div style={{ padding: '1.5rem', border: '1px solid #e0e0e0', borderRadius: '8px' }}>
-          <h3 className="t-heading-6-rg">Software Update</h3>
-          <p className="t-paragraph-1-rg">UDS Boot Loader</p>
-        </div>
+      <div className="w-layout-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '3rem 2rem' }}>
+        {[
+          { title: 'Gauges', desc: '4 Sonceboz stepper motor driven gauges' },
+          { title: 'Inputs', desc: '24 Digital Inputs, 5 Analog Inputs' },
+          { title: 'Display', desc: '100 mm × 75 mm Monochrome EBN Type 5' },
+          { title: 'Warning', desc: 'Multitone Buzzer' },
+          { title: 'Connectors', desc: '32-pin & 26-pin TE connectors' },
+          { title: 'Protection', desc: 'Water & Dust Protection (ISO 9000 Part 16)' },
+          { title: 'Communication', desc: '1 CAN 2.0B Channel' },
+          { title: 'Software Update', desc: 'UDS Boot Loader' },
+        ].map((item, index) => (
+          <div key={index} style={{ borderTop: '2px solid #C6203F', paddingTop: '1.5rem' }}>
+            <h3 className="t-heading-6-rg" style={{ fontWeight: '600', marginBottom: '0.75rem', color: '#000' }}>
+              {item.title}
+            </h3>
+            <p className="t-paragraph-1-rg" style={{ color: 'rgba(0, 0, 0, 0.7)', margin: 0 }}>
+              {item.desc}
+            </p>
+          </div>
+        ))}
       </div>
     </div>
   </section>
