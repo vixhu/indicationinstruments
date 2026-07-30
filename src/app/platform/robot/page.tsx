@@ -3354,12 +3354,72 @@ export default function Page() {
               </div>
             </div>
           </section>
-          <section data-theme="dark" className="cta-section">
+          <section
+            data-theme="dark"
+            className="cta-section"
+            style={{
+              backgroundColor: "#0C0C0C",
+              marginBottom: "8rem",
+              position: "relative",
+              zIndex: 1,
+            }}
+          >
             <div className="padding-global">
               <div className="container-large">
-                <div className="padding-vertical padding-160">
-                  <div className="cta_component">
-                    <div className="cta-heading">
+                <div
+                  className="padding-vertical padding-160"
+                  style={{ paddingTop: "5rem", paddingBottom: "5rem" }}
+                >
+                  <style
+                    dangerouslySetInnerHTML={{
+                      __html: `
+                    .cta-grid-layout {
+                      display: grid;
+                      grid-template-columns: 1fr 1fr;
+                      gap: 4rem;
+                      align-items: start;
+                    }
+                    @media (max-width: 768px) {
+                      .cta-grid-layout {
+                        grid-template-columns: 1fr;
+                      }
+                    }
+                  `,
+                    }}
+                  />
+
+                  <style
+                    dangerouslySetInnerHTML={{
+                      __html: `
+                    .cta-flex-layout {
+                      display: flex;
+                      flex-direction: row;
+                      align-items: flex-start;
+                      gap: 80px;
+                      width: 100%;
+                    }
+                    .cta-left-side {
+                      flex: 0 0 420px;
+                      display: flex;
+                      flex-direction: column;
+                      gap: 0;
+                    }
+                    @media (max-width: 768px) {
+                      .cta-flex-layout {
+                        flex-direction: column;
+                        gap: 40px;
+                      }
+                      .cta-left-side {
+                        flex: none;
+                        width: 100%;
+                      }
+                    }
+                  `,
+                    }}
+                  />
+                  <div className="cta_component cta-flex-layout">
+                    {/* Left side */}
+                    <div className="cta-left-side">
                       <div className="margin-bottom margin-24">
                         <div className="label-group">
                           <div className="label is-black">
@@ -3375,98 +3435,177 @@ export default function Page() {
                                 role="img"
                               >
                                 <circle
-                                  cx={2}
-                                  cy={2}
-                                  r={2}
+                                  cx="2"
+                                  cy="2"
+                                  r="2"
                                   fill="currentColor"
                                 />
                               </svg>
                             </div>
                             <div className="t-label-1-rg text-weight-semibold">
-                              DESIGN
-                            </div>
-                          </div>
-                          <div className="label is-green">
-                            <div className="icon-embed-custom w-embed">
-                              <svg
-                                xmlns="http://www.w3.org/2000/svg"
-                                width="100%"
-                                height="100%"
-                                viewBox="0 0 4 4"
-                                fill="none"
-                                preserveAspectRatio="xMidYMid meet"
-                                aria-hidden="true"
-                                role="img"
-                              >
-                                <circle
-                                  cx={2}
-                                  cy={2}
-                                  r={2}
-                                  fill="currentColor"
-                                />
-                              </svg>
-                            </div>
-                            <div className="t-label-1-rg text-weight-semibold">
-                              Execute
-                            </div>
-                          </div>
-                          <div className="label is-magenta">
-                            <div className="icon-embed-custom w-embed">
-                              <svg
-                                xmlns="http://www.w3.org/2000/svg"
-                                width="100%"
-                                height="100%"
-                                viewBox="0 0 4 4"
-                                fill="none"
-                                preserveAspectRatio="xMidYMid meet"
-                                aria-hidden="true"
-                                role="img"
-                              >
-                                <circle
-                                  cx={2}
-                                  cy={2}
-                                  r={2}
-                                  fill="currentColor"
-                                />
-                              </svg>
-                            </div>
-                            <div className="t-label-1-rg text-weight-semibold">
-                              scale
+                              REQUEST
                             </div>
                           </div>
                         </div>
                       </div>
-                      <h2 className="t-heading-2-md">Request the Data Sheet</h2>
-                    </div>
-                    <div
-                      id="w-node-_7d89bf0f-fdcc-cb91-db12-2b24a2d5de09-a2d5ddef"
-                      className="cta-content"
-                    >
-                      <div
+
+                      <h2 className="t-heading-2-md" style={{ color: "white" }}>
+                        Request the{" "}
+                        <span style={{ color: "#C6203F" }}>data sheet</span>
+                      </h2>
+
+                      <p
                         className="t-paragraph-1-rg"
-                        style={{ marginBottom: "1.5rem" }}
+                        style={{
+                          marginTop: "1.5rem",
+                          opacity: 0.7,
+                          color: "white",
+                        }}
                       >
                         Send us your information and we will email you the
                         technical documentation and pricing structure
                         immediately.
+                      </p>
+
+                      <div
+                        style={{
+                          marginTop: "2.5rem",
+                          display: "flex",
+                          flexDirection: "column",
+                          gap: "1rem",
+                        }}
+                      >
+                        <div
+                          style={{
+                            display: "flex",
+                            alignItems: "center",
+                            gap: "1rem",
+                            padding: "1.25rem 1.5rem",
+                            border: "1px solid rgba(255,255,255,0.1)",
+                            borderRadius: "10px",
+                            background: "rgba(255,255,255,0.04)",
+                          }}
+                        >
+                          <svg
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="#C6203F"
+                            strokeWidth="2"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            style={{ flexShrink: 0 }}
+                          >
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                          </svg>
+                          <div>
+                            <p
+                              style={{
+                                fontSize: "0.7rem",
+                                letterSpacing: "0.15em",
+                                textTransform: "uppercase",
+                                opacity: 0.5,
+                                marginBottom: "4px",
+                                color: "white",
+                              }}
+                            >
+                              EMAIL US
+                            </p>
+                            <p
+                              style={{
+                                fontWeight: 600,
+                                color: "#fff",
+                                margin: 0,
+                              }}
+                            >
+                              sales@indicationinstruments.com
+                            </p>
+                          </div>
+                        </div>
+
+                        <div
+                          style={{
+                            display: "flex",
+                            alignItems: "center",
+                            gap: "1rem",
+                            padding: "1.25rem 1.5rem",
+                            border: "1px solid rgba(255,255,255,0.1)",
+                            borderRadius: "10px",
+                            background: "rgba(255,255,255,0.04)",
+                          }}
+                        >
+                          <svg
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="#C6203F"
+                            strokeWidth="2"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            style={{ flexShrink: 0 }}
+                          >
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                          </svg>
+                          <div>
+                            <p
+                              style={{
+                                fontSize: "0.7rem",
+                                letterSpacing: "0.15em",
+                                textTransform: "uppercase",
+                                opacity: 0.5,
+                                marginBottom: "4px",
+                                color: "white",
+                              }}
+                            >
+                              CALL US
+                            </p>
+                            <p
+                              style={{
+                                fontWeight: 600,
+                                color: "#fff",
+                                margin: 0,
+                              }}
+                            >
+                              +91 9810607901
+                            </p>
+                          </div>
+                        </div>
                       </div>
+                    </div>
+
+                    {/* Right side */}
+                    <div
+                      style={{
+                        width: "100%",
+                        maxWidth: "480px",
+                        marginLeft: "auto",
+                        flex: "none",
+                        background: "rgba(255,255,255,0.04)",
+                        border: "1px solid rgba(255,255,255,0.08)",
+                        borderRadius: "16px",
+                        padding: "2.5rem",
+                      }}
+                    >
                       <form
                         onSubmit={(e) => e.preventDefault()}
                         style={{
-                          display: "grid",
-                          gridTemplateColumns: "1fr 1fr",
-                          gap: "1rem",
-                          width: "100%",
-                          marginBottom: "1.5rem",
+                          display: "flex",
+                          flexDirection: "column",
+                          gap: "1.25rem",
                         }}
                       >
                         <div>
                           <label
                             style={{
                               display: "block",
-                              fontSize: "0.85rem",
-                              marginBottom: "0.25rem",
-                              color: "#ccc",
+                              fontSize: "0.72rem",
+                              letterSpacing: "0.14em",
+                              textTransform: "uppercase",
+                              color: "rgba(255,255,255,0.5)",
+                              marginBottom: "6px",
                             }}
                           >
                             Full Name *
@@ -3477,21 +3616,27 @@ export default function Page() {
                             required
                             style={{
                               width: "100%",
-                              padding: "0.75rem",
-                              borderRadius: "6px",
-                              border: "1px solid rgba(255,255,255,0.2)",
-                              background: "rgba(255,255,255,0.05)",
+                              padding: "0.85rem 1rem",
+                              borderRadius: "8px",
+                              border: "1px solid rgba(255,255,255,0.1)",
+                              background: "rgba(255,255,255,0.06)",
                               color: "#fff",
+                              fontSize: "0.9rem",
+                              fontFamily: "Inter, sans-serif",
+                              outline: "none",
                             }}
                           />
                         </div>
+
                         <div>
                           <label
                             style={{
                               display: "block",
-                              fontSize: "0.85rem",
-                              marginBottom: "0.25rem",
-                              color: "#ccc",
+                              fontSize: "0.72rem",
+                              letterSpacing: "0.14em",
+                              textTransform: "uppercase",
+                              color: "rgba(255,255,255,0.5)",
+                              marginBottom: "6px",
                             }}
                           >
                             Email *
@@ -3502,21 +3647,27 @@ export default function Page() {
                             required
                             style={{
                               width: "100%",
-                              padding: "0.75rem",
-                              borderRadius: "6px",
-                              border: "1px solid rgba(255,255,255,0.2)",
-                              background: "rgba(255,255,255,0.05)",
+                              padding: "0.85rem 1rem",
+                              borderRadius: "8px",
+                              border: "1px solid rgba(255,255,255,0.1)",
+                              background: "rgba(255,255,255,0.06)",
                               color: "#fff",
+                              fontSize: "0.9rem",
+                              fontFamily: "Inter, sans-serif",
+                              outline: "none",
                             }}
                           />
                         </div>
+
                         <div>
                           <label
                             style={{
                               display: "block",
-                              fontSize: "0.85rem",
-                              marginBottom: "0.25rem",
-                              color: "#ccc",
+                              fontSize: "0.72rem",
+                              letterSpacing: "0.14em",
+                              textTransform: "uppercase",
+                              color: "rgba(255,255,255,0.5)",
+                              marginBottom: "6px",
                             }}
                           >
                             Phone Number
@@ -3526,185 +3677,72 @@ export default function Page() {
                             placeholder="+91 8810607901"
                             style={{
                               width: "100%",
-                              padding: "0.75rem",
-                              borderRadius: "6px",
-                              border: "1px solid rgba(255,255,255,0.2)",
-                              background: "rgba(255,255,255,0.05)",
+                              padding: "0.85rem 1rem",
+                              borderRadius: "8px",
+                              border: "1px solid rgba(255,255,255,0.1)",
+                              background: "rgba(255,255,255,0.06)",
                               color: "#fff",
+                              fontSize: "0.9rem",
+                              fontFamily: "Inter, sans-serif",
+                              outline: "none",
                             }}
                           />
                         </div>
+
                         <div>
                           <label
                             style={{
                               display: "block",
-                              fontSize: "0.85rem",
-                              marginBottom: "0.25rem",
-                              color: "#ccc",
-                            }}
-                          >
-                            Website
-                          </label>
-                          <input
-                            type="url"
-                            placeholder="https://company.com"
-                            style={{
-                              width: "100%",
-                              padding: "0.75rem",
-                              borderRadius: "6px",
-                              border: "1px solid rgba(255,255,255,0.2)",
-                              background: "rgba(255,255,255,0.05)",
-                              color: "#fff",
-                            }}
-                          />
-                        </div>
-                        <div style={{ gridColumn: "1 / -1" }}>
-                          <label
-                            style={{
-                              display: "block",
-                              fontSize: "0.85rem",
-                              marginBottom: "0.25rem",
-                              color: "#ccc",
+                              fontSize: "0.72rem",
+                              letterSpacing: "0.14em",
+                              textTransform: "uppercase",
+                              color: "rgba(255,255,255,0.5)",
+                              marginBottom: "6px",
                             }}
                           >
                             Message
                           </label>
                           <textarea
-                            rows={3}
+                            rows={4}
                             defaultValue="I would like to request the datasheet for L4A."
                             style={{
                               width: "100%",
-                              padding: "0.75rem",
-                              borderRadius: "6px",
-                              border: "1px solid rgba(255,255,255,0.2)",
-                              background: "rgba(255,255,255,0.05)",
+                              padding: "0.85rem 1rem",
+                              borderRadius: "8px",
+                              border: "1px solid rgba(255,255,255,0.1)",
+                              background: "rgba(255,255,255,0.06)",
                               color: "#fff",
+                              fontSize: "0.9rem",
+                              fontFamily: "Inter, sans-serif",
+                              outline: "none",
                               resize: "vertical",
                             }}
                           ></textarea>
                         </div>
-                        <div style={{ gridColumn: "1 / -1" }}>
-                          <button
-                            type="submit"
-                            className="button"
-                            style={{
-                              background: "#C6203F",
-                              color: "#fff",
-                              padding: "0.85rem 2rem",
-                              borderRadius: "6px",
-                              fontWeight: 600,
-                              border: "none",
-                              cursor: "pointer",
-                            }}
-                          >
-                            Submit Request
-                          </button>
-                        </div>
-                      </form>
-                      <div
-                        className="t-paragraph-2-rg"
-                        style={{
-                          borderTop: "1px solid rgba(255,255,255,0.1)",
-                          paddingTop: "1rem",
-                        }}
-                      >
-                        <strong>Email:</strong>{" "}
-                        <a
-                          href="mailto:sales@indicationinstruments.com"
-                          style={{ color: "#C6203F" }}
+
+                        <button
+                          type="submit"
+                          style={{
+                            width: "100%",
+                            padding: "1rem",
+                            background: "#C6203F",
+                            color: "#fff",
+                            border: "none",
+                            borderRadius: "8px",
+                            fontSize: "0.85rem",
+                            fontWeight: 700,
+                            letterSpacing: "0.15em",
+                            textTransform: "uppercase",
+                            cursor: "pointer",
+                            marginTop: "0.5rem",
+                          }}
                         >
-                          sales@indicationinstruments.com
-                        </a>{" "}
-                        &nbsp;·&nbsp; <strong>Phone:</strong> +91 8810607901
-                      </div>
-                      <a
-                        href="#request-datasheet"
-                        className="btn-icon-link w-inline-block"
-                      >
-                        <div className="btn-icon-content is-medium is-black">
-                          <div className="btn-icon-content__mask">
-                            <span
-                              data-button-anim-target
-                              className="btn-icon-content__text"
-                            >
-                              Request Data Sheet
-                            </span>
-                          </div>
-                          <div
-                            data-icon-size="normal"
-                            className="btn-icon-icon is-medium"
-                          >
-                            <div
-                              data-button-anim-target
-                              className="btn-icon-icon__bg is-medium"
-                            />
-                            <div className="btn-icon-icon__wrap">
-                              <div className="btn-icon-icon__list">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  viewBox="0 0 10 8"
-                                  fill="none"
-                                  data-button-anim-target
-                                  className="btn-icon-icon__arrow"
-                                >
-                                  <path
-                                    d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  viewBox="0 0 10 8"
-                                  fill="none"
-                                  data-button-anim-target
-                                  className="btn-icon-icon__arrow"
-                                >
-                                  <path
-                                    d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  viewBox="0 0 10 8"
-                                  fill="none"
-                                  data-button-anim-target
-                                  className="btn-icon-icon__arrow"
-                                >
-                                  <path
-                                    d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                            </div>
-                          </div>
-                          <div
-                            data-button-anim-target
-                            className="btn-icon-content__bg is-black"
-                          />
-                        </div>
-                      </a>
+                          Submit Request
+                        </button>
+                      </form>
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-            <div className="cta-section-background-wrapper">
-              <div className="w-embed w-script">
-                <div
-                  className="cta-section-background"
-                  data-spline-placeholder
-                />
-                <style
-                  dangerouslySetInnerHTML={{
-                    __html:
-                      "\n.cta-section-background canvas {\n    width: 100% !important;\n    height: 100% !important;\n    object-fit: cover !important;\n}\n",
-                  }}
-                />
               </div>
             </div>
           </section>
