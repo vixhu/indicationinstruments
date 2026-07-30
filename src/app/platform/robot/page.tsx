@@ -1604,6 +1604,7 @@ export default function Page() {
                               </div>
                             </a>
                           </div>
+
                           <div>
                             <a
                               fs-toc-element="link"
@@ -1618,58 +1619,15 @@ export default function Page() {
                           <div>
                             <a
                               fs-toc-element="link"
-                              href="#tool-changer"
+                              href="#why-us"
                               className="blog-posts-filters-category t-paragraph-4-rg text-weight-medium w-inline-block"
                             >
                               <div className="t-paragraph-4-rg text-weight-medium">
-                                5" EBN Display
+                                Why Us
                               </div>
                             </a>
                           </div>
-                          <div>
-                            <a
-                              fs-toc-element="link"
-                              href="#autocalibration"
-                              className="blog-posts-filters-category t-paragraph-4-rg text-weight-medium w-inline-block"
-                            >
-                              <div className="t-paragraph-4-rg text-weight-medium">
-                                CAN Bus
-                              </div>
-                            </a>
-                          </div>
-                          <div>
-                            <a
-                              fs-toc-element="link"
-                              href="#intermodularity"
-                              className="blog-posts-filters-category t-paragraph-4-rg text-weight-medium w-inline-block"
-                            >
-                              <div className="t-paragraph-4-rg text-weight-medium">
-                                Vehicle Monitoring
-                              </div>
-                            </a>
-                          </div>
-                          <div>
-                            <a
-                              fs-toc-element="link"
-                              href="#deck-system"
-                              className="blog-posts-filters-category t-paragraph-4-rg text-weight-medium w-inline-block"
-                            >
-                              <div className="t-paragraph-4-rg text-weight-medium">
-                                Audio Alerts
-                              </div>
-                            </a>
-                          </div>
-                          <div>
-                            <a
-                              fs-toc-element="link"
-                              href="#cameras-and-monitoring"
-                              className="blog-posts-filters-category t-paragraph-4-rg text-weight-medium w-inline-block"
-                            >
-                              <div className="t-paragraph-4-rg text-weight-medium">
-                                UDS Bootloader
-                              </div>
-                            </a>
-                          </div>
+
                           <a
                             href="#request-datasheet"
                             className="btn-icon-link is-sticky-left w-inline-block"
@@ -1854,7 +1812,7 @@ export default function Page() {
                           </div>
                         </div>
                         <div
-                          id="robotic-arm"
+                          id="features-grid"
                           className="scroll-anchor w-node-da9e75ae-8125-fcb4-945a-669536f9b348-bcfd0c37"
                         />
                         <div className="overview-right-bg" />
@@ -2488,6 +2446,7 @@ export default function Page() {
                         />
                         <div className="overview-right-bg" />
                       </div>
+
                       <div className="overview-right">
                         <div className="overview-heading">
                           <div className="label is-black">
@@ -2503,2523 +2462,895 @@ export default function Page() {
                                 role="img"
                               >
                                 <circle
-                                  cx={2}
-                                  cy={2}
-                                  r={2}
+                                  cx="2"
+                                  cy="2"
+                                  r="2"
                                   fill="currentColor"
                                 />
                               </svg>
                             </div>
                             <div className="t-label-1-rg text-weight-semibold">
-                              Digital Display
+                              Why Us
                             </div>
                           </div>
                           <h2 className="t-heading-3-md">
-                            5-inch Monochrome Display
+                            Why Choose Indication Instruments for the L4A
+                            Instrument Cluster?
                           </h2>
                         </div>
                         <div className="overview-content">
-                          <div className="t-paragraph-2-rg">
-                            A high-resolution EBN monochrome display presents
-                            warning messages, diagnostics, operating
-                            information, and system status in a clear and
-                            organised format.
-                          </div>
+                          <div className="t-paragraph-2-rg"></div>
                         </div>
                         <div
-                          id="w-node-_61cf4704-82d1-5d2c-d6db-46598ec45886-bcfd0c37"
-                          className="overview-video-content"
+                          style={{
+                            display: "flex",
+                            flexDirection: "column",
+                            gridColumn: "1 / -1",
+                            position: "relative",
+                            zIndex: 2,
+                            width: "100%",
+                            marginTop: "2rem",
+                          }}
                         >
                           <div
-                            id="w-node-_61cf4704-82d1-5d2c-d6db-46598ec45887-bcfd0c37"
-                            className="overview-video-content-left"
+                            style={{
+                              display: "grid",
+                              gridTemplateColumns:
+                                "repeat(auto-fit, minmax(300px, 1fr))",
+                              gap: "4rem",
+                              borderTop: "1px solid rgba(200,200,200,0.25)",
+                              padding: "4rem 0",
+                            }}
                           >
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  01
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                100 mm × 75 mm Monochrome EBN Type S LCD screen.
-                              </div>
-                            </div>
-                            <div className="overview-video-content-left-spacer" />
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  02
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                Presents warning messages, diagnostics, and
-                                operating information.
-                              </div>
-                            </div>
-                            <div className="overview-video-content-left-spacer" />
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  03
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                High contrast optical bonding for clear
-                                readability in all conditions.
-                              </div>
-                            </div>
-                          </div>
-                          <div
-                            id="w-node-_61cf4704-82d1-5d2c-d6db-46598ec458ab-bcfd0c37"
-                            className="overview-video-content-right"
-                          >
-                            <div className="overview-video-wrapper">
-                              <div className="w-embed">
-                                <div
-                                  style={{ width: "100%", height: "100%" }}
-                                  className="w-background-video w-background-video-atom overview-video-src is-video"
-                                >
-                                  <video
-                                    playsInline
-                                    loop
-                                    autoPlay
-                                    muted
-                                    data-wf-ignore="true"
-                                    data-object-fit="cover"
-                                    poster="/assets/tool-changer.avif"
-                                  >
-                                    <source
-                                      src="https://player.vimeo.com/progressive_redirect/playback/1156496136/rendition/720p/file.mp4 (720p).mp4?loc=external&signature=ae79c1f211cde6d55e293c8d8f44873ef31b078b48d60993b52b6d4951f4ab16"
-                                      data-wf-ignore="true"
-                                    />
-                                  </video>
-                                  {/* Icon */}
-                                  <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="100%"
-                                    height="100%"
-                                    viewBox="0 0 48 48"
-                                    fill="none"
-                                    preserveAspectRatio="xMidYMid meet"
-                                    aria-hidden="true"
-                                    role="img"
-                                    className="overview-video-wrapper-icon"
-                                  >
-                                    <rect
-                                      width={48}
-                                      height={48}
-                                      rx={2}
-                                      fill="white"
-                                      fillOpacity="0.6"
-                                    />
-                                    <g clipPath="url(#clip0_5617_49932)">
-                                      <path
-                                        d="M17.8085 17.0267L22.6667 21.8849L21.8849 22.6667L17.0267 17.8085L16.8507 19.7414L16 18.8907L16.1809 16.4536L16.4536 16.1809L18.8907 16L19.7414 16.8507L17.8085 17.0267Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M30.9739 17.8085L26.1158 22.6667L25.334 21.8849L30.1921 17.0267L28.2592 16.8507L29.1099 16L31.547 16.1809L31.8197 16.4536L32.0007 18.8907L31.15 19.7414L30.9739 17.8085Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M30.9739 30.1914L26.1158 25.3333L25.334 26.115L30.1921 30.9732L28.2592 31.1492L29.1099 31.9999L31.547 31.819L31.8197 31.5463L32.0007 29.1092L31.15 28.2585L30.9739 30.1914Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M17.0267 30.1914L21.8849 25.3333L22.6667 26.115L17.8085 30.9732L19.7414 31.1492L18.8907 31.9999L16.4536 31.819L16.1809 31.5463L16 29.1092L16.8507 28.2585L17.0267 30.1914Z"
-                                        fill="#0C0C0C"
-                                      />
-                                    </g>
-                                    <defs>
-                                      <clipPath id="clip0_5617_49932">
-                                        <rect
-                                          width={16}
-                                          height={16}
-                                          fill="white"
-                                          transform="translate(16 16)"
-                                        />
-                                      </clipPath>
-                                    </defs>
-                                  </svg>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          id="tool-changer"
-                          className="scroll-anchor w-node-_9aabf8a0-db67-dc7a-8c85-c1307ea8a8b8-bcfd0c37"
-                        />
-                        <div className="overview-right-bg" />
-                      </div>
-                      <div className="overview-right">
-                        <div className="overview-heading">
-                          <div className="label is-black">
-                            <div className="icon-embed-custom w-embed">
-                              <svg
-                                xmlns="http://www.w3.org/2000/svg"
-                                width="100%"
-                                height="100%"
-                                viewBox="0 0 4 4"
-                                fill="none"
-                                preserveAspectRatio="xMidYMid meet"
-                                aria-hidden="true"
-                                role="img"
-                              >
-                                <circle
-                                  cx={2}
-                                  cy={2}
-                                  r={2}
-                                  fill="currentColor"
-                                />
-                              </svg>
-                            </div>
-                            <div className="t-label-1-rg text-weight-semibold">
-                              Communication
-                            </div>
-                          </div>
-                          <h2 className="t-heading-3-md">
-                            CAN Bus Communication
-                          </h2>
-                        </div>
-                        <div className="overview-content">
-                          <div className="t-paragraph-2-rg">
-                            Supports single CAN Bus communication for seamless
-                            integration with vehicle electronic control systems.
-                          </div>
-                        </div>
-                        <div
-                          id="w-node-f7f8d0b5-c70b-186e-6ea8-a3674e037af2-bcfd0c37"
-                          className="overview-video-content"
-                        >
-                          <div
-                            id="w-node-f7f8d0b5-c70b-186e-6ea8-a3674e037af3-bcfd0c37"
-                            className="overview-video-content-left"
-                          >
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  01
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                Supports 1 CAN 2.0B channel for vehicle bus
-                                integration.
-                              </div>
-                            </div>
-                            <div className="overview-video-content-left-spacer" />
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  02
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                Seamless communication with vehicle Electronic
-                                Control Units (ECUs).
-                              </div>
-                            </div>
-                            <div className="overview-video-content-left-spacer" />
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  03
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                Ensures real-time parameter streaming and
-                                diagnostics.
-                              </div>
-                            </div>
-                          </div>
-                          <div
-                            id="w-node-f7f8d0b5-c70b-186e-6ea8-a3674e037b17-bcfd0c37"
-                            className="overview-video-content-right"
-                          >
-                            <div className="overview-video-wrapper">
-                              <div className="w-embed">
-                                <div
-                                  style={{ width: "100%", height: "100%" }}
-                                  className="w-background-video w-background-video-atom overview-video-src is-video"
-                                >
-                                  <video
-                                    playsInline
-                                    loop
-                                    autoPlay
-                                    muted
-                                    data-wf-ignore="true"
-                                    data-object-fit="cover"
-                                    poster="/assets/autocalibration.avif"
-                                  >
-                                    <source
-                                      src="https://player.vimeo.com/progressive_redirect/playback/1156496220/rendition/720p/file.mp4 (720p).mp4?loc=external&signature=98706ddb3d84f2e46597217a70d048a5ebf054335e18af562e0a616d43806a31"
-                                      data-wf-ignore="true"
-                                    />
-                                  </video>
-                                  {/* Icon */}
-                                  <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="100%"
-                                    height="100%"
-                                    viewBox="0 0 48 48"
-                                    fill="none"
-                                    preserveAspectRatio="xMidYMid meet"
-                                    aria-hidden="true"
-                                    role="img"
-                                    className="overview-video-wrapper-icon"
-                                  >
-                                    <rect
-                                      width={48}
-                                      height={48}
-                                      rx={2}
-                                      fill="white"
-                                      fillOpacity="0.6"
-                                    />
-                                    <g clipPath="url(#clip0_5617_49932)">
-                                      <path
-                                        d="M17.8085 17.0267L22.6667 21.8849L21.8849 22.6667L17.0267 17.8085L16.8507 19.7414L16 18.8907L16.1809 16.4536L16.4536 16.1809L18.8907 16L19.7414 16.8507L17.8085 17.0267Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M30.9739 17.8085L26.1158 22.6667L25.334 21.8849L30.1921 17.0267L28.2592 16.8507L29.1099 16L31.547 16.1809L31.8197 16.4536L32.0007 18.8907L31.15 19.7414L30.9739 17.8085Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M30.9739 30.1914L26.1158 25.3333L25.334 26.115L30.1921 30.9732L28.2592 31.1492L29.1099 31.9999L31.547 31.819L31.8197 31.5463L32.0007 29.1092L31.15 28.2585L30.9739 30.1914Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M17.0267 30.1914L21.8849 25.3333L22.6667 26.115L17.8085 30.9732L19.7414 31.1492L18.8907 31.9999L16.4536 31.819L16.1809 31.5463L16 29.1092L16.8507 28.2585L17.0267 30.1914Z"
-                                        fill="#0C0C0C"
-                                      />
-                                    </g>
-                                    <defs>
-                                      <clipPath id="clip0_5617_49932">
-                                        <rect
-                                          width={16}
-                                          height={16}
-                                          fill="white"
-                                          transform="translate(16 16)"
-                                        />
-                                      </clipPath>
-                                    </defs>
-                                  </svg>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          id="autocalibration"
-                          className="scroll-anchor w-node-_143f5b97-38ea-9952-da2b-2e48a2f417fc-bcfd0c37"
-                        />
-                        <div className="overview-right-bg" />
-                      </div>
-                      <div className="overview-right">
-                        <div className="overview-heading">
-                          <div className="label is-black">
-                            <div className="icon-embed-custom w-embed">
-                              <svg
-                                xmlns="http://www.w3.org/2000/svg"
-                                width="100%"
-                                height="100%"
-                                viewBox="0 0 4 4"
-                                fill="none"
-                                preserveAspectRatio="xMidYMid meet"
-                                aria-hidden="true"
-                                role="img"
-                              >
-                                <circle
-                                  cx={2}
-                                  cy={2}
-                                  r={2}
-                                  fill="currentColor"
-                                />
-                              </svg>
-                            </div>
-                            <div className="t-label-1-rg text-weight-semibold">
-                              Inputs &amp; Telemetry
-                            </div>
-                          </div>
-                          <h2 className="t-heading-3-md">
-                            Comprehensive Vehicle Monitoring
-                          </h2>
-                        </div>
-                        <div className="overview-content">
-                          <div className="t-paragraph-2-rg">
-                            Multiple analog and digital input channels allow
-                            monitoring of numerous vehicle functions from one
-                            instrument cluster.
-                          </div>
-                        </div>
-                        <div
-                          id="w-node-_3accecc6-1d8a-5b43-3e3c-e79eba0ed74d-bcfd0c37"
-                          className="overview-video-content"
-                        >
-                          <div
-                            id="w-node-_3accecc6-1d8a-5b43-3e3c-e79eba0ed74e-bcfd0c37"
-                            className="overview-video-content-left"
-                          >
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  01
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                24 Digital Input channels for switches and
-                                status indicators.
-                              </div>
-                            </div>
-                            <div className="overview-video-content-left-spacer" />
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  02
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                5 Analog Input channels for sensor measurements.
-                              </div>
-                            </div>
-                            <div className="overview-video-content-left-spacer" />
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  03
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                Aggregates vehicle telemetry into a single
-                                unified display.
-                              </div>
-                            </div>
-                          </div>
-                          <div
-                            id="w-node-_3accecc6-1d8a-5b43-3e3c-e79eba0ed772-bcfd0c37"
-                            className="overview-video-content-right"
-                          >
-                            <div className="overview-video-wrapper">
-                              <div className="w-embed">
-                                <div
-                                  style={{ width: "100%", height: "100%" }}
-                                  className="w-background-video w-background-video-atom overview-video-src is-video"
-                                >
-                                  <video
-                                    playsInline
-                                    loop
-                                    autoPlay
-                                    muted
-                                    data-wf-ignore="true"
-                                    data-object-fit="cover"
-                                    poster="/assets/intermodular.avif"
-                                  >
-                                    <source
-                                      src="https://player.vimeo.com/progressive_redirect/playback/1156496161/rendition/1080p/file.mp4 (1080p).mp4?loc=external&signature=c2f7c4fa3b7dc802e87cfb526a72bd7f2313358ed7c8da702f138c16ce3ce3a2"
-                                      data-wf-ignore="true"
-                                    />
-                                  </video>
-                                  {/* Icon */}
-                                  <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="100%"
-                                    height="100%"
-                                    viewBox="0 0 48 48"
-                                    fill="none"
-                                    preserveAspectRatio="xMidYMid meet"
-                                    aria-hidden="true"
-                                    role="img"
-                                    className="overview-video-wrapper-icon"
-                                  >
-                                    <rect
-                                      width={48}
-                                      height={48}
-                                      rx={2}
-                                      fill="white"
-                                      fillOpacity="0.6"
-                                    />
-                                    <g clipPath="url(#clip0_5617_49932)">
-                                      <path
-                                        d="M17.8085 17.0267L22.6667 21.8849L21.8849 22.6667L17.0267 17.8085L16.8507 19.7414L16 18.8907L16.1809 16.4536L16.4536 16.1809L18.8907 16L19.7414 16.8507L17.8085 17.0267Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M30.9739 17.8085L26.1158 22.6667L25.334 21.8849L30.1921 17.0267L28.2592 16.8507L29.1099 16L31.547 16.1809L31.8197 16.4536L32.0007 18.8907L31.15 19.7414L30.9739 17.8085Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M30.9739 30.1914L26.1158 25.3333L25.334 26.115L30.1921 30.9732L28.2592 31.1492L29.1099 31.9999L31.547 31.819L31.8197 31.5463L32.0007 29.1092L31.15 28.2585L30.9739 30.1914Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M17.0267 30.1914L21.8849 25.3333L22.6667 26.115L17.8085 30.9732L19.7414 31.1492L18.8907 31.9999L16.4536 31.819L16.1809 31.5463L16 29.1092L16.8507 28.2585L17.0267 30.1914Z"
-                                        fill="#0C0C0C"
-                                      />
-                                    </g>
-                                    <defs>
-                                      <clipPath id="clip0_5617_49932">
-                                        <rect
-                                          width={16}
-                                          height={16}
-                                          fill="white"
-                                          transform="translate(16 16)"
-                                        />
-                                      </clipPath>
-                                    </defs>
-                                  </svg>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          id="intermodularity"
-                          className="scroll-anchor w-node-_29b7c7ea-6d71-2678-a17e-02566c8ccda9-bcfd0c37"
-                        />
-                        <div className="overview-right-bg" />
-                      </div>
-                      <div className="overview-right">
-                        <div className="overview-heading">
-                          <div className="label is-black">
-                            <div className="icon-embed-custom w-embed">
-                              <svg
-                                xmlns="http://www.w3.org/2000/svg"
-                                width="100%"
-                                height="100%"
-                                viewBox="0 0 4 4"
-                                fill="none"
-                                preserveAspectRatio="xMidYMid meet"
-                                aria-hidden="true"
-                                role="img"
-                              >
-                                <circle
-                                  cx={2}
-                                  cy={2}
-                                  r={2}
-                                  fill="currentColor"
-                                />
-                              </svg>
-                            </div>
-                            <div className="t-label-1-rg text-weight-semibold">
-                              Audio Alerts
-                            </div>
-                          </div>
-                          <h2 className="t-heading-3-md">
-                            Integrated Audio Alerts
-                          </h2>
-                        </div>
-                        <div className="overview-content">
-                          <div className="t-paragraph-2-rg">
-                            A built-in multi-tone buzzer provides audible
-                            warnings for enhanced operator awareness and safety.
-                          </div>
-                        </div>
-                        <div
-                          id="w-node-dcc0ea36-d5d8-c271-0496-45db183a4c87-bcfd0c37"
-                          className="overview-video-content"
-                        >
-                          <div
-                            id="w-node-dcc0ea36-d5d8-c271-0496-45db183a4c88-bcfd0c37"
-                            className="overview-video-content-left"
-                          >
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  01
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                Integrated multi-tone buzzer for immediate audio
-                                warnings.
-                              </div>
-                            </div>
-                            <div className="overview-video-content-left-spacer" />
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  02
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                Alerts operator to system faults and critical
-                                vehicle parameters.
-                              </div>
-                            </div>
-                            <div className="overview-video-content-left-spacer" />
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  03
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                Enhances driver safety in heavy industrial
-                                environments.
-                              </div>
-                            </div>
-                          </div>
-                          <div
-                            id="w-node-dcc0ea36-d5d8-c271-0496-45db183a4cac-bcfd0c37"
-                            className="overview-video-content-right"
-                          >
-                            <div className="overview-video-wrapper">
-                              <div className="w-embed">
-                                <div
-                                  style={{ width: "100%", height: "100%" }}
-                                  className="w-background-video w-background-video-atom overview-video-src is-video"
-                                >
-                                  <video
-                                    playsInline
-                                    loop
-                                    autoPlay
-                                    muted
-                                    data-wf-ignore="true"
-                                    data-object-fit="cover"
-                                    poster="/assets/robot-deck.avif"
-                                  >
-                                    <source
-                                      src="https://player.vimeo.com/progressive_redirect/playback/1156495963/rendition/720p/file.mp4 (720p).mp4?loc=external&signature=43a82792e1a8d1f679edae636d6743067ed49fd8f778b74bb47ee30d38f6f0de"
-                                      data-wf-ignore="true"
-                                    />
-                                  </video>
-                                  {/* Icon */}
-                                  <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="100%"
-                                    height="100%"
-                                    viewBox="0 0 48 48"
-                                    fill="none"
-                                    preserveAspectRatio="xMidYMid meet"
-                                    aria-hidden="true"
-                                    role="img"
-                                    className="overview-video-wrapper-icon"
-                                  >
-                                    <rect
-                                      width={48}
-                                      height={48}
-                                      rx={2}
-                                      fill="white"
-                                      fillOpacity="0.6"
-                                    />
-                                    <g clipPath="url(#clip0_5617_49932)">
-                                      <path
-                                        d="M17.8085 17.0267L22.6667 21.8849L21.8849 22.6667L17.0267 17.8085L16.8507 19.7414L16 18.8907L16.1809 16.4536L16.4536 16.1809L18.8907 16L19.7414 16.8507L17.8085 17.0267Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M30.9739 17.8085L26.1158 22.6667L25.334 21.8849L30.1921 17.0267L28.2592 16.8507L29.1099 16L31.547 16.1809L31.8197 16.4536L32.0007 18.8907L31.15 19.7414L30.9739 17.8085Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M30.9739 30.1914L26.1158 25.3333L25.334 26.115L30.1921 30.9732L28.2592 31.1492L29.1099 31.9999L31.547 31.819L31.8197 31.5463L32.0007 29.1092L31.15 28.2585L30.9739 30.1914Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M17.0267 30.1914L21.8849 25.3333L22.6667 26.115L17.8085 30.9732L19.7414 31.1492L18.8907 31.9999L16.4536 31.819L16.1809 31.5463L16 29.1092L16.8507 28.2585L17.0267 30.1914Z"
-                                        fill="#0C0C0C"
-                                      />
-                                    </g>
-                                    <defs>
-                                      <clipPath id="clip0_5617_49932">
-                                        <rect
-                                          width={16}
-                                          height={16}
-                                          fill="white"
-                                          transform="translate(16 16)"
-                                        />
-                                      </clipPath>
-                                    </defs>
-                                  </svg>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          id="deck-system"
-                          className="scroll-anchor w-node-_01af460f-2b60-36e4-c871-b44b53ee4125-bcfd0c37"
-                        />
-                        <div className="overview-right-bg" />
-                      </div>
-                      <div className="overview-right">
-                        <div className="overview-heading">
-                          <div className="label is-black">
-                            <div className="icon-embed-custom w-embed">
-                              <svg
-                                xmlns="http://www.w3.org/2000/svg"
-                                width="100%"
-                                height="100%"
-                                viewBox="0 0 4 4"
-                                fill="none"
-                                preserveAspectRatio="xMidYMid meet"
-                                aria-hidden="true"
-                                role="img"
-                              >
-                                <circle
-                                  cx={2}
-                                  cy={2}
-                                  r={2}
-                                  fill="currentColor"
-                                />
-                              </svg>
-                            </div>
-                            <div className="t-label-1-rg text-weight-semibold">
-                              Firmware
-                            </div>
-                          </div>
-                          <h2 className="t-heading-3-md">
-                            Software Upgrade Capability
-                          </h2>
-                        </div>
-                        <div className="overview-content">
-                          <div className="t-paragraph-2-rg">
-                            Firmware can be updated using the integrated UDS
-                            Boot Loader, enabling future feature enhancements
-                            and bug fixes.
-                          </div>
-                        </div>
-                        <div
-                          id="w-node-_7711cc2e-7744-2d7d-c387-4e287c1a5180-bcfd0c37"
-                          className="overview-video-content"
-                        >
-                          <div
-                            id="w-node-_7711cc2e-7744-2d7d-c387-4e287c1a5181-bcfd0c37"
-                            className="overview-video-content-left"
-                          >
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  01
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                Integrated UDS Boot Loader for over-the-air/bus
-                                updates.
-                              </div>
-                            </div>
-                            <div className="overview-video-content-left-spacer" />
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  02
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                Enables future feature additions and maintenance
-                                patches.
-                              </div>
-                            </div>
-                            <div className="overview-video-content-left-spacer" />
-                            <div className="overview-video-content-left-item">
-                              <div className="the-problem-item-number">
-                                <div className="t-label-1-rg text-weight-semibold">
-                                  03
-                                </div>
-                                <div className="corners is-number">
-                                  <div className="corner is-top-left w-embed">
-                                    <svg
-                                      xmlns="http://www.w3.org/2000/svg"
-                                      width={10}
-                                      height={10}
-                                      viewBox="0 0 10 10"
-                                      fill="none"
-                                      preserveAspectRatio="xMidYMid meet"
-                                      aria-hidden="true"
-                                      role="img"
-                                    >
-                                      <path
-                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-top-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-left w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                  <div className="corner is-bottom-right w-embed">
-                                    <svg
-                                      width={11}
-                                      height={11}
-                                      viewBox="0 0 11 11"
-                                      fill="none"
-                                      xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                      <path
-                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                        stroke="currentColor"
-                                      />
-                                    </svg>
-                                  </div>
-                                </div>
-                              </div>
-                              <div className="t-paragraph-2-rg">
-                                Plug-and-play TE connectors (32-pin & 26-pin)
-                                for fast installation.
-                              </div>
-                            </div>
-                          </div>
-                          <div
-                            id="w-node-_7711cc2e-7744-2d7d-c387-4e287c1a51a5-bcfd0c37"
-                            className="overview-video-content-right"
-                          >
-                            <div className="overview-video-wrapper">
-                              <div className="w-embed">
-                                <div
-                                  style={{ width: "100%", height: "100%" }}
-                                  className="w-background-video w-background-video-atom overview-video-src is-video"
-                                >
-                                  <video
-                                    playsInline
-                                    loop
-                                    autoPlay
-                                    muted
-                                    data-wf-ignore="true"
-                                    data-object-fit="cover"
-                                    poster="/assets/camera.avif"
-                                  >
-                                    <source
-                                      src="https://player.vimeo.com/progressive_redirect/playback/1156496204/rendition/720p/file.mp4 (720p).mp4?loc=external&signature=c7c5b2a2af3096c1fb5eec2e17c26380497f5819211a16c5959f05793cb6e913"
-                                      data-wf-ignore="true"
-                                    />
-                                  </video>
-                                  {/* Icon */}
-                                  <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="100%"
-                                    height="100%"
-                                    viewBox="0 0 48 48"
-                                    fill="none"
-                                    preserveAspectRatio="xMidYMid meet"
-                                    aria-hidden="true"
-                                    role="img"
-                                    className="overview-video-wrapper-icon"
-                                  >
-                                    <rect
-                                      width={48}
-                                      height={48}
-                                      rx={2}
-                                      fill="white"
-                                      fillOpacity="0.6"
-                                    />
-                                    <g clipPath="url(#clip0_5617_49932)">
-                                      <path
-                                        d="M17.8085 17.0267L22.6667 21.8849L21.8849 22.6667L17.0267 17.8085L16.8507 19.7414L16 18.8907L16.1809 16.4536L16.4536 16.1809L18.8907 16L19.7414 16.8507L17.8085 17.0267Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M30.9739 17.8085L26.1158 22.6667L25.334 21.8849L30.1921 17.0267L28.2592 16.8507L29.1099 16L31.547 16.1809L31.8197 16.4536L32.0007 18.8907L31.15 19.7414L30.9739 17.8085Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M30.9739 30.1914L26.1158 25.3333L25.334 26.115L30.1921 30.9732L28.2592 31.1492L29.1099 31.9999L31.547 31.819L31.8197 31.5463L32.0007 29.1092L31.15 28.2585L30.9739 30.1914Z"
-                                        fill="#0C0C0C"
-                                      />
-                                      <path
-                                        d="M17.0267 30.1914L21.8849 25.3333L22.6667 26.115L17.8085 30.9732L19.7414 31.1492L18.8907 31.9999L16.4536 31.819L16.1809 31.5463L16 29.1092L16.8507 28.2585L17.0267 30.1914Z"
-                                        fill="#0C0C0C"
-                                      />
-                                    </g>
-                                    <defs>
-                                      <clipPath id="clip0_5617_49932">
-                                        <rect
-                                          width={16}
-                                          height={16}
-                                          fill="white"
-                                          transform="translate(16 16)"
-                                        />
-                                      </clipPath>
-                                    </defs>
-                                  </svg>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          id="cameras-and-monitoring"
-                          className="scroll-anchor w-node-efa9115b-865b-c117-1fe6-d35ee57ce4bc-bcfd0c37"
-                        />
-                        <div className="overview-right-bg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-          <section data-theme="light" className="case-studies-section">
-            <div className="case-studies_component">
-              <div className="padding-global">
-                <div className="container-large">
-                  <div className="case-studies-heading-grid">
-                    <div className="case-studies-heading">
-                      <h2 className="t-heading-3-md">
-                        Why Choose Indication Instruments for the L4A Instrument
-                        Cluster?
-                      </h2>
-                    </div>
-                    <div
-                      id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f35031-f0f35027"
-                      className="case-studies-content"
-                    >
-                      <div className="t-paragraph-2-rg opacity-06">
-                        Backed by Indication Instruments' global expertise in
-                        automotive and heavy-duty vehicle instrumentation.
-                      </div>
-                      <div className="case-studies-button">
-                        <a
-                          href="../customers"
-                          className="btn-icon-link w-inline-block"
-                        >
-                          <div className="btn-icon-content is-medium is-semi-white">
-                            <div className="btn-icon-content__mask">
-                              <span
-                                data-button-anim-target
-                                className="btn-icon-content__text"
-                              >
-                                See customers
-                              </span>
-                            </div>
                             <div
-                              data-icon-size="normal"
-                              className="btn-icon-icon is-medium"
+                              style={{
+                                display: "flex",
+                                flexDirection: "column",
+                                alignItems: "flex-start",
+                                gap: "1.25rem",
+                              }}
                             >
-                              <div
-                                data-button-anim-target
-                                className="btn-icon-icon__bg is-medium"
-                              />
-                              <div className="btn-icon-icon__wrap">
-                                <div className="btn-icon-icon__list">
-                                  <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="100%"
-                                    viewBox="0 0 10 8"
-                                    fill="none"
-                                    data-button-anim-target
-                                    className="btn-icon-icon__arrow"
-                                  >
-                                    <path
-                                      d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                      fill="currentColor"
-                                    />
-                                  </svg>
-                                  <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="100%"
-                                    viewBox="0 0 10 8"
-                                    fill="none"
-                                    data-button-anim-target
-                                    className="btn-icon-icon__arrow"
-                                  >
-                                    <path
-                                      d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                      fill="currentColor"
-                                    />
-                                  </svg>
-                                  <svg
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="100%"
-                                    viewBox="0 0 10 8"
-                                    fill="none"
-                                    data-button-anim-target
-                                    className="btn-icon-icon__arrow"
-                                  >
-                                    <path
-                                      d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                      fill="currentColor"
-                                    />
-                                  </svg>
+                              <div className="the-problem-item-number">
+                                <div className="t-label-1-rg text-weight-semibold">
+                                  01
+                                </div>
+                                <div className="corners is-number">
+                                  <div className="corner is-top-left w-embed">
+                                    <svg
+                                      width="10"
+                                      height="10"
+                                      viewBox="0 0 10 10"
+                                    >
+                                      <path
+                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-top-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-left w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
                                 </div>
                               </div>
+                              <h3
+                                className="t-heading-6-rg text-weight-bold"
+                                style={{ marginTop: "0.5rem" }}
+                              >
+                                Commercial & Heavy-Duty Design
+                              </h3>
+                              <p className="t-paragraph-3-rg">
+                                Designed specifically for commercial and
+                                heavy-duty vehicle applications, delivering
+                                reliable operation across demanding industry
+                                segments.
+                              </p>
                             </div>
+
                             <div
-                              data-button-anim-target
-                              className="btn-icon-content__bg is-semi-white"
-                            />
-                          </div>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="case-studies-slider-wrapper">
-                <div className="case-studies-slider swiper w-dyn-list">
-                  <div
-                    role="list"
-                    className="case-studies-slider-wrapper swiper-wrapper w-dyn-items"
-                  >
-                    <div
-                      role="listitem"
-                      className="case-studies-slider-slide swiper-slide w-dyn-item"
-                    >
-                      <div className="case-studies-slider-slide_component">
-                        <div
-                          id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f350da-f0f35027"
-                          className="case-studies-slider-slide-left"
-                        >
-                          <div className="case-studies-slider-slide-image-wrapper">
-                            <img
-                              src="/assets/synthetic-biology-microorganisms-microscopy-bioresearch-automation.webp"
-                              loading="lazy"
-                              alt=""
-                              sizes="100vw"
-                              srcSet="https://assets/68fa3e2c4d1024787c099075/69089571cf9c6e184bbd7146_synthetic-biology-microorganisms-microscopy-bioresearch-automation-p-500.webp 500w, https://assets/68fa3e2c4d1024787c099075/69089571cf9c6e184bbd7146_synthetic-biology-microorganisms-microscopy-bioresearch-automation-p-800.webp 800w, https://assets/synthetic-biology-microorganisms-microscopy-bioresearch-automation.webp 968w"
-                              className="case-studies-slider-slide-image"
-                            />
-                          </div>
-                          <div className="case-studies-slider-slide-author-wrapper">
-                            <div className="case-studies-slider-slide-author-top">
-                              <div className="case-studies-slider-slide-author-avatar-wrapper">
-                                <img
-                                  src="/assets/male-biotech-executive-portrait-laboratory-automation.webp"
-                                  loading="lazy"
-                                  alt=""
-                                  className="case-studies-slider-slide-author-avatar"
-                                />
-                              </div>
-                              <div className="case-studies-slider-slide-author">
-                                <div className="t-paragraph-4-md">
-                                  Lorenzo D’Amico
+                              style={{
+                                display: "flex",
+                                flexDirection: "column",
+                                alignItems: "flex-start",
+                                gap: "1.25rem",
+                              }}
+                            >
+                              <div className="the-problem-item-number">
+                                <div className="t-label-1-rg text-weight-semibold">
+                                  02
                                 </div>
-                                <div className="t-paragraph-5-rg opacity-06">
-                                  CEO @ Triton Bio
+                                <div className="corners is-number">
+                                  <div className="corner is-top-left w-embed">
+                                    <svg
+                                      width="10"
+                                      height="10"
+                                      viewBox="0 0 10 10"
+                                    >
+                                      <path
+                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-top-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-left w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
                                 </div>
                               </div>
+                              <h3
+                                className="t-heading-6-rg text-weight-bold"
+                                style={{ marginTop: "0.5rem" }}
+                              >
+                                Hybrid Precision Display
+                              </h3>
+                              <p className="t-paragraph-3-rg">
+                                Combines precision analogue gauges with a
+                                centralised digital display, providing a
+                                seamless balance of traditional reliability and
+                                modern data visibility.
+                              </p>
                             </div>
-                            <div className="case-studies-slider-slide-author-bottom">
-                              <div className="t-paragraph-3-rg">
-                                “Designed for commercial, agricultural,
-                                construction, mining, and off-highway vehicle
-                                applications.”
+                          </div>
+
+                          <div
+                            style={{
+                              display: "grid",
+                              gridTemplateColumns:
+                                "repeat(auto-fit, minmax(300px, 1fr))",
+                              gap: "4rem",
+                              borderTop: "1px solid rgba(200,200,200,0.25)",
+                              padding: "4rem 0",
+                            }}
+                          >
+                            <div
+                              style={{
+                                display: "flex",
+                                flexDirection: "column",
+                                alignItems: "flex-start",
+                                gap: "1.25rem",
+                              }}
+                            >
+                              <div className="the-problem-item-number">
+                                <div className="t-label-1-rg text-weight-semibold">
+                                  03
+                                </div>
+                                <div className="corners is-number">
+                                  <div className="corner is-top-left w-embed">
+                                    <svg
+                                      width="10"
+                                      height="10"
+                                      viewBox="0 0 10 10"
+                                    >
+                                      <path
+                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-top-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-left w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                </div>
                               </div>
+                              <h3
+                                className="t-heading-6-rg text-weight-bold"
+                                style={{ marginTop: "0.5rem" }}
+                              >
+                                Sonceboz Stepper Motors
+                              </h3>
+                              <p className="t-paragraph-3-rg">
+                                High-quality Sonceboz stepper motor technology
+                                ensures smooth, accurate, and dependable gauge
+                                readings under all conditions.
+                              </p>
+                            </div>
+
+                            <div
+                              style={{
+                                display: "flex",
+                                flexDirection: "column",
+                                alignItems: "flex-start",
+                                gap: "1.25rem",
+                              }}
+                            >
+                              <div className="the-problem-item-number">
+                                <div className="t-label-1-rg text-weight-semibold">
+                                  04
+                                </div>
+                                <div className="corners is-number">
+                                  <div className="corner is-top-left w-embed">
+                                    <svg
+                                      width="10"
+                                      height="10"
+                                      viewBox="0 0 10 10"
+                                    >
+                                      <path
+                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-top-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-left w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                </div>
+                              </div>
+                              <h3
+                                className="t-heading-6-rg text-weight-bold"
+                                style={{ marginTop: "0.5rem" }}
+                              >
+                                Robust Communication
+                              </h3>
+                              <p className="t-paragraph-3-rg">
+                                Reliable CAN Bus communication architecture
+                                enables seamless integration and data exchange
+                                with vehicle electronic control systems.
+                              </p>
+                            </div>
+                          </div>
+
+                          <div
+                            style={{
+                              display: "grid",
+                              gridTemplateColumns:
+                                "repeat(auto-fit, minmax(300px, 1fr))",
+                              gap: "4rem",
+                              borderTop: "1px solid rgba(200,200,200,0.25)",
+                              padding: "4rem 0",
+                            }}
+                          >
+                            <div
+                              style={{
+                                display: "flex",
+                                flexDirection: "column",
+                                alignItems: "flex-start",
+                                gap: "1.25rem",
+                              }}
+                            >
+                              <div className="the-problem-item-number">
+                                <div className="t-label-1-rg text-weight-semibold">
+                                  05
+                                </div>
+                                <div className="corners is-number">
+                                  <div className="corner is-top-left w-embed">
+                                    <svg
+                                      width="10"
+                                      height="10"
+                                      viewBox="0 0 10 10"
+                                    >
+                                      <path
+                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-top-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-left w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                </div>
+                              </div>
+                              <h3
+                                className="t-heading-6-rg text-weight-bold"
+                                style={{ marginTop: "0.5rem" }}
+                              >
+                                Comprehensive Monitoring
+                              </h3>
+                              <p className="t-paragraph-3-rg">
+                                Extensive analog and digital vehicle monitoring
+                                capabilities provide operators with complete
+                                visibility over critical system metrics.
+                              </p>
+                            </div>
+
+                            <div
+                              style={{
+                                display: "flex",
+                                flexDirection: "column",
+                                alignItems: "flex-start",
+                                gap: "1.25rem",
+                              }}
+                            >
+                              <div className="the-problem-item-number">
+                                <div className="t-label-1-rg text-weight-semibold">
+                                  06
+                                </div>
+                                <div className="corners is-number">
+                                  <div className="corner is-top-left w-embed">
+                                    <svg
+                                      width="10"
+                                      height="10"
+                                      viewBox="0 0 10 10"
+                                    >
+                                      <path
+                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-top-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-left w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                </div>
+                              </div>
+                              <h3
+                                className="t-heading-6-rg text-weight-bold"
+                                style={{ marginTop: "0.5rem" }}
+                              >
+                                Audio Warning System
+                              </h3>
+                              <p className="t-paragraph-3-rg">
+                                Integrated multi-tone audio warning system
+                                instantly alerts operators to critical vehicle
+                                conditions for enhanced safety.
+                              </p>
+                            </div>
+                          </div>
+
+                          <div
+                            style={{
+                              display: "grid",
+                              gridTemplateColumns:
+                                "repeat(auto-fit, minmax(300px, 1fr))",
+                              gap: "4rem",
+                              borderTop: "1px solid rgba(200,200,200,0.25)",
+                              padding: "4rem 0",
+                            }}
+                          >
+                            <div
+                              style={{
+                                display: "flex",
+                                flexDirection: "column",
+                                alignItems: "flex-start",
+                                gap: "1.25rem",
+                              }}
+                            >
+                              <div className="the-problem-item-number">
+                                <div className="t-label-1-rg text-weight-semibold">
+                                  07
+                                </div>
+                                <div className="corners is-number">
+                                  <div className="corner is-top-left w-embed">
+                                    <svg
+                                      width="10"
+                                      height="10"
+                                      viewBox="0 0 10 10"
+                                    >
+                                      <path
+                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-top-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-left w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                </div>
+                              </div>
+                              <h3
+                                className="t-heading-6-rg text-weight-bold"
+                                style={{ marginTop: "0.5rem" }}
+                              >
+                                Future-Proof Firmware
+                              </h3>
+                              <p className="t-paragraph-3-rg">
+                                Firmware upgrade support through UDS Boot Loader
+                                allows for continuous feature enhancements and
+                                software improvements over time.
+                              </p>
+                            </div>
+
+                            <div
+                              style={{
+                                display: "flex",
+                                flexDirection: "column",
+                                alignItems: "flex-start",
+                                gap: "1.25rem",
+                              }}
+                            >
+                              <div className="the-problem-item-number">
+                                <div className="t-label-1-rg text-weight-semibold">
+                                  08
+                                </div>
+                                <div className="corners is-number">
+                                  <div className="corner is-top-left w-embed">
+                                    <svg
+                                      width="10"
+                                      height="10"
+                                      viewBox="0 0 10 10"
+                                    >
+                                      <path
+                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-top-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-left w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                </div>
+                              </div>
+                              <h3
+                                className="t-heading-6-rg text-weight-bold"
+                                style={{ marginTop: "0.5rem" }}
+                              >
+                                Simplified Integration
+                              </h3>
+                              <p className="t-paragraph-3-rg">
+                                Plug-and-play installation utilizing a
+                                standardized TE connector architecture
+                                significantly simplifies vehicle integration and
+                                assembly.
+                              </p>
+                            </div>
+                          </div>
+
+                          <div
+                            style={{
+                              display: "grid",
+                              gridTemplateColumns:
+                                "repeat(auto-fit, minmax(300px, 1fr))",
+                              gap: "4rem",
+                              borderTop: "1px solid rgba(200,200,200,0.25)",
+                              padding: "4rem 0",
+                            }}
+                          >
+                            <div
+                              style={{
+                                display: "flex",
+                                flexDirection: "column",
+                                alignItems: "flex-start",
+                                gap: "1.25rem",
+                              }}
+                            >
+                              <div className="the-problem-item-number">
+                                <div className="t-label-1-rg text-weight-semibold">
+                                  09
+                                </div>
+                                <div className="corners is-number">
+                                  <div className="corner is-top-left w-embed">
+                                    <svg
+                                      width="10"
+                                      height="10"
+                                      viewBox="0 0 10 10"
+                                    >
+                                      <path
+                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-top-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-left w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                </div>
+                              </div>
+                              <h3
+                                className="t-heading-6-rg text-weight-bold"
+                                style={{ marginTop: "0.5rem" }}
+                              >
+                                Rugged Construction
+                              </h3>
+                              <p className="t-paragraph-3-rg">
+                                Rugged, EMC-compliant construction provides
+                                exceptional resistance to water, dust, and
+                                electrical interference in harsh operating
+                                environments.
+                              </p>
+                            </div>
+
+                            <div
+                              style={{
+                                display: "flex",
+                                flexDirection: "column",
+                                alignItems: "flex-start",
+                                gap: "1.25rem",
+                              }}
+                            >
+                              <div className="the-problem-item-number">
+                                <div className="t-label-1-rg text-weight-semibold">
+                                  10
+                                </div>
+                                <div className="corners is-number">
+                                  <div className="corner is-top-left w-embed">
+                                    <svg
+                                      width="10"
+                                      height="10"
+                                      viewBox="0 0 10 10"
+                                    >
+                                      <path
+                                        d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-top-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-left w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                  <div className="corner is-bottom-right w-embed">
+                                    <svg
+                                      width="11"
+                                      height="11"
+                                      viewBox="0 0 11 11"
+                                      fill="none"
+                                    >
+                                      <path
+                                        d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
+                                        stroke="currentColor"
+                                      />
+                                    </svg>
+                                  </div>
+                                </div>
+                              </div>
+                              <h3
+                                className="t-heading-6-rg text-weight-bold"
+                                style={{ marginTop: "0.5rem" }}
+                              >
+                                Proven Expertise
+                              </h3>
+                              <p className="t-paragraph-3-rg">
+                                Backed by Indication Instruments' decades of
+                                global expertise in automotive and heavy-duty
+                                vehicle instrumentation engineering.
+                              </p>
                             </div>
                           </div>
                         </div>
+
                         <div
-                          id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f350e6-f0f35027"
-                          className="case-studies-slider-slide-right"
-                        >
-                          <div className="case-studies-slider-slide-right-top">
-                            <div className="case-studies-slider-slide-right-top-caption">
-                              <div className="t-label-1-rg opacity-06">
-                                Use case:
-                              </div>
-                            </div>
-                            <div className="case-studies-slider-slide-right-top-text">
-                              <div className="icon-embed-custom w-embed">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  height="100%"
-                                  viewBox="0 0 4 4"
-                                  fill="none"
-                                  preserveAspectRatio="xMidYMid meet"
-                                  aria-hidden="true"
-                                  role="img"
-                                >
-                                  <circle
-                                    cx={2}
-                                    cy={2}
-                                    r={2}
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="t-label-1-rg">
-                                Vehicle Coverage
-                              </div>
-                            </div>
-                          </div>
-                          <div className="case-studies-slider-slide-right-center">
-                            <div className="t-paragraph-2-rg">
-                              Combines precision analogue gauges with a
-                              connected digital display for complete vehicle
-                              telemetry.
-                            </div>
-                          </div>
-                          <div className="case-studies-slider-slide-right-results">
-                            <div className="corners is-number">
-                              <div className="corner is-top-left w-embed">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width={10}
-                                  height={10}
-                                  viewBox="0 0 10 10"
-                                  fill="none"
-                                  preserveAspectRatio="xMidYMid meet"
-                                  aria-hidden="true"
-                                  role="img"
-                                >
-                                  <path
-                                    d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                    stroke="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="corner is-top-right w-embed">
-                                <svg
-                                  width={11}
-                                  height={11}
-                                  viewBox="0 0 11 11"
-                                  fill="none"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                >
-                                  <path
-                                    d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                    stroke="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="corner is-bottom-left w-embed">
-                                <svg
-                                  width={11}
-                                  height={11}
-                                  viewBox="0 0 11 11"
-                                  fill="none"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                >
-                                  <path
-                                    d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                    stroke="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="corner is-bottom-right w-embed">
-                                <svg
-                                  width={11}
-                                  height={11}
-                                  viewBox="0 0 11 11"
-                                  fill="none"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                >
-                                  <path
-                                    d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                    stroke="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                            </div>
-                            <div className="case-studies-slider-slide-right-top-text">
-                              <div className="icon-embed-custom w-embed">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  height="100%"
-                                  viewBox="0 0 4 4"
-                                  fill="none"
-                                  preserveAspectRatio="xMidYMid meet"
-                                  aria-hidden="true"
-                                  role="img"
-                                >
-                                  <circle
-                                    cx={2}
-                                    cy={2}
-                                    r={2}
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="t-label-1-rg">Results</div>
-                            </div>
-                            <div className="case-studies-slider-slide-right-results-items">
-                              <div className="case-studies-slider-slide-right-results-item">
-                                <div className="the-solution-content-item-number is-blue">
-                                  <div className="t-label-1-rg text-weight-semibold">
-                                    01
-                                  </div>
-                                </div>
-                                <div className="t-paragraph-2-rg">
-                                  4 Sonceboz stepper motor gauges
-                                </div>
-                              </div>
-                              <div className="case-studies-slider-slide-right-results-item">
-                                <div className="the-solution-content-item-number is-blue">
-                                  <div className="t-label-1-rg text-weight-semibold">
-                                    02
-                                  </div>
-                                </div>
-                                <div className="t-paragraph-2-rg">
-                                  24 Digital & 5 Analog inputs
-                                </div>
-                              </div>
-                              <div className="case-studies-slider-slide-right-results-item w-condition-invisible">
-                                <div className="the-solution-content-item-number is-blue">
-                                  <div className="t-label-1-rg text-weight-semibold">
-                                    03
-                                  </div>
-                                </div>
-                                <div className="t-paragraph-2-rg w-dyn-bind-empty" />
-                              </div>
-                              <div className="case-studies-slider-slide-right-results-item w-condition-invisible">
-                                <div className="the-solution-content-item-number is-blue">
-                                  <div className="t-label-1-rg text-weight-semibold">
-                                    04
-                                  </div>
-                                </div>
-                                <div className="t-paragraph-2-rg w-dyn-bind-empty" />
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div
-                      role="listitem"
-                      className="case-studies-slider-slide swiper-slide w-dyn-item"
-                    >
-                      <div className="case-studies-slider-slide_component">
-                        <div
-                          id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f350da-f0f35027"
-                          className="case-studies-slider-slide-left"
-                        >
-                          <div className="case-studies-slider-slide-image-wrapper">
-                            <img
-                              src="/assets/genetic-engineering-laboratory-chromosomes-microscope%20(1).webp"
-                              loading="lazy"
-                              alt=""
-                              sizes="100vw"
-                              srcSet="https://assets/68fa3e2c4d1024787c099075/690894c3e86875b85e27c3c9_genetic-engineering-laboratory-chromosomes-microscope%20(1)-p-500.webp 500w, https://assets/68fa3e2c4d1024787c099075/690894c3e86875b85e27c3c9_genetic-engineering-laboratory-chromosomes-microscope%20(1)-p-800.webp 800w, https://assets/genetic-engineering-laboratory-chromosomes-microscope%20(1).webp 816w"
-                              className="case-studies-slider-slide-image"
-                            />
-                          </div>
-                          <div className="case-studies-slider-slide-author-wrapper">
-                            <div className="case-studies-slider-slide-author-top">
-                              <div className="case-studies-slider-slide-author-avatar-wrapper">
-                                <img
-                                  src="/assets/male-scientist-portrait-laboratory-research-biotech.webp"
-                                  loading="lazy"
-                                  alt=""
-                                  className="case-studies-slider-slide-author-avatar"
-                                />
-                              </div>
-                              <div className="case-studies-slider-slide-author">
-                                <div className="t-paragraph-4-md">
-                                  Aaron Leconte
-                                </div>
-                                <div className="t-paragraph-5-rg opacity-06">
-                                  Professor @ W.M. Keck Science Department
-                                </div>
-                              </div>
-                            </div>
-                            <div className="case-studies-slider-slide-author-bottom">
-                              <div className="t-paragraph-3-rg">
-                                “High-quality Sonceboz stepper motor technology
-                                for smooth, accurate, and vibration-free
-                                readings.”
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f350e6-f0f35027"
-                          className="case-studies-slider-slide-right"
-                        >
-                          <div className="case-studies-slider-slide-right-top">
-                            <div className="case-studies-slider-slide-right-top-caption">
-                              <div className="t-label-1-rg opacity-06">
-                                Use case:
-                              </div>
-                            </div>
-                            <div className="case-studies-slider-slide-right-top-text">
-                              <div className="icon-embed-custom w-embed">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  height="100%"
-                                  viewBox="0 0 4 4"
-                                  fill="none"
-                                  preserveAspectRatio="xMidYMid meet"
-                                  aria-hidden="true"
-                                  role="img"
-                                >
-                                  <circle
-                                    cx={2}
-                                    cy={2}
-                                    r={2}
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="t-label-1-rg">High Precision</div>
-                            </div>
-                          </div>
-                          <div className="case-studies-slider-slide-right-center">
-                            <div className="t-paragraph-2-rg">
-                              Reliable CAN Bus 2.0B communication architecture
-                              with J1939 automotive protocol support.
-                            </div>
-                          </div>
-                          <div className="case-studies-slider-slide-right-results">
-                            <div className="corners is-number">
-                              <div className="corner is-top-left w-embed">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width={10}
-                                  height={10}
-                                  viewBox="0 0 10 10"
-                                  fill="none"
-                                  preserveAspectRatio="xMidYMid meet"
-                                  aria-hidden="true"
-                                  role="img"
-                                >
-                                  <path
-                                    d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                    stroke="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="corner is-top-right w-embed">
-                                <svg
-                                  width={11}
-                                  height={11}
-                                  viewBox="0 0 11 11"
-                                  fill="none"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                >
-                                  <path
-                                    d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                    stroke="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="corner is-bottom-left w-embed">
-                                <svg
-                                  width={11}
-                                  height={11}
-                                  viewBox="0 0 11 11"
-                                  fill="none"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                >
-                                  <path
-                                    d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                    stroke="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="corner is-bottom-right w-embed">
-                                <svg
-                                  width={11}
-                                  height={11}
-                                  viewBox="0 0 11 11"
-                                  fill="none"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                >
-                                  <path
-                                    d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                    stroke="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                            </div>
-                            <div className="case-studies-slider-slide-right-top-text">
-                              <div className="icon-embed-custom w-embed">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  height="100%"
-                                  viewBox="0 0 4 4"
-                                  fill="none"
-                                  preserveAspectRatio="xMidYMid meet"
-                                  aria-hidden="true"
-                                  role="img"
-                                >
-                                  <circle
-                                    cx={2}
-                                    cy={2}
-                                    r={2}
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="t-label-1-rg">Results</div>
-                            </div>
-                            <div className="case-studies-slider-slide-right-results-items">
-                              <div className="case-studies-slider-slide-right-results-item">
-                                <div className="the-solution-content-item-number is-blue">
-                                  <div className="t-label-1-rg text-weight-semibold">
-                                    01
-                                  </div>
-                                </div>
-                                <div className="t-paragraph-2-rg">
-                                  Single CAN 2.0B channel
-                                </div>
-                              </div>
-                              <div className="case-studies-slider-slide-right-results-item">
-                                <div className="the-solution-content-item-number is-blue">
-                                  <div className="t-label-1-rg text-weight-semibold">
-                                    02
-                                  </div>
-                                </div>
-                                <div className="t-paragraph-2-rg">
-                                  Integrated multi-tone audio buzzer
-                                </div>
-                              </div>
-                              <div className="case-studies-slider-slide-right-results-item w-condition-invisible">
-                                <div className="the-solution-content-item-number is-blue">
-                                  <div className="t-label-1-rg text-weight-semibold">
-                                    03
-                                  </div>
-                                </div>
-                                <div className="t-paragraph-2-rg w-dyn-bind-empty" />
-                              </div>
-                              <div className="case-studies-slider-slide-right-results-item w-condition-invisible">
-                                <div className="the-solution-content-item-number is-blue">
-                                  <div className="t-label-1-rg text-weight-semibold">
-                                    04
-                                  </div>
-                                </div>
-                                <div className="t-paragraph-2-rg w-dyn-bind-empty" />
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div
-                      role="listitem"
-                      className="case-studies-slider-slide swiper-slide w-dyn-item"
-                    >
-                      <div className="case-studies-slider-slide_component">
-                        <div
-                          id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f350da-f0f35027"
-                          className="case-studies-slider-slide-left"
-                        >
-                          <div className="case-studies-slider-slide-image-wrapper">
-                            <img
-                              src="/assets/synthetic-biology-cell-structure-microscopy-ai-antibody-research.webp"
-                              loading="lazy"
-                              alt=""
-                              sizes="100vw"
-                              srcSet="https://assets/68fa3e2c4d1024787c099075/6908937bee05a2bc4a754f64_synthetic-biology-cell-structure-microscopy-ai-antibody-research-p-500.webp 500w, https://assets/68fa3e2c4d1024787c099075/6908937bee05a2bc4a754f64_synthetic-biology-cell-structure-microscopy-ai-antibody-research-p-800.webp 800w, https://assets/synthetic-biology-cell-structure-microscopy-ai-antibody-research.webp 970w"
-                              className="case-studies-slider-slide-image"
-                            />
-                          </div>
-                          <div className="case-studies-slider-slide-author-wrapper">
-                            <div className="case-studies-slider-slide-author-top">
-                              <div className="case-studies-slider-slide-author-avatar-wrapper">
-                                <img
-                                  src="/assets/female-scientist-portrait-laboratory-biotech.webp"
-                                  loading="lazy"
-                                  alt=""
-                                  className="case-studies-slider-slide-author-avatar"
-                                />
-                              </div>
-                              <div className="case-studies-slider-slide-author">
-                                <div className="t-paragraph-4-md">
-                                  Monica Schwartz
-                                </div>
-                                <div className="t-paragraph-5-rg opacity-06">
-                                  VP of Antibody Discovery @ Abalone Bio
-                                </div>
-                              </div>
-                            </div>
-                            <div className="case-studies-slider-slide-author-bottom">
-                              <div className="t-paragraph-3-rg">
-                                “Firmware upgrade support through UDS Boot
-                                Loader and plug-and-play TE connector
-                                architecture.”
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          id="w-node-_18d0afac-9eb5-abb1-723c-4e72f0f350e6-f0f35027"
-                          className="case-studies-slider-slide-right"
-                        >
-                          <div className="case-studies-slider-slide-right-top">
-                            <div className="case-studies-slider-slide-right-top-caption">
-                              <div className="t-label-1-rg opacity-06">
-                                Use case:
-                              </div>
-                            </div>
-                            <div className="case-studies-slider-slide-right-top-text">
-                              <div className="icon-embed-custom w-embed">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  height="100%"
-                                  viewBox="0 0 4 4"
-                                  fill="none"
-                                  preserveAspectRatio="xMidYMid meet"
-                                  aria-hidden="true"
-                                  role="img"
-                                >
-                                  <circle
-                                    cx={2}
-                                    cy={2}
-                                    r={2}
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="t-label-1-rg">
-                                Rugged Protection
-                              </div>
-                            </div>
-                          </div>
-                          <div className="case-studies-slider-slide-right-center">
-                            <div className="t-paragraph-2-rg">
-                              Rugged, EMC-compliant construction with ISO 6000
-                              Part 16 water & dust protection for harsh
-                              environments.
-                            </div>
-                          </div>
-                          <div className="case-studies-slider-slide-right-results">
-                            <div className="corners is-number">
-                              <div className="corner is-top-left w-embed">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width={10}
-                                  height={10}
-                                  viewBox="0 0 10 10"
-                                  fill="none"
-                                  preserveAspectRatio="xMidYMid meet"
-                                  aria-hidden="true"
-                                  role="img"
-                                >
-                                  <path
-                                    d="M10.5 1H3C1.89543 1 1 1.89543 1 3V10.5"
-                                    stroke="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="corner is-top-right w-embed">
-                                <svg
-                                  width={11}
-                                  height={11}
-                                  viewBox="0 0 11 11"
-                                  fill="none"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                >
-                                  <path
-                                    d="M0.5 1H8C9.10457 1 10 1.89543 10 3V10.5"
-                                    stroke="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="corner is-bottom-left w-embed">
-                                <svg
-                                  width={11}
-                                  height={11}
-                                  viewBox="0 0 11 11"
-                                  fill="none"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                >
-                                  <path
-                                    d="M10.5 10H3C1.89543 10 1 9.10457 1 8V0.5"
-                                    stroke="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="corner is-bottom-right w-embed">
-                                <svg
-                                  width={11}
-                                  height={11}
-                                  viewBox="0 0 11 11"
-                                  fill="none"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                >
-                                  <path
-                                    d="M0.5 10H8C9.10457 10 10 9.10457 10 8V0.5"
-                                    stroke="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                            </div>
-                            <div className="case-studies-slider-slide-right-top-text">
-                              <div className="icon-embed-custom w-embed">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  height="100%"
-                                  viewBox="0 0 4 4"
-                                  fill="none"
-                                  preserveAspectRatio="xMidYMid meet"
-                                  aria-hidden="true"
-                                  role="img"
-                                >
-                                  <circle
-                                    cx={2}
-                                    cy={2}
-                                    r={2}
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                              <div className="t-label-1-rg">Results</div>
-                            </div>
-                            <div className="case-studies-slider-slide-right-results-items">
-                              <div className="case-studies-slider-slide-right-results-item">
-                                <div className="the-solution-content-item-number is-blue">
-                                  <div className="t-label-1-rg text-weight-semibold">
-                                    01
-                                  </div>
-                                </div>
-                                <div className="t-paragraph-2-rg">
-                                  UDS Bootloader firmware updates
-                                </div>
-                              </div>
-                              <div className="case-studies-slider-slide-right-results-item">
-                                <div className="the-solution-content-item-number is-blue">
-                                  <div className="t-label-1-rg text-weight-semibold">
-                                    02
-                                  </div>
-                                </div>
-                                <div className="t-paragraph-2-rg">
-                                  ISO 6000 Part 16 Water/Dust protection
-                                </div>
-                              </div>
-                              <div className="case-studies-slider-slide-right-results-item w-condition-invisible">
-                                <div className="the-solution-content-item-number is-blue">
-                                  <div className="t-label-1-rg text-weight-semibold">
-                                    03
-                                  </div>
-                                </div>
-                                <div className="t-paragraph-2-rg w-dyn-bind-empty" />
-                              </div>
-                              <div className="case-studies-slider-slide-right-results-item w-condition-invisible">
-                                <div className="the-solution-content-item-number is-blue">
-                                  <div className="t-label-1-rg text-weight-semibold">
-                                    04
-                                  </div>
-                                </div>
-                                <div className="t-paragraph-2-rg w-dyn-bind-empty" />
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div className="case-studies-slider-navigation">
-                  <div className="case-studies-slider-navigation-item is-prev-button">
-                    <div className="case-studies-slider-navigation-item-arrow w-embed">
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="100%"
-                        height="100%"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        preserveAspectRatio="xMidYMid meet"
-                        aria-hidden="true"
-                        role="img"
-                      >
-                        <path
-                          d="M6.37904 9.84513L14 9.84513V8.15487L6.37904 8.15487L8.27827 5.875H6.43901L4 8.70519V9.29481L6.43901 12.125H8.27827L6.37904 9.84513Z"
-                          fill="currentColor"
+                          id="why-us"
+                          className="scroll-anchor w-node-da9e75ae-8125-fcb4-945a-669536f9b348-bcfd0c37"
                         />
-                      </svg>
-                    </div>
-                  </div>
-                  <div className="case-studies-slider-navigation-item is-next-button">
-                    <div className="case-studies-slider-navigation-item-arrow w-embed">
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="100%"
-                        height="100%"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        preserveAspectRatio="xMidYMid meet"
-                        aria-hidden="true"
-                        role="img"
-                      >
-                        <path
-                          d="M11.621 9.84513L4 9.84513L4 8.15487L11.621 8.15487L9.72173 5.875H11.561L14 8.70519V9.29481L11.561 12.125H9.72173L11.621 9.84513Z"
-                          fill="currentColor"
-                        />
-                      </svg>
+                        <div className="overview-right-bg" />
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
-              <div className="w-embed w-script">
-                <style
-                  dangerouslySetInnerHTML={{
-                    __html:
-                      "\n.case-studies-slider .swiper-slide {\n  transition: transform 0.6s cubic-bezier(0.42, 0, 0.2, 1), opacity 0.6s cubic-bezier(0.42, 0, 0.2, 1);\n  opacity: 0.5;\n}\n.case-studies-slider .swiper-slide-active {\n  opacity: 1;\n}\n",
-                  }}
-                />
               </div>
             </div>
           </section>
