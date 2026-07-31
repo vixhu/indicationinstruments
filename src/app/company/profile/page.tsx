@@ -78,7 +78,7 @@ const statsData = [
 
 export default function CompanyProfilePage() {
   return (
-    <div style={{ backgroundColor: "#ffffff", color: "#111111", overflowX: "hidden" }}>
+    <div style={{ backgroundColor: "#ffffff", color: "#111111" }}>
       {/* Dynamic Background Mesh */}
       <div
         style={{
@@ -271,35 +271,35 @@ export default function CompanyProfilePage() {
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "center" }}>
-                
+
                 {/* Left: Intro & Veethree List */}
                 <div style={{ display: "flex", flexDirection: "column", gap: "2rem" }}>
                   <p style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.2rem", lineHeight: 1.6, margin: 0 }}>
                     As part of the <strong>Veethree Group</strong>, IIL offers global sales, engineering, and manufacturing support through:
                   </p>
-                  
+
                   <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
                     {[
                       { num: "01", name: "Veethree Electronics LLC", loc: "USA" },
                       { num: "02", name: "Veethree Technologies Ltd", loc: "UK" },
                       { num: "03", name: "Naugatuck Glass LLC", loc: "USA" }
                     ].map((item, idx) => (
-                      <div key={idx} style={{ 
-                        display: "flex", 
-                        alignItems: "center", 
-                        gap: "1.25rem", 
-                        backgroundColor: "#ffffff", 
-                        padding: "1.5rem", 
-                        borderRadius: "12px", 
-                        boxShadow: "0 4px 20px rgba(0,0,0,0.03)", 
-                        border: "1px solid rgba(0,0,0,0.05)" 
+                      <div key={idx} style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "1.25rem",
+                        backgroundColor: "#ffffff",
+                        padding: "1.5rem",
+                        borderRadius: "12px",
+                        boxShadow: "0 4px 20px rgba(0,0,0,0.03)",
+                        border: "1px solid rgba(0,0,0,0.05)"
                       }}>
-                        <div style={{ 
-                          display: "flex", 
-                          alignItems: "center", 
-                          justifyContent: "center", 
-                          width: "48px", 
-                          height: "48px", 
+                        <div style={{
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                          width: "48px",
+                          height: "48px",
                           background: `
                             linear-gradient(rgba(198, 32, 63, 0.7), rgba(198, 32, 63, 0.7)) top left,
                             linear-gradient(rgba(198, 32, 63, 0.7), rgba(198, 32, 63, 0.7)) top left,
@@ -319,8 +319,8 @@ export default function CompanyProfilePage() {
                             100% 100%
                           `,
                           backgroundRepeat: 'no-repeat',
-                          color: "#333333", 
-                          fontWeight: 800, 
+                          color: "#333333",
+                          fontWeight: 800,
                           fontSize: "1.1rem",
                           flexShrink: 0
                         }}>
@@ -353,7 +353,7 @@ export default function CompanyProfilePage() {
                     All group companies are 100% debt-free and operate from self-owned facilities, ensuring stability and long-term commitment.
                   </p>
                 </div>
-                
+
               </div>
             </div>
           </div>
@@ -705,10 +705,24 @@ export default function CompanyProfilePage() {
         <section style={{ padding: "5rem 0", backgroundColor: "#f8f9fa" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ marginBottom: "3.5rem", textAlign: "center" }}>
-                <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "1px", textTransform: "uppercase", color: "#C6203F" }}>
-                  TIMELINE · OUR JOURNEY
-                </span>
+              <div style={{ marginBottom: "3rem", display: "flex", flexDirection: "column", alignItems: "center", gap: "0.5rem", textAlign: "center" }}>
+                <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
+                  <div className="icon-embed-custom w-embed">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      height="100%"
+                      viewBox="0 0 4 4"
+                      fill="none"
+                      preserveAspectRatio="xMidYMid meet"
+                      aria-hidden="true"
+                      role="img"
+                    >
+                      <circle cx={2} cy={2} r={2} fill="currentColor" />
+                    </svg>
+                  </div>
+                  <div className="t-label-1-rg text-weight-semibold">TIMELINE · OUR JOURNEY</div>
+                </div>
                 <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginTop: "0.5rem", color: "#111111" }}>
                   Chronological Journey of Innovation &amp; Growth
                 </h2>
@@ -719,63 +733,82 @@ export default function CompanyProfilePage() {
                   position: "relative",
                   maxWidth: "900px",
                   margin: "0 auto",
-                  paddingLeft: "1.5rem",
-                  borderLeft: "2px solid rgba(198, 32, 63, 0.3)"
+                  padding: "2rem 0"
                 }}
               >
+                {/* The vertical timeline axis */}
+                <div style={{
+                  position: "absolute",
+                  left: "120px",
+                  top: 0,
+                  bottom: 0,
+                  width: "2px",
+                  background: "linear-gradient(180deg, rgba(198,32,63,0) 0%, rgba(198,32,63,0.4) 10%, rgba(198,32,63,0.4) 90%, rgba(198,32,63,0) 100%)",
+                  zIndex: 0
+                }} />
+
                 {timelineData.map((item, idx) => (
                   <div
                     key={idx}
                     style={{
+                      display: "flex",
+                      alignItems: "flex-start",
+                      marginBottom: "3rem",
                       position: "relative",
-                      marginBottom: "2.25rem",
-                      paddingLeft: "1.5rem"
+                      zIndex: 1
                     }}
                   >
-                    {/* Bullet Node */}
-                    <div
-                      style={{
-                        position: "absolute",
-                        left: "-2.15rem",
-                        top: "4px",
-                        width: "14px",
-                        height: "14px",
-                        borderRadius: "50%",
-                        backgroundColor: "#C6203F",
-                        boxShadow: "0 0 10px rgba(198, 32, 63, 0.4)",
-                        border: "2px solid #ffffff"
-                      }}
-                    />
+                    {/* Left side: Year */}
+                    <div style={{
+                      width: "120px",
+                      flexShrink: 0,
+                      textAlign: "right",
+                      paddingRight: "2.5rem",
+                      paddingTop: "0.5rem"
+                    }}>
+                      <span style={{
+                        fontSize: "1.5rem",
+                        fontWeight: 800,
+                        color: "#C6203F",
+                        letterSpacing: "-0.5px"
+                      }}>
+                        {item.year}
+                      </span>
+                    </div>
 
-                    <div
-                      style={{
+                    {/* Timeline Node */}
+                    <div style={{
+                      position: "absolute",
+                      left: "115px", /* 120px width - half node width to center */
+                      top: "14px",
+                      width: "12px",
+                      height: "12px",
+                      borderRadius: "50%",
+                      backgroundColor: "#ffffff",
+                      border: "3px solid #C6203F",
+                      boxShadow: "0 0 0 6px rgba(198, 32, 63, 0.1)",
+                      zIndex: 2
+                    }} />
+
+                    {/* Right side: Card */}
+                    <div style={{
+                      flex: 1,
+                      paddingLeft: "2.5rem"
+                    }}>
+                      <div style={{
                         backgroundColor: "#ffffff",
-                        border: "1px solid rgba(0, 0, 0, 0.08)",
-                        borderRadius: "12px",
-                        padding: "1.25rem 1.5rem",
-                        boxShadow: "0 4px 16px rgba(0, 0, 0, 0.04)"
-                      }}
-                    >
-                      <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "0.3rem" }}>
-                        <span
-                          style={{
-                            fontSize: "1.1rem",
-                            fontWeight: 800,
-                            color: "#C6203F",
-                            backgroundColor: "rgba(198, 32, 63, 0.1)",
-                            padding: "2px 10px",
-                            borderRadius: "6px"
-                          }}
-                        >
-                          {item.year}
-                        </span>
-                        <h3 style={{ fontSize: "1.1rem", fontWeight: 700, margin: 0, color: "#111111" }}>
+                        border: "1px solid rgba(0,0,0,0.06)",
+                        borderRadius: "16px",
+                        padding: "1.75rem 2rem",
+                        boxShadow: "0 10px 30px rgba(0,0,0,0.03)"
+                      }}>
+                        <h3 style={{ fontSize: "1.25rem", fontWeight: 700, color: "#111111", marginBottom: "0.75rem" }}>
                           {item.title}
                         </h3>
+                        <p style={{ fontSize: "0.95rem", color: "rgba(17,17,17,0.7)", lineHeight: 1.6, margin: 0 }}>
+                          {item.description}
+                        </p>
                       </div>
-                      <p style={{ margin: 0, fontSize: "0.92rem", color: "rgba(17, 17, 17, 0.7)", lineHeight: 1.5 }}>
-                        {item.description}
-                      </p>
                     </div>
                   </div>
                 ))}
@@ -814,7 +847,7 @@ export default function CompanyProfilePage() {
                     transition: "all 0.2s ease"
                   }}
                 >
-                  Explore Product Portfolio →
+                  Explore Product Portfolio
                 </a>
                 <a
                   href="/contact"
@@ -829,7 +862,7 @@ export default function CompanyProfilePage() {
                     transition: "all 0.2s ease"
                   }}
                 >
-                  Contact Our R&amp;D Team
+                  Contact Our Team
                 </a>
               </div>
             </div>
