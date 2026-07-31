@@ -123,7 +123,7 @@ export default function Page() {
                   >
                     <div className="hero-left-with-label">
                       <div className="label is-black">
-                        <div className="icon-embed-custom w-embed">
+                        <div className="icon-embed-custom w-embed" style={{ color: 'white' }}>
                           <svg
                             xmlns="http://www.w3.org/2000/svg"
                             width="100%"
@@ -137,7 +137,7 @@ export default function Page() {
                             <circle cx={2} cy={2} r={2} fill="currentColor" />
                           </svg>
                         </div>
-                        <div className="t-label-1-rg text-weight-semibold">
+                        <div className="t-label-1-rg text-weight-semibold" style={{ color: 'white' }}>
                           L4A
                         </div>
                       </div>
@@ -436,7 +436,7 @@ export default function Page() {
                         style={{ display: "block", width: "100%" }}
                       >
                         <div className="label is-black">
-                          <div className="icon-embed-custom w-embed">
+                          <div className="icon-embed-custom w-embed" style={{ color: 'white' }}>
                             <svg
                               xmlns="http://www.w3.org/2000/svg"
                               width="100%"
@@ -450,7 +450,7 @@ export default function Page() {
                               <circle cx={2} cy={2} r={2} fill="currentColor" />
                             </svg>
                           </div>
-                          <div className="t-label-1-rg text-weight-semibold">
+                          <div className="t-label-1-rg text-weight-semibold" style={{ color: 'white' }}>
                             Overview
                           </div>
                         </div>
@@ -1756,7 +1756,7 @@ export default function Page() {
                       <div className="overview-right">
                         <div className="overview-heading">
                           <div className="label is-black">
-                            <div className="icon-embed-custom w-embed">
+                            <div className="icon-embed-custom w-embed" style={{ color: 'white' }}>
                               <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 width="100%"
@@ -1775,7 +1775,7 @@ export default function Page() {
                                 />
                               </svg>
                             </div>
-                            <div className="t-label-1-rg text-weight-semibold">
+                            <div className="t-label-1-rg text-weight-semibold" style={{ color: 'white' }}>
                               Specifications
                             </div>
                           </div>
@@ -1870,7 +1870,7 @@ export default function Page() {
                       >
                         <div className="overview-heading">
                           <div className="label is-black">
-                            <div className="icon-embed-custom w-embed">
+                            <div className="icon-embed-custom w-embed" style={{ color: 'white' }}>
                               <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 width="100%"
@@ -1889,7 +1889,7 @@ export default function Page() {
                                 />
                               </svg>
                             </div>
-                            <div className="t-label-1-rg text-weight-semibold">
+                            <div className="t-label-1-rg text-weight-semibold" style={{ color: 'white' }}>
                               Features
                             </div>
                           </div>
@@ -2500,7 +2500,7 @@ export default function Page() {
                       >
                         <div className="overview-heading">
                           <div className="label is-black">
-                            <div className="icon-embed-custom w-embed">
+                            <div className="icon-embed-custom w-embed" style={{ color: 'white' }}>
                               <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 width="100%"
@@ -2519,7 +2519,7 @@ export default function Page() {
                                 />
                               </svg>
                             </div>
-                            <div className="t-label-1-rg text-weight-semibold">
+                            <div className="t-label-1-rg text-weight-semibold" style={{ color: 'white' }}>
                               Why Us
                             </div>
                           </div>
@@ -3473,7 +3473,7 @@ export default function Page() {
                       <div className="margin-bottom margin-24">
                         <div className="label-group">
                           <div className="label is-black">
-                            <div className="icon-embed-custom w-embed">
+                            <div className="icon-embed-custom w-embed" style={{ color: 'white' }}>
                               <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 width="100%"
@@ -3492,7 +3492,7 @@ export default function Page() {
                                 />
                               </svg>
                             </div>
-                            <div className="t-label-1-rg text-weight-semibold">
+                            <div className="t-label-1-rg text-weight-semibold" style={{ color: 'white' }}>
                               REQUEST
                             </div>
                           </div>

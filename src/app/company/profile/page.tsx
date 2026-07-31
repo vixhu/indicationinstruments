@@ -586,9 +586,7 @@ export default function CompanyProfilePage() {
                       <div style={{ fontSize: "0.82rem", color: "#C6203F", fontWeight: 600, marginBottom: "0.2rem" }}>
                         {entity.loc}
                       </div>
-                      <div style={{ fontSize: "0.78rem", color: "rgba(17, 17, 17, 0.6)" }}>
-                        {entity.role}
-                      </div>
+
                     </div>
                   ))}
                 </div>

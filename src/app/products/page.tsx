@@ -1,4 +1,4 @@
-﻿import React from "react";
+import React from "react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -392,7 +392,7 @@ export default function Page() {
                     <div className="team-heading" style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '1.5rem', marginBottom: '0rem' }}>
                       <div className="team-heading-left" style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '1rem', width: '100%' }}>
                         <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
-                          <div className="icon-embed-custom w-embed">
+                          <div className="icon-embed-custom w-embed" style={{ color: 'white' }}>
                             <svg
                               xmlns="http://www.w3.org/2000/svg"
                               width="100%"
@@ -406,7 +406,7 @@ export default function Page() {
                               <circle cx={2} cy={2} r={2} fill="currentColor" />
                             </svg>
                           </div>
-                          <div className="t-label-1-rg text-weight-semibold">
+                          <div className="t-label-1-rg text-weight-semibold" style={{ color: 'white' }}>
                             Overview
                           </div>
                         </div>
