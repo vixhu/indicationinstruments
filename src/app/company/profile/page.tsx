@@ -617,7 +617,7 @@ export default function CompanyProfilePage() {
                       <circle cx={2} cy={2} r={2} fill="currentColor" />
                     </svg>
                   </div>
-                  <div className="t-label-1-rg text-weight-semibold">VALUES · OUR VALUES</div>
+                  <div className="t-label-1-rg text-weight-semibold">OUR VALUES</div>
                 </div>
                 <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginTop: "0.5rem", color: "#111111" }}>
                   Principles That Guide Our Innovation &amp; Growth
@@ -721,7 +721,7 @@ export default function CompanyProfilePage() {
                       <circle cx={2} cy={2} r={2} fill="currentColor" />
                     </svg>
                   </div>
-                  <div className="t-label-1-rg text-weight-semibold">TIMELINE · OUR JOURNEY</div>
+                  <div className="t-label-1-rg text-weight-semibold">OUR JOURNEY</div>
                 </div>
                 <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginTop: "0.5rem", color: "#111111" }}>
                   Chronological Journey of Innovation &amp; Growth
