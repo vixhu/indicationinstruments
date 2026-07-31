@@ -503,7 +503,7 @@ export default function CompanyProfilePage() {
               </div>
 
               {/* Main Plants Grid */}
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(270px, 1fr))", gap: "1.5rem", marginBottom: "3rem" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(450px, 1fr))", gap: "2rem", marginBottom: "3rem" }}>
                 {locationsData.map((loc, index) => (
                   <div
                     key={index}
@@ -517,7 +517,7 @@ export default function CompanyProfilePage() {
                       boxShadow: "0 4px 20px rgba(0, 0, 0, 0.04)"
                     }}
                   >
-                    <div style={{ position: "relative", height: "180px", overflow: "hidden" }}>
+                    <div style={{ position: "relative", height: "240px", overflow: "hidden" }}>
                       <img
                         src={loc.image}
                         alt={loc.name}
@@ -526,14 +526,14 @@ export default function CompanyProfilePage() {
                       <span
                         style={{
                           position: "absolute",
-                          top: "12px",
-                          right: "12px",
+                          top: "16px",
+                          right: "16px",
                           backgroundColor: "#C6203F",
                           color: "#ffffff",
-                          fontSize: "11px",
+                          fontSize: "12px",
                           fontWeight: 700,
-                          padding: "4px 10px",
-                          borderRadius: "20px"
+                          padding: "6px 14px",
+                          borderRadius: "4px"
                         }}
                       >
                         {loc.badge}
@@ -541,10 +541,10 @@ export default function CompanyProfilePage() {
                     </div>
                     <div style={{ padding: "1.5rem", flex: 1, display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
                       <div>
-                        <h3 style={{ fontSize: "1.15rem", fontWeight: 700, marginBottom: "0.4rem", color: "#111111" }}>
+                        <h3 style={{ fontSize: "1.25rem", fontWeight: 700, marginBottom: "0.5rem", color: "#111111" }}>
                           {loc.name}
                         </h3>
-                        <div style={{ fontSize: "0.85rem", color: "#C6203F", fontWeight: 600, marginBottom: "0.75rem" }}>
+                        <div style={{ fontSize: "0.9rem", color: "#C6203F", fontWeight: 600, marginBottom: "1rem" }}>
                           {loc.location}
                         </div>
                         <p style={{ fontSize: "0.88rem", color: "rgba(17, 17, 17, 0.65)", lineHeight: 1.5 }}>
