@@ -55,19 +55,6 @@ export default function Footer() {
               id="w-node-_0a13feda-581c-2b2b-0a8e-8756bb3923ce-bb3923cc"
               className="footer-top-brand"
             >
-              <img
-                src="/assets/indication/logo.png"
-                alt="Indication Instruments Logo"
-                className="navbar14_logo"
-                style={{
-                  backgroundColor: "white",
-                  padding: "6px",
-                  borderRadius: "6px",
-                  maxHeight: "80px",
-                  width: "auto",
-                  objectFit: "contain",
-                }}
-              />
               <div className="t-heading-5-md">
                 Engineering the Intelligence <br />
                 Behind Every Journey.
