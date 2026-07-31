@@ -386,176 +386,88 @@ export default function CompanyProfilePage() {
                 </h2>
               </div>
 
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1.5rem" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "2rem" }}>
                 {/* Capability Card 1 */}
-                <div
-                  style={{
-                    backgroundColor: "#ffffff",
-                    border: "1px solid rgba(0, 0, 0, 0.08)",
-                    borderRadius: "16px",
-                    padding: "2rem",
-                    display: "flex",
-                    flexDirection: "column",
-                    justifyContent: "space-between",
-                    boxShadow: "0 4px 20px rgba(0, 0, 0, 0.04)"
-                  }}
-                >
+                <div style={{
+                  background: "linear-gradient(180deg, #ffffff 0%, #fffcfd 100%)",
+                  border: "1px solid rgba(198, 32, 63, 0.1)",
+                  borderRadius: "24px",
+                  padding: "2.5rem",
+                  display: "flex",
+                  flexDirection: "column",
+                  height: "100%",
+                  boxShadow: "0 10px 40px rgba(0, 0, 0, 0.03)"
+                }}>
                   <div>
-                    <div
-                      style={{
-                        width: "48px",
-                        height: "48px",
-                        borderRadius: "10px",
-                        backgroundColor: "rgba(198, 32, 63, 0.1)",
-                        color: "#C6203F",
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                        fontWeight: "bold",
-                        fontSize: "1.2rem",
-                        marginBottom: "1.25rem"
-                      }}
-                    >
-                      01
-                    </div>
-                    <h3 style={{ fontSize: "1.3rem", fontWeight: 700, marginBottom: "0.75rem", color: "#111111" }}>
+                    <h3 style={{ fontSize: "1.35rem", fontWeight: 700, marginBottom: "1rem", color: "#111111", letterSpacing: "-0.3px" }}>
                       Black Box Engineering
                     </h3>
-                    <p style={{ color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.6 }}>
+                    <p style={{ color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.7, margin: 0 }}>
                       Over 100 skilled engineers specializing in complete black box design—integrating mechanical design, hardware, software, graphic styling, and prototyping expertise.
                     </p>
-                  </div>
-                  <div style={{ marginTop: "1.5rem", paddingTop: "1rem", borderTop: "1px solid rgba(0, 0, 0, 0.06)", fontSize: "0.85rem", color: "#C6203F", fontWeight: 600 }}>
-                    Full Mechanical &amp; Electronics Integration
                   </div>
                 </div>
 
                 {/* Capability Card 2 */}
-                <div
-                  style={{
-                    backgroundColor: "#ffffff",
-                    border: "1px solid rgba(0, 0, 0, 0.08)",
-                    borderRadius: "16px",
-                    padding: "2rem",
-                    display: "flex",
-                    flexDirection: "column",
-                    justifyContent: "space-between",
-                    boxShadow: "0 4px 20px rgba(0, 0, 0, 0.04)"
-                  }}
-                >
+                <div style={{
+                  background: "linear-gradient(180deg, #ffffff 0%, #fffcfd 100%)",
+                  border: "1px solid rgba(198, 32, 63, 0.1)",
+                  borderRadius: "24px",
+                  padding: "2.5rem",
+                  display: "flex",
+                  flexDirection: "column",
+                  height: "100%",
+                  boxShadow: "0 10px 40px rgba(0, 0, 0, 0.03)"
+                }}>
                   <div>
-                    <div
-                      style={{
-                        width: "48px",
-                        height: "48px",
-                        borderRadius: "10px",
-                        backgroundColor: "rgba(198, 32, 63, 0.1)",
-                        color: "#C6203F",
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                        fontWeight: "bold",
-                        fontSize: "1.2rem",
-                        marginBottom: "1.25rem"
-                      }}
-                    >
-                      02
-                    </div>
-                    <h3 style={{ fontSize: "1.3rem", fontWeight: 700, marginBottom: "0.75rem", color: "#111111" }}>
+                    <h3 style={{ fontSize: "1.35rem", fontWeight: 700, marginBottom: "1rem", color: "#111111", letterSpacing: "-0.3px" }}>
                       200,000 Sq. Ft. Manufacturing
                     </h3>
-                    <p style={{ color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.6 }}>
+                    <p style={{ color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.7, margin: 0 }}>
                       Our modern plants produce over 10 million units annually with advanced SMT lines, automated vision inspection rigs, robotics, and poka-yoke error proofing.
                     </p>
-                  </div>
-                  <div style={{ marginTop: "1.5rem", paddingTop: "1rem", borderTop: "1px solid rgba(0, 0, 0, 0.06)", fontSize: "0.85rem", color: "#C6203F", fontWeight: 600 }}>
-                    10M+ Annual Units Capacity
                   </div>
                 </div>
 
                 {/* Capability Card 3 */}
-                <div
-                  style={{
-                    backgroundColor: "#ffffff",
-                    border: "1px solid rgba(0, 0, 0, 0.08)",
-                    borderRadius: "16px",
-                    padding: "2rem",
-                    display: "flex",
-                    flexDirection: "column",
-                    justifyContent: "space-between",
-                    boxShadow: "0 4px 20px rgba(0, 0, 0, 0.04)"
-                  }}
-                >
+                <div style={{
+                  background: "linear-gradient(180deg, #ffffff 0%, #fffcfd 100%)",
+                  border: "1px solid rgba(198, 32, 63, 0.1)",
+                  borderRadius: "24px",
+                  padding: "2.5rem",
+                  display: "flex",
+                  flexDirection: "column",
+                  height: "100%",
+                  boxShadow: "0 10px 40px rgba(0, 0, 0, 0.03)"
+                }}>
                   <div>
-                    <div
-                      style={{
-                        width: "48px",
-                        height: "48px",
-                        borderRadius: "10px",
-                        backgroundColor: "rgba(198, 32, 63, 0.1)",
-                        color: "#C6203F",
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                        fontWeight: "bold",
-                        fontSize: "1.2rem",
-                        marginBottom: "1.25rem"
-                      }}
-                    >
-                      03
-                    </div>
-                    <h3 style={{ fontSize: "1.3rem", fontWeight: 700, marginBottom: "0.75rem", color: "#111111" }}>
+                    <h3 style={{ fontSize: "1.35rem", fontWeight: 700, marginBottom: "1rem", color: "#111111", letterSpacing: "-0.3px" }}>
                       Testing &amp; Software Performance
                     </h3>
-                    <p style={{ color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.6 }}>
+                    <p style={{ color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.7, margin: 0 }}>
                       Rigorous environmental, EMC, and software testing ensure extreme field reliability. Global OEM customers consistently rank our embedded software performance above competitors.
                     </p>
-                  </div>
-                  <div style={{ marginTop: "1.5rem", paddingTop: "1rem", borderTop: "1px solid rgba(0, 0, 0, 0.06)", fontSize: "0.85rem", color: "#C6203F", fontWeight: 600 }}>
-                    Top-Ranked Embedded Software
                   </div>
                 </div>
 
                 {/* Capability Card 4 */}
-                <div
-                  style={{
-                    backgroundColor: "#ffffff",
-                    border: "1px solid rgba(0, 0, 0, 0.08)",
-                    borderRadius: "16px",
-                    padding: "2rem",
-                    display: "flex",
-                    flexDirection: "column",
-                    justifyContent: "space-between",
-                    boxShadow: "0 4px 20px rgba(0, 0, 0, 0.04)"
-                  }}
-                >
+                <div style={{
+                  background: "linear-gradient(180deg, #ffffff 0%, #fffcfd 100%)",
+                  border: "1px solid rgba(198, 32, 63, 0.1)",
+                  borderRadius: "24px",
+                  padding: "2.5rem",
+                  display: "flex",
+                  flexDirection: "column",
+                  height: "100%",
+                  boxShadow: "0 10px 40px rgba(0, 0, 0, 0.03)"
+                }}>
                   <div>
-                    <div
-                      style={{
-                        width: "48px",
-                        height: "48px",
-                        borderRadius: "10px",
-                        backgroundColor: "rgba(198, 32, 63, 0.1)",
-                        color: "#C6203F",
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                        fontWeight: "bold",
-                        fontSize: "1.2rem",
-                        marginBottom: "1.25rem"
-                      }}
-                    >
-                      04
-                    </div>
-                    <h3 style={{ fontSize: "1.3rem", fontWeight: 700, marginBottom: "0.75rem", color: "#111111" }}>
+                    <h3 style={{ fontSize: "1.35rem", fontWeight: 700, marginBottom: "1rem", color: "#111111", letterSpacing: "-0.3px" }}>
                       Certifications &amp; Security
                     </h3>
-                    <p style={{ color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.6 }}>
+                    <p style={{ color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.7, margin: 0 }}>
                       IATF 16949-certified, leader in J1939 instruments for over four decades, offering cybersecurity and functional safety compliance with a robust global supply chain across 50+ countries.
                     </p>
-                  </div>
-                  <div style={{ marginTop: "1.5rem", paddingTop: "1rem", borderTop: "1px solid rgba(0, 0, 0, 0.06)", fontSize: "0.85rem", color: "#C6203F", fontWeight: 600 }}>
-                    IATF 16949 &amp; ISO Certified
                   </div>
                 </div>
               </div>
