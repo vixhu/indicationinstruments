@@ -1017,7 +1017,15 @@ export default function Page() {
                           </div>
                         </div>
                       </div>
-                      <div className="robot_grid-middle" />
+                      <div className="robot_grid-middle">
+                        <div style={{ position: "sticky", top: "15%", display: "flex", justifyContent: "center", alignItems: "center", width: "100%", height: "100%", padding: "2rem" }}>
+                           <img 
+                              src="/assets/instrument_cluster.png" 
+                              alt="L4A Instrument Cluster" 
+                              style={{ width: "100%", maxWidth: "500px", height: "auto", objectFit: "contain", borderRadius: "16px", boxShadow: "0 20px 40px rgba(0,0,0,0.4)" }}
+                            />
+                        </div>
+                      </div>
                       <div className="robot_grid-right">
                         <div className="robot_grid-item is-right">
                           <div className="robot_grid-item-content is-right">
