@@ -8,7 +8,7 @@ export default function Page() {
       const sectionIds = ["specifications", "features-grid", "why-us"];
       let activeId = "";
       const threshold = window.innerHeight * 0.6; // 60% from the top
-      
+
       for (const id of sectionIds) {
         const el = document.getElementById(id);
         if (el) {
@@ -1028,11 +1028,11 @@ export default function Page() {
                       </div>
                       <div className="robot_grid-middle">
                         <div style={{ position: "sticky", top: "15%", display: "flex", justifyContent: "center", alignItems: "center", width: "100%", height: "100%", padding: "2rem" }}>
-                           <img 
-                              src="/assets/instrument_cluster.png" 
-                              alt="L4A Instrument Cluster" 
-                              style={{ width: "100%", maxWidth: "500px", height: "auto", objectFit: "contain", borderRadius: "16px", boxShadow: "0 20px 40px rgba(0,0,0,0.4)" }}
-                            />
+                          <img
+                            src="/assets/instrument_cluster.png"
+                            alt="L4A Instrument Cluster"
+                            style={{ width: "100%", maxWidth: "500px", height: "auto", objectFit: "contain", borderRadius: "16px", boxShadow: "0 20px 40px rgba(0,0,0,0.4)" }}
+                          />
                         </div>
                       </div>
                       <div className="robot_grid-right">
@@ -3412,7 +3412,7 @@ export default function Page() {
             }}
           >
             <div style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%", zIndex: 0 }}>
-              <GridScan scanColor="#C6203F" />
+              <GridScan scanColor="#C6203F" style={{}} className="" />
             </div>
             <div className="padding-global" style={{ position: "relative", zIndex: 1 }}>
               <div className="container-large">
@@ -3633,10 +3633,11 @@ export default function Page() {
                         maxWidth: "480px",
                         marginLeft: "auto",
                         flex: "none",
-                        background: "rgba(255,255,255,0.04)",
-                        border: "1px solid rgba(255,255,255,0.08)",
+                        background: "#ffffff",
+                        border: "1px solid rgba(0,0,0,0.08)",
                         borderRadius: "16px",
                         padding: "2.5rem",
+                        boxShadow: "0 10px 40px rgba(0,0,0,0.1)",
                       }}
                     >
                       <form
@@ -3654,7 +3655,7 @@ export default function Page() {
                               fontSize: "0.72rem",
                               letterSpacing: "0.14em",
                               textTransform: "uppercase",
-                              color: "rgba(255,255,255,0.5)",
+                              color: "rgba(0,0,0,0.6)",
                               marginBottom: "6px",
                             }}
                           >
@@ -3662,15 +3663,15 @@ export default function Page() {
                           </label>
                           <input
                             type="text"
-                            placeholder="John Doe"
+                            placeholder="Rithu"
                             required
                             style={{
                               width: "100%",
                               padding: "0.85rem 1rem",
                               borderRadius: "8px",
-                              border: "1px solid rgba(255,255,255,0.1)",
-                              background: "rgba(255,255,255,0.06)",
-                              color: "#fff",
+                              border: "1px solid rgba(0,0,0,0.15)",
+                              background: "#f9f9f9",
+                              color: "#000",
                               fontSize: "0.9rem",
                               fontFamily: "Inter, sans-serif",
                               outline: "none",
@@ -3685,7 +3686,7 @@ export default function Page() {
                               fontSize: "0.72rem",
                               letterSpacing: "0.14em",
                               textTransform: "uppercase",
-                              color: "rgba(255,255,255,0.5)",
+                              color: "rgba(0,0,0,0.6)",
                               marginBottom: "6px",
                             }}
                           >
@@ -3693,15 +3694,15 @@ export default function Page() {
                           </label>
                           <input
                             type="email"
-                            placeholder="john@company.com"
+                            placeholder="rithu@example.com"
                             required
                             style={{
                               width: "100%",
                               padding: "0.85rem 1rem",
                               borderRadius: "8px",
-                              border: "1px solid rgba(255,255,255,0.1)",
-                              background: "rgba(255,255,255,0.06)",
-                              color: "#fff",
+                              border: "1px solid rgba(0,0,0,0.15)",
+                              background: "#f9f9f9",
+                              color: "#000",
                               fontSize: "0.9rem",
                               fontFamily: "Inter, sans-serif",
                               outline: "none",
@@ -3716,7 +3717,7 @@ export default function Page() {
                               fontSize: "0.72rem",
                               letterSpacing: "0.14em",
                               textTransform: "uppercase",
-                              color: "rgba(255,255,255,0.5)",
+                              color: "rgba(0,0,0,0.6)",
                               marginBottom: "6px",
                             }}
                           >
@@ -3724,14 +3725,14 @@ export default function Page() {
                           </label>
                           <input
                             type="tel"
-                            placeholder="+91 8810607901"
+                            placeholder="+91 9876543210"
                             style={{
                               width: "100%",
                               padding: "0.85rem 1rem",
                               borderRadius: "8px",
-                              border: "1px solid rgba(255,255,255,0.1)",
-                              background: "rgba(255,255,255,0.06)",
-                              color: "#fff",
+                              border: "1px solid rgba(0,0,0,0.15)",
+                              background: "#f9f9f9",
+                              color: "#000",
                               fontSize: "0.9rem",
                               fontFamily: "Inter, sans-serif",
                               outline: "none",
@@ -3746,7 +3747,7 @@ export default function Page() {
                               fontSize: "0.72rem",
                               letterSpacing: "0.14em",
                               textTransform: "uppercase",
-                              color: "rgba(255,255,255,0.5)",
+                              color: "rgba(0,0,0,0.6)",
                               marginBottom: "6px",
                             }}
                           >
@@ -3759,13 +3760,14 @@ export default function Page() {
                               width: "100%",
                               padding: "0.85rem 1rem",
                               borderRadius: "8px",
-                              border: "1px solid rgba(255,255,255,0.1)",
-                              background: "rgba(255,255,255,0.06)",
-                              color: "#fff",
+                              border: "1px solid rgba(0,0,0,0.15)",
+                              background: "#f9f9f9",
+                              color: "#000",
                               fontSize: "0.9rem",
                               fontFamily: "Inter, sans-serif",
                               outline: "none",
                               resize: "vertical",
+                              minHeight: "120px",
                             }}
                           ></textarea>
                         </div>
