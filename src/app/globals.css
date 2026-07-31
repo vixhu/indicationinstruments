@@ -203,3 +203,10 @@ body {
     border-bottom: 0;
   }
 }
+
+.navbar14_link,
+.navbar14_dropdown-toggle,
+.w-nav-link,
+.w-dropdown-toggle {
+  background-color: transparent !important;
+}
