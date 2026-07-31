@@ -107,11 +107,22 @@ export default function CompanyProfilePage() {
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
               <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
-                <div style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem" }}>
-                  <span style={{ width: "8px", height: "8px", borderRadius: "50%", backgroundColor: "#C6203F" }} />
-                  <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "1px", textTransform: "uppercase", color: "#C6203F" }}>
-                    Company Profile
-                  </span>
+                <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none', alignSelf: 'flex-start' }}>
+                  <div className="icon-embed-custom w-embed">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      height="100%"
+                      viewBox="0 0 4 4"
+                      fill="none"
+                      preserveAspectRatio="xMidYMid meet"
+                      aria-hidden="true"
+                      role="img"
+                    >
+                      <circle cx={2} cy={2} r={2} fill="currentColor" />
+                    </svg>
+                  </div>
+                  <div className="t-label-1-rg text-weight-semibold">COMPANY PROFILE</div>
                 </div>
 
                 <h1
@@ -180,16 +191,30 @@ export default function CompanyProfilePage() {
         </section>
 
         {/* OUR HISTORY SECTION */}
-        <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#f8f9fa" }}>
+        <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "3rem", alignItems: "center" }}>
                 {/* Left Content */}
                 <div>
                   <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1rem" }}>
-                    <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "1px", textTransform: "uppercase", color: "#C6203F" }}>
-                      HISTORY · OUR HISTORY
-                    </span>
+                    <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
+                      <div className="icon-embed-custom w-embed">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="100%"
+                          height="100%"
+                          viewBox="0 0 4 4"
+                          fill="none"
+                          preserveAspectRatio="xMidYMid meet"
+                          aria-hidden="true"
+                          role="img"
+                        >
+                          <circle cx={2} cy={2} r={2} fill="currentColor" />
+                        </svg>
+                      </div>
+                      <div className="t-label-1-rg text-weight-semibold">HISTORY</div>
+                    </div>
                   </div>
                   <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginBottom: "1.5rem", lineHeight: 1.2, color: "#111111" }}>
                     48+ Years of Technological Leadership &amp; Family Values
@@ -260,10 +285,24 @@ export default function CompanyProfilePage() {
         <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ marginBottom: "3rem" }}>
-                <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "1px", textTransform: "uppercase", color: "#C6203F" }}>
-                  CAPABILITIES · OUR CAPABILITIES
-                </span>
+              <div style={{ marginBottom: "3rem", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "0.5rem" }}>
+                <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
+                  <div className="icon-embed-custom w-embed">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      height="100%"
+                      viewBox="0 0 4 4"
+                      fill="none"
+                      preserveAspectRatio="xMidYMid meet"
+                      aria-hidden="true"
+                      role="img"
+                    >
+                      <circle cx={2} cy={2} r={2} fill="currentColor" />
+                    </svg>
+                  </div>
+                  <div className="t-label-1-rg text-weight-semibold">CAPABILITIES · OUR CAPABILITIES</div>
+                </div>
                 <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginTop: "0.5rem", color: "#111111", textTransform: "none" }}>
                   End-to-End Engineering &amp; High-Volume Manufacturing
                 </h2>
@@ -447,13 +486,27 @@ export default function CompanyProfilePage() {
         </section>
 
         {/* LOCATIONS SECTION */}
-        <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#f8f9fa" }}>
+        <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ marginBottom: "3rem" }}>
-                <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "1px", textTransform: "uppercase", color: "#C6203F" }}>
-                  LOCATIONS · GLOBAL OPERATIONS
-                </span>
+              <div style={{ marginBottom: "3rem", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "0.5rem" }}>
+                <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
+                  <div className="icon-embed-custom w-embed">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      height="100%"
+                      viewBox="0 0 4 4"
+                      fill="none"
+                      preserveAspectRatio="xMidYMid meet"
+                      aria-hidden="true"
+                      role="img"
+                    >
+                      <circle cx={2} cy={2} r={2} fill="currentColor" />
+                    </svg>
+                  </div>
+                  <div className="t-label-1-rg text-weight-semibold">LOCATIONS · GLOBAL OPERATIONS</div>
+                </div>
                 <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginTop: "0.5rem", color: "#111111" }}>
                   Our Manufacturing Plants &amp; Technical Centers
                 </h2>
@@ -558,10 +611,24 @@ export default function CompanyProfilePage() {
         <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ marginBottom: "3rem" }}>
-                <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "1px", textTransform: "uppercase", color: "#C6203F" }}>
-                  VALUES · OUR VALUES
-                </span>
+              <div style={{ marginBottom: "3rem", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "0.5rem" }}>
+                <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
+                  <div className="icon-embed-custom w-embed">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      height="100%"
+                      viewBox="0 0 4 4"
+                      fill="none"
+                      preserveAspectRatio="xMidYMid meet"
+                      aria-hidden="true"
+                      role="img"
+                    >
+                      <circle cx={2} cy={2} r={2} fill="currentColor" />
+                    </svg>
+                  </div>
+                  <div className="t-label-1-rg text-weight-semibold">VALUES · OUR VALUES</div>
+                </div>
                 <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginTop: "0.5rem", color: "#111111" }}>
                   Principles That Guide Our Innovation &amp; Growth
                 </h2>
