@@ -1,7 +1,36 @@
 "use client";
-import React from "react";
+import React, { useEffect } from "react";
+import GridScan from "../../../components/GridScan/GridScan";
 
 export default function Page() {
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            document
+              .querySelectorAll(".blog-posts-filters-category")
+              .forEach((link) => {
+                link.classList.remove("is-active-section");
+              });
+            const activeLink = document.querySelector(
+              `.blog-posts-filters-category[href="#${entry.target.id}"]`,
+            );
+            if (activeLink) {
+              activeLink.classList.add("is-active-section");
+            }
+          }
+        });
+      },
+      { rootMargin: "-20% 0px -70% 0px" },
+    );
+    const sections = document.querySelectorAll(
+      "#specifications, #features-grid, #why-us",
+    );
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <>
       <div>
@@ -1582,7 +1611,7 @@ export default function Page() {
                     <div className="overview-menu">
                       <div className="blog-posts-filters-wrapper">
                         <div className="blog-posts-filters-categories">
-                          <div>
+                          <div style={{ display: "none" }}>
                             <a
                               fs-toc-element="link"
                               href="#"
@@ -1596,7 +1625,7 @@ export default function Page() {
                           <div>
                             <a
                               fs-toc-element="link"
-                              href="#robotic-arm"
+                              href="#specifications"
                               className="blog-posts-filters-category t-paragraph-4-rg text-weight-medium w-inline-block"
                             >
                               <div className="t-paragraph-4-rg text-weight-medium">
@@ -1702,7 +1731,11 @@ export default function Page() {
                         </div>
                       </div>
                     </div>
-                    <div className="overview-right-wrapper">
+                    <div
+                      id="specifications"
+                      className="overview-right-wrapper"
+                      style={{ scrollMarginTop: "120px" }}
+                    >
                       <div className="overview-right">
                         <div className="overview-heading">
                           <div className="label is-black">
@@ -1811,13 +1844,13 @@ export default function Page() {
                             </div>
                           </div>
                         </div>
-                        <div
-                          id="features-grid"
-                          className="scroll-anchor w-node-da9e75ae-8125-fcb4-945a-669536f9b348-bcfd0c37"
-                        />
                         <div className="overview-right-bg" />
                       </div>
-                      <div className="overview-right">
+                      <div
+                        id="features-grid"
+                        className="overview-right"
+                        style={{ scrollMarginTop: "120px" }}
+                      >
                         <div className="overview-heading">
                           <div className="label is-black">
                             <div className="icon-embed-custom w-embed">
@@ -2440,14 +2473,14 @@ export default function Page() {
                             </div>
                           </div>
                         </div>
-                        <div
-                          id="features-grid"
-                          className="scroll-anchor w-node-da9e75ae-8125-fcb4-945a-669536f9b348-bcfd0c37"
-                        />
                         <div className="overview-right-bg" />
                       </div>
 
-                      <div className="overview-right">
+                      <div
+                        id="why-us"
+                        className="overview-right"
+                        style={{ scrollMarginTop: "120px" }}
+                      >
                         <div className="overview-heading">
                           <div className="label is-black">
                             <div className="icon-embed-custom w-embed">
@@ -3342,10 +3375,6 @@ export default function Page() {
                           </div>
                         </div>
 
-                        <div
-                          id="why-us"
-                          className="scroll-anchor w-node-da9e75ae-8125-fcb4-945a-669536f9b348-bcfd0c37"
-                        />
                         <div className="overview-right-bg" />
                       </div>
                     </div>
@@ -3362,9 +3391,13 @@ export default function Page() {
               marginBottom: "8rem",
               position: "relative",
               zIndex: 1,
+              overflow: "hidden",
             }}
           >
-            <div className="padding-global">
+            <div style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%", zIndex: 0 }}>
+              <GridScan scanColor="#C6203F" />
+            </div>
+            <div className="padding-global" style={{ position: "relative", zIndex: 1 }}>
               <div className="container-large">
                 <div
                   className="padding-vertical padding-160"

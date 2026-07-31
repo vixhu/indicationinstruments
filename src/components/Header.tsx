@@ -70,7 +70,7 @@ export default function Header() {
                   <a
                     href="/"
                     aria-current="page"
-                    style={{ color: "#111111" }} className="navbar14_link w-nav-link w--current" style={{ color: "#111111" }}
+                    className="navbar14_link w-nav-link w--current" style={{ color: "#111111" }}
                   >
                     Home
                   </a>{" "}
@@ -382,7 +382,7 @@ export default function Header() {
                       </div>
                     </nav>{" "}
                   </div>{" "}
-                  <a href="/technology" style={{ color: "#111111" }} className="navbar14_link w-nav-link" style={{ color: "#111111" }}>
+                  <a href="/technology" className="navbar14_link w-nav-link" style={{ color: "#111111" }}>
                     Technology
                   </a>
                 </div>
