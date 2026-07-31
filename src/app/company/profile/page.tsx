@@ -194,7 +194,7 @@ export default function CompanyProfilePage() {
         <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "3rem", alignItems: "center" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "3rem", alignItems: "flex-start" }}>
                 {/* Left Content */}
                 <div>
                   <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1rem" }}>
@@ -224,21 +224,6 @@ export default function CompanyProfilePage() {
                       Founded in 1976 by <strong>T.M. Lalani</strong>, Indication Instruments Limited (IIL) began as a family-owned business in Faridabad, India. Today, three generations of the Lalani family continue to drive innovation in automotive electronics while upholding core values.
                     </p>
                     <p>
-                      As part of the <strong>Veethree Group</strong> – including Veethree Electronics LLC (USA), Veethree Technologies Ltd. (UK), and Naugatuck Glass LLC (USA) – IIL offers global sales, engineering, and manufacturing support.
-                    </p>
-                    <div
-                      style={{
-                        backgroundColor: "rgba(198, 32, 63, 0.05)",
-                        borderLeft: "3px solid #C6203F",
-                        padding: "1rem 1.25rem",
-                        borderRadius: "0 8px 8px 0"
-                      }}
-                    >
-                      <p style={{ margin: 0, fontWeight: 600, color: "#111111" }}>
-                        All group companies are 100% debt-free and operate from self-owned facilities.
-                      </p>
-                    </div>
-                    <p>
                       IIL designs and manufactures displays, instrument clusters, and sensors for trucks, buses, tractors, construction equipment, material handling equipment, gensets, and compressors across six continents.
                     </p>
                   </div>
@@ -259,7 +244,7 @@ export default function CompanyProfilePage() {
                     <img
                       src="/assets/indication/tmlalani.png"
                       alt="T.M. Lalani - Founder of Indication Instruments"
-                      style={{ width: "100%", height: "260px", objectFit: "cover" }}
+                      style={{ width: "100%", height: "460px", objectFit: "cover" }}
                     />
                     <div
                       style={{
@@ -267,15 +252,108 @@ export default function CompanyProfilePage() {
                         bottom: 0,
                         left: 0,
                         right: 0,
-                        background: "linear-gradient(transparent, rgba(0, 0, 0, 0.85))",
-                        padding: "1.25rem"
+                        background: "linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0,0,0,0.4) 60%, transparent 100%)",
+                        padding: "3rem 2rem 2rem 2rem"
                       }}
                     >
-                      <div style={{ fontSize: "1.1rem", fontWeight: 700, color: "#ffffff" }}>T.M. Lalani</div>
-                      <div style={{ fontSize: "0.85rem", color: "#C6203F", fontWeight: 600 }}>Founder (1976)</div>
+                      <div style={{ fontSize: "2rem", fontWeight: 700, color: "#ffffff", letterSpacing: "-0.5px" }}>T.M. Lalani</div>
+                      <div style={{ fontSize: "0.9rem", color: "rgba(255, 255, 255, 0.75)", fontWeight: 700, textTransform: "uppercase", letterSpacing: "1px", marginTop: "0.2rem" }}>FOUNDER</div>
                     </div>
                   </div>
                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* VEETHREE GROUP SECTION */}
+        <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#fbfcfd" }}>
+          <div className="padding-global">
+            <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "center" }}>
+                
+                {/* Left: Intro & Veethree List */}
+                <div style={{ display: "flex", flexDirection: "column", gap: "2rem" }}>
+                  <p style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.2rem", lineHeight: 1.6, margin: 0 }}>
+                    As part of the <strong>Veethree Group</strong>, IIL offers global sales, engineering, and manufacturing support through:
+                  </p>
+                  
+                  <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
+                    {[
+                      { num: "01", name: "Veethree Electronics LLC", loc: "USA" },
+                      { num: "02", name: "Veethree Technologies Ltd", loc: "UK" },
+                      { num: "03", name: "Naugatuck Glass LLC", loc: "USA" }
+                    ].map((item, idx) => (
+                      <div key={idx} style={{ 
+                        display: "flex", 
+                        alignItems: "center", 
+                        gap: "1.25rem", 
+                        backgroundColor: "#ffffff", 
+                        padding: "1.5rem", 
+                        borderRadius: "12px", 
+                        boxShadow: "0 4px 20px rgba(0,0,0,0.03)", 
+                        border: "1px solid rgba(0,0,0,0.05)" 
+                      }}>
+                        <div style={{ 
+                          display: "flex", 
+                          alignItems: "center", 
+                          justifyContent: "center", 
+                          width: "48px", 
+                          height: "48px", 
+                          background: `
+                            linear-gradient(rgba(198, 32, 63, 0.7), rgba(198, 32, 63, 0.7)) top left,
+                            linear-gradient(rgba(198, 32, 63, 0.7), rgba(198, 32, 63, 0.7)) top left,
+                            linear-gradient(rgba(198, 32, 63, 0.7), rgba(198, 32, 63, 0.7)) top right,
+                            linear-gradient(rgba(198, 32, 63, 0.7), rgba(198, 32, 63, 0.7)) top right,
+                            linear-gradient(rgba(198, 32, 63, 0.7), rgba(198, 32, 63, 0.7)) bottom left,
+                            linear-gradient(rgba(198, 32, 63, 0.7), rgba(198, 32, 63, 0.7)) bottom left,
+                            linear-gradient(rgba(198, 32, 63, 0.7), rgba(198, 32, 63, 0.7)) bottom right,
+                            linear-gradient(rgba(198, 32, 63, 0.7), rgba(198, 32, 63, 0.7)) bottom right,
+                            rgba(198, 32, 63, 0.08)
+                          `,
+                          backgroundSize: `
+                            2px 10px, 10px 2px, 
+                            2px 10px, 10px 2px, 
+                            2px 10px, 10px 2px, 
+                            2px 10px, 10px 2px, 
+                            100% 100%
+                          `,
+                          backgroundRepeat: 'no-repeat',
+                          color: "#333333", 
+                          fontWeight: 800, 
+                          fontSize: "1.1rem",
+                          flexShrink: 0
+                        }}>
+                          {item.num}
+                        </div>
+                        <div style={{ fontSize: "1.1rem", color: "#111111", fontWeight: 500, lineHeight: 1.4 }}>
+                          {item.name} <br /> <span style={{ color: "rgba(17,17,17,0.6)", fontSize: "0.95rem" }}>{item.loc}</span>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Right: Debt Free Box */}
+                <div
+                  style={{
+                    backgroundColor: "rgba(198, 32, 63, 0.05)",
+                    padding: "2.5rem",
+                    borderRadius: "16px",
+                    border: "1px solid rgba(198, 32, 63, 0.15)",
+                    display: "flex",
+                    flexDirection: "column",
+                    alignItems: "center",
+                    textAlign: "center",
+                    gap: "1rem",
+                    justifyContent: "center"
+                  }}
+                >
+                  <p style={{ margin: 0, fontWeight: 600, color: "#111111", fontSize: "1.2rem", lineHeight: 1.6 }}>
+                    All group companies are 100% debt-free and operate from self-owned facilities, ensuring stability and long-term commitment.
+                  </p>
+                </div>
+                
               </div>
             </div>
           </div>
@@ -301,7 +379,7 @@ export default function CompanyProfilePage() {
                       <circle cx={2} cy={2} r={2} fill="currentColor" />
                     </svg>
                   </div>
-                  <div className="t-label-1-rg text-weight-semibold">CAPABILITIES · OUR CAPABILITIES</div>
+                  <div className="t-label-1-rg text-weight-semibold">CAPABILITIES</div>
                 </div>
                 <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginTop: "0.5rem", color: "#111111", textTransform: "none" }}>
                   End-to-End Engineering &amp; High-Volume Manufacturing
@@ -505,7 +583,7 @@ export default function CompanyProfilePage() {
                       <circle cx={2} cy={2} r={2} fill="currentColor" />
                     </svg>
                   </div>
-                  <div className="t-label-1-rg text-weight-semibold">LOCATIONS · GLOBAL OPERATIONS</div>
+                  <div className="t-label-1-rg text-weight-semibold">GLOBAL OPERATIONS</div>
                 </div>
                 <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginTop: "0.5rem", color: "#111111" }}>
                   Our Manufacturing Plants &amp; Technical Centers
