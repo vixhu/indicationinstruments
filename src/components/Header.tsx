@@ -247,7 +247,7 @@ export default function Header() {
                       >
                         {" "}
                         <a
-                          href="/company/profile"
+                          href="/company-profile"
                           className="navbar14_dropdown-link w-dropdown-link"
                           style={{
                             display: "flex",
