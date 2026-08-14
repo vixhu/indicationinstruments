@@ -304,9 +304,17 @@ body {
 
 }
 
+#why-us .the-problem-item-number {
+  background-color: transparent;
+}
+
 .navbar14_link,
 .navbar14_dropdown-toggle,
 .w-nav-link,
 .w-dropdown-toggle {
   background-color: transparent !important;
+}
+
+.corner svg path {
+  fill: none;
 }
