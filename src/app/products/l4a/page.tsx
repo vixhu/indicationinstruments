@@ -1779,86 +1779,78 @@ export default function Page() {
                               Specifications
                             </div>
                           </div>
-                          <h2 className="t-heading-3-md">
+                          <h2 className="t-heading-3-md" data-reveal="true">
                             Technical Specifications
                           </h2>
                         </div>
                         <div className="overview-content">
-                          <div className="t-paragraph-2-rg"></div>
+                          <div className="t-paragraph-2-rg">
+                            Core hardware, I/O, and interface data for the L4A
+                            instrument cluster.
+                          </div>
                         </div>
                         <div
                           className="l4a-specifications-grid"
                           aria-label="L4A technical specifications"
-                          style={{
-                            gridColumn: "1 / -1",
-                            position: "relative",
-                            zIndex: 2,
-                            width: "100%",
-                          }}
                         >
-                          <div className="l4a-specifications-grid__item">
-                            <div className="l4a-specifications-grid__label t-label-1-rg text-weight-semibold">
-                              Gauges
-                            </div>
-                            <div className="l4a-specifications-grid__value t-paragraph-3-rg text-weight-semibold">
-                              4 Sonceboz stepper motor driven gauges
-                            </div>
-                          </div>
-                          <div className="l4a-specifications-grid__item">
-                            <div className="l4a-specifications-grid__label t-label-1-rg text-weight-semibold">
-                              Inputs
-                            </div>
-                            <div className="l4a-specifications-grid__value t-paragraph-3-rg text-weight-semibold">
-                              24 Digital Inputs, 5 Analog Inputs
-                            </div>
-                          </div>
-                          <div className="l4a-specifications-grid__item">
-                            <div className="l4a-specifications-grid__label t-label-1-rg text-weight-semibold">
-                              Display
-                            </div>
-                            <div className="l4a-specifications-grid__value t-paragraph-3-rg text-weight-semibold">
-                              100 mm x 75 mm Monochrome EBN Type 5
-                            </div>
-                          </div>
-                          <div className="l4a-specifications-grid__item">
-                            <div className="l4a-specifications-grid__label t-label-1-rg text-weight-semibold">
-                              Warning
-                            </div>
-                            <div className="l4a-specifications-grid__value t-paragraph-3-rg text-weight-semibold">
-                              Multitone Buzzer
-                            </div>
-                          </div>
-                          <div className="l4a-specifications-grid__item">
-                            <div className="l4a-specifications-grid__label t-label-1-rg text-weight-semibold">
-                              Connectors
-                            </div>
-                            <div className="l4a-specifications-grid__value t-paragraph-3-rg text-weight-semibold">
-                              32-pin &amp; 26-pin TE connectors
-                            </div>
-                          </div>
-                          <div className="l4a-specifications-grid__item">
-                            <div className="l4a-specifications-grid__label t-label-1-rg text-weight-semibold">
-                              Protection
-                            </div>
-                            <div className="l4a-specifications-grid__value t-paragraph-3-rg text-weight-semibold">
-                              Water &amp; Dust Protection (ISO 9000 Part 16)
-                            </div>
-                          </div>
-                          <div className="l4a-specifications-grid__item">
-                            <div className="l4a-specifications-grid__label t-label-1-rg text-weight-semibold">
-                              Communication
-                            </div>
-                            <div className="l4a-specifications-grid__value t-paragraph-3-rg text-weight-semibold">
-                              1 CAN 2.0B channel
-                            </div>
-                          </div>
-                          <div className="l4a-specifications-grid__item">
-                            <div className="l4a-specifications-grid__label t-label-1-rg text-weight-semibold">
-                              Software Update
-                            </div>
-                            <div className="l4a-specifications-grid__value t-paragraph-3-rg text-weight-semibold">
-                              UDS Boot Loader
-                            </div>
+                          <div className="l4a-spec-board">
+                            {[
+                              {
+                                heading: "Gauges",
+                                detail: "4 Sonceboz stepper motor driven gauges",
+                                tone: "dark",
+                              },
+                              {
+                                heading: "Inputs",
+                                detail: "24 digital inputs, 5 analog inputs",
+                                tone: "dark",
+                              },
+                              {
+                                heading: "Display",
+                                detail: "100 mm × 75 mm monochrome EBN Type 5",
+                                tone: "dark",
+                              },
+                              {
+                                heading: "Communication",
+                                detail: "1 CAN 2.0B vehicle channel",
+                                tone: "dark",
+                              },
+                              {
+                                heading: "Warning",
+                                detail: "Multitone buzzer for operator alerts",
+                                tone: "light",
+                              },
+                              {
+                                heading: "Connectors",
+                                detail: "32-pin and 26-pin TE connectors",
+                                tone: "light",
+                              },
+                              {
+                                heading: "Protection",
+                                detail: "Water and dust protection, ISO 9000 Part 16",
+                                tone: "light",
+                              },
+                              {
+                                heading: "Software Update",
+                                detail: "UDS boot loader for software updates",
+                                tone: "light",
+                              },
+                            ].map((spec, index) => (
+                              <article
+                                className={`l4a-spec-tile is-${spec.tone}`}
+                                key={spec.heading}
+                              >
+                                <div className="l4a-spec-tile__scan" aria-hidden="true" />
+                                <span className="l4a-spec-tile__index t-label-1-rg">
+                                  {String(index + 1).padStart(2, "0")}
+                                </span>
+                                <h3 className="l4a-spec-tile__heading">{spec.heading}</h3>
+                                <p className="l4a-spec-tile__detail">
+                                  {spec.detail}
+                                </p>
+                                <span className="l4a-spec-tile__mark" aria-hidden="true" />
+                              </article>
+                            ))}
                           </div>
                         </div>
                         <div className="overview-right-bg" />

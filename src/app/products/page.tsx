@@ -849,28 +849,51 @@ export default function Page() {
           <section className="tech-specs-section padding-global padding-section-large" data-theme="light">
             <div className="container-large">
               <div className="margin-bottom margin-xlarge">
-                <h2 className="t-heading-2-md">Technical Specifications</h2>
+                <div className="t-label-1-rg text-weight-semibold" style={{ textTransform: 'uppercase', fontSize: '11px', letterSpacing: '1px', opacity: 0.7, marginBottom: '0.75rem' }}>
+                  L4A Instrument Cluster
+                </div>
+                <h2 className="t-heading-2-md" data-reveal="true">Technical Specifications</h2>
               </div>
-              <div className="w-layout-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '3rem 2rem' }}>
-                {[
-                  { title: 'Gauges', desc: '4 Sonceboz stepper motor driven gauges' },
-                  { title: 'Inputs', desc: '24 Digital Inputs, 5 Analog Inputs' },
-                  { title: 'Display', desc: '100 mm × 75 mm Monochrome EBN Type 5' },
-                  { title: 'Warning', desc: 'Multitone Buzzer' },
-                  { title: 'Connectors', desc: '32-pin & 26-pin TE connectors' },
-                  { title: 'Protection', desc: 'Water & Dust Protection (ISO 9000 Part 16)' },
-                  { title: 'Communication', desc: '1 CAN 2.0B Channel' },
-                  { title: 'Software Update', desc: 'UDS Boot Loader' },
-                ].map((item, index) => (
-                  <div key={index} style={{ borderTop: '2px solid #C6203F', paddingTop: '1.5rem' }}>
-                    <h3 className="t-heading-6-rg" style={{ fontWeight: '600', marginBottom: '0.75rem', color: '#000' }}>
-                      {item.title}
-                    </h3>
-                    <p className="t-paragraph-1-rg" style={{ color: 'rgba(0, 0, 0, 0.7)', margin: 0 }}>
-                      {item.desc}
-                    </p>
+              <div className="l4a-specifications-grid" aria-label="L4A technical specifications">
+                <div className="l4a-spec-highlights">
+                  <div className="l4a-spec-highlight">
+                    <span className="l4a-spec-highlight__index t-label-1-rg">01</span>
+                    <span className="l4a-spec-highlight__metric">4</span>
+                    <span className="l4a-spec-highlight__label t-paragraph-3-rg">Sonceboz stepper gauges</span>
                   </div>
-                ))}
+                  <div className="l4a-spec-highlight">
+                    <span className="l4a-spec-highlight__index t-label-1-rg">02</span>
+                    <span className="l4a-spec-highlight__metric">29</span>
+                    <span className="l4a-spec-highlight__label t-paragraph-3-rg">Digital + analog inputs</span>
+                  </div>
+                  <div className="l4a-spec-highlight">
+                    <span className="l4a-spec-highlight__index t-label-1-rg">03</span>
+                    <span className="l4a-spec-highlight__metric">100×75</span>
+                    <span className="l4a-spec-highlight__label t-paragraph-3-rg">mm monochrome display</span>
+                  </div>
+                  <div className="l4a-spec-highlight">
+                    <span className="l4a-spec-highlight__index t-label-1-rg">04</span>
+                    <span className="l4a-spec-highlight__metric">CAN</span>
+                    <span className="l4a-spec-highlight__label t-paragraph-3-rg">2.0B vehicle bus</span>
+                  </div>
+                </div>
+                <div className="l4a-spec-sheet">
+                  {[
+                    { title: 'Gauges', desc: '4 Sonceboz stepper motor driven gauges' },
+                    { title: 'Inputs', desc: '24 Digital Inputs, 5 Analog Inputs' },
+                    { title: 'Display', desc: '100 mm × 75 mm Monochrome EBN Type 5' },
+                    { title: 'Warning', desc: 'Multitone Buzzer' },
+                    { title: 'Connectors', desc: '32-pin & 26-pin TE connectors' },
+                    { title: 'Protection', desc: 'Water & Dust Protection (ISO 9000 Part 16)' },
+                    { title: 'Communication', desc: '1 CAN 2.0B Channel' },
+                    { title: 'Software Update', desc: 'UDS Boot Loader' },
+                  ].map((item) => (
+                    <div className="l4a-spec-sheet__row" key={item.title}>
+                      <div className="l4a-spec-sheet__label t-label-1-rg text-weight-semibold">{item.title}</div>
+                      <div className="l4a-spec-sheet__value t-paragraph-3-rg text-weight-semibold">{item.desc}</div>
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
           </section>
