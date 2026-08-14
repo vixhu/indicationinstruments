@@ -2831,6 +2831,7 @@ export default function Page() {
             </div>
           </section>
           <section
+            id="request-datasheet"
             data-theme="dark"
             className="cta-section"
             style={{
@@ -3056,170 +3057,57 @@ export default function Page() {
                       </div>
                     </div>
 
-                    {/* Right side */}
-                    <div
-                      style={{
-                        width: "100%",
-                        maxWidth: "480px",
-                        marginLeft: "auto",
-                        flex: "none",
-                        background: "#ffffff",
-                        border: "1px solid rgba(0,0,0,0.08)",
-                        borderRadius: "16px",
-                        padding: "2.5rem",
-                        boxShadow: "0 10px 40px rgba(0,0,0,0.1)",
-                      }}
-                    >
+                    <div className="l4a-datasheet">
+                      <div className="l4a-datasheet__head">
+                        <span className="l4a-datasheet__kicker t-label-1-rg">
+                          L4A documentation
+                        </span>
+                        <h3 className="l4a-datasheet__title">
+                          Request the datasheet
+                        </h3>
+                        <p className="l4a-datasheet__intro">
+                          We’ll send the technical documentation to your inbox.
+                        </p>
+                      </div>
                       <form
+                        className="l4a-datasheet__form"
                         onSubmit={(e) => e.preventDefault()}
-                        style={{
-                          display: "flex",
-                          flexDirection: "column",
-                          gap: "1.25rem",
-                        }}
                       >
-                        <div>
-                          <label
-                            style={{
-                              display: "block",
-                              fontSize: "0.72rem",
-                              letterSpacing: "0.14em",
-                              textTransform: "uppercase",
-                              color: "rgba(0,0,0,0.6)",
-                              marginBottom: "6px",
-                            }}
-                          >
-                            Full Name *
+                        <div className="l4a-datasheet__row">
+                          <label className="l4a-datasheet__field">
+                            <span>Full name *</span>
+                            <input type="text" name="name" placeholder="Your name" required />
                           </label>
-                          <input
-                            type="text"
-                            placeholder="Rithu"
-                            required
-                            style={{
-                              width: "100%",
-                              padding: "0.85rem 1rem",
-                              borderRadius: "8px",
-                              border: "1px solid rgba(0,0,0,0.15)",
-                              background: "#f9f9f9",
-                              color: "#000",
-                              fontSize: "0.9rem",
-                              fontFamily: "Inter, sans-serif",
-                              outline: "none",
-                            }}
-                          />
+                          <label className="l4a-datasheet__field">
+                            <span>Email *</span>
+                            <input
+                              type="email"
+                              name="email"
+                              placeholder="you@company.com"
+                              required
+                            />
+                          </label>
                         </div>
-
-                        <div>
-                          <label
-                            style={{
-                              display: "block",
-                              fontSize: "0.72rem",
-                              letterSpacing: "0.14em",
-                              textTransform: "uppercase",
-                              color: "rgba(0,0,0,0.6)",
-                              marginBottom: "6px",
-                            }}
-                          >
-                            Email *
-                          </label>
-                          <input
-                            type="email"
-                            placeholder="rithu@example.com"
-                            required
-                            style={{
-                              width: "100%",
-                              padding: "0.85rem 1rem",
-                              borderRadius: "8px",
-                              border: "1px solid rgba(0,0,0,0.15)",
-                              background: "#f9f9f9",
-                              color: "#000",
-                              fontSize: "0.9rem",
-                              fontFamily: "Inter, sans-serif",
-                              outline: "none",
-                            }}
-                          />
-                        </div>
-
-                        <div>
-                          <label
-                            style={{
-                              display: "block",
-                              fontSize: "0.72rem",
-                              letterSpacing: "0.14em",
-                              textTransform: "uppercase",
-                              color: "rgba(0,0,0,0.6)",
-                              marginBottom: "6px",
-                            }}
-                          >
-                            Phone Number
-                          </label>
-                          <input
-                            type="tel"
-                            placeholder="+91 9876543210"
-                            style={{
-                              width: "100%",
-                              padding: "0.85rem 1rem",
-                              borderRadius: "8px",
-                              border: "1px solid rgba(0,0,0,0.15)",
-                              background: "#f9f9f9",
-                              color: "#000",
-                              fontSize: "0.9rem",
-                              fontFamily: "Inter, sans-serif",
-                              outline: "none",
-                            }}
-                          />
-                        </div>
-
-                        <div>
-                          <label
-                            style={{
-                              display: "block",
-                              fontSize: "0.72rem",
-                              letterSpacing: "0.14em",
-                              textTransform: "uppercase",
-                              color: "rgba(0,0,0,0.6)",
-                              marginBottom: "6px",
-                            }}
-                          >
-                            Message
-                          </label>
+                        <label className="l4a-datasheet__field">
+                          <span>Phone number</span>
+                          <input type="tel" name="phone" placeholder="+91 98765 43210" />
+                        </label>
+                        <label className="l4a-datasheet__field">
+                          <span>Message</span>
                           <textarea
+                            name="message"
                             rows={4}
                             defaultValue="I would like to request the datasheet for L4A."
-                            style={{
-                              width: "100%",
-                              padding: "0.85rem 1rem",
-                              borderRadius: "8px",
-                              border: "1px solid rgba(0,0,0,0.15)",
-                              background: "#f9f9f9",
-                              color: "#000",
-                              fontSize: "0.9rem",
-                              fontFamily: "Inter, sans-serif",
-                              outline: "none",
-                              resize: "vertical",
-                              minHeight: "120px",
-                            }}
-                          ></textarea>
-                        </div>
-
-                        <button
-                          type="submit"
-                          style={{
-                            width: "100%",
-                            padding: "1rem",
-                            background: "#C6203F",
-                            color: "#fff",
-                            border: "none",
-                            borderRadius: "8px",
-                            fontSize: "0.85rem",
-                            fontWeight: 700,
-                            letterSpacing: "0.15em",
-                            textTransform: "uppercase",
-                            cursor: "pointer",
-                            marginTop: "0.5rem",
-                          }}
-                        >
-                          Submit Request
+                          />
+                        </label>
+                        <button type="submit" className="l4a-datasheet__submit">
+                          <span>Submit request</span>
+                          <svg width="14" height="10" viewBox="0 0 10 8" fill="none" aria-hidden="true">
+                            <path
+                              d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
+                              fill="currentColor"
+                            />
+                          </svg>
                         </button>
                       </form>
                     </div>

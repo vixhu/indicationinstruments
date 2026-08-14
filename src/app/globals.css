@@ -308,6 +308,138 @@ body {
   background-color: transparent;
 }
 
+.l4a-datasheet {
+  width: 100%;
+  max-width: 34rem;
+  margin-left: auto;
+  flex: none;
+  padding: 2.15rem 2.15rem 2rem;
+  background: #fff;
+  color: #0c0c0c;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  clip-path: polygon(20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%, 0 20px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+}
+
+.l4a-datasheet__head {
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(12, 12, 12, 0.1);
+}
+
+.l4a-datasheet__kicker {
+  display: inline-block;
+  margin-bottom: 0.55rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #c6203f;
+}
+
+.l4a-datasheet__title {
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+
+.l4a-datasheet__intro {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: rgba(12, 12, 12, 0.58);
+}
+
+.l4a-datasheet__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.l4a-datasheet__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.l4a-datasheet__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.l4a-datasheet__field span {
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(12, 12, 12, 0.48);
+  font-weight: 600;
+}
+
+.l4a-datasheet__field input,
+.l4a-datasheet__field textarea {
+  width: 100%;
+  padding: 0.85rem 0 0.75rem;
+  border: 0;
+  border-bottom: 1px solid rgba(12, 12, 12, 0.16);
+  border-radius: 0;
+  background: transparent;
+  color: #0c0c0c;
+  font-size: 0.98rem;
+  line-height: 1.4;
+  outline: none;
+  transition: border-color 0.25s ease;
+}
+
+.l4a-datasheet__field textarea {
+  min-height: 6.5rem;
+  resize: vertical;
+}
+
+.l4a-datasheet__field input::placeholder,
+.l4a-datasheet__field textarea::placeholder {
+  color: rgba(12, 12, 12, 0.32);
+}
+
+.l4a-datasheet__field input:focus,
+.l4a-datasheet__field textarea:focus {
+  border-bottom-color: #c6203f;
+}
+
+.l4a-datasheet__submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  margin-top: 0.35rem;
+  padding: 0.95rem 1.15rem;
+  background: #c6203f;
+  color: #fff;
+  border: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.l4a-datasheet__submit:hover {
+  background: #a81b35;
+}
+
+@media (max-width: 767px) {
+  .l4a-datasheet {
+    max-width: none;
+    padding: 1.6rem 1.35rem 1.5rem;
+  }
+
+  .l4a-datasheet__row {
+    grid-template-columns: 1fr;
+  }
+}
+
 .navbar14_link,
 .navbar14_dropdown-toggle,
 .w-nav-link,
