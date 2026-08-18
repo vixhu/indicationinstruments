@@ -126,8 +126,8 @@ export default function BlogPage() {
         <div className="padding-global">
           <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
             <div style={{ textAlign: "center", maxWidth: "800px", margin: "0 auto" }}>
-              <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none', display: 'inline-flex', marginBottom: '1.5rem', alignItems: 'center', gap: '0.5rem', padding: '0.5rem 1rem', borderRadius: '99px' }}>
-                <div className="icon-embed-custom w-embed" style={{ width: '8px', height: '8px', display: 'flex' }}>
+              <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none', display: 'inline-flex', marginBottom: '1.5rem', alignItems: 'center', gap: '0.5rem', padding: '0.5rem 1rem', borderRadius: '4px' }}>
+                <div className="icon-embed-custom w-embed">
                   <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
                     <circle cx={2} cy={2} r={2} fill="currentColor" />
                   </svg>
@@ -159,7 +159,7 @@ export default function BlogPage() {
                   onClick={() => setActiveCategory(category)}
                   style={{
                     padding: "0.5rem 1.25rem",
-                    borderRadius: "999px",
+                    borderRadius: "12px",
                     fontWeight: 600,
                     fontSize: "0.95rem",
                     cursor: "pointer",
