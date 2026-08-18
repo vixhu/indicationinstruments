@@ -91,7 +91,7 @@ export default function CareersPage() {
 
           <div className="padding-global relative" style={{ zIndex: 2 }}>
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", alignItems: "center", textAlign: "center" }}>
+              <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", alignItems: "flex-start", textAlign: "left", maxWidth: "800px" }}>
                 <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
                   <div className="icon-embed-custom w-embed">
                     <svg
@@ -132,8 +132,6 @@ export default function CareersPage() {
                     fontSize: "1.25rem",
                     lineHeight: 1.6,
                     color: "rgba(255, 255, 255, 0.9)",
-                    maxWidth: "700px",
-                    margin: "0 auto",
                     textShadow: "0 2px 10px rgba(0,0,0,0.4)"
                   }}
                 >
