@@ -6,32 +6,7 @@ export const metadata: Metadata = {
   description: "Join Indication Instruments to help engineer the future of displays, instrument clusters, and sensors.",
 };
 
-const openPositions = [
-  {
-    title: "Embedded Software Engineer",
-    department: "Engineering & R&D",
-    location: "Tech Centre Bengaluru, India",
-    type: "Full-Time",
-  },
-  {
-    title: "Hardware Design Lead",
-    department: "Engineering & R&D",
-    location: "Tech Centre Faridabad, India",
-    type: "Full-Time",
-  },
-  {
-    title: "Production Manager",
-    department: "Manufacturing",
-    location: "Plant 2, Faridabad, India",
-    type: "Full-Time",
-  },
-  {
-    title: "Technical Sales Specialist",
-    department: "Sales",
-    location: "Chicago, USA",
-    type: "Full-Time",
-  },
-];
+import { jobsData } from "../../data/jobs";
 
 const perks = [
   { title: "Health & Wellness", desc: "Comprehensive health coverage for you and your family." },
@@ -262,8 +237,8 @@ export default function CareersPage() {
               </div>
 
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))", gap: "2rem" }}>
-                {openPositions.map((job, idx) => (
-                  <div key={idx} style={{
+                {jobsData.map((job) => (
+                  <div key={job.id} style={{
                     backgroundColor: "#ffffff",
                     color: "#111111",
                     borderRadius: "16px",
@@ -291,7 +266,7 @@ export default function CareersPage() {
                         {job.type}
                       </div>
                       
-                      <a href="mailto:careers@indicationinstruments.com" style={{
+                      <a href={`/careers/${job.slug}`} style={{
                         display: "block",
                         textAlign: "center",
                         backgroundColor: "#111111",
@@ -302,7 +277,7 @@ export default function CareersPage() {
                         textDecoration: "none",
                         transition: "opacity 0.2s"
                       }}>
-                        Apply Now
+                        View Details
                       </a>
                     </div>
                   </div>
