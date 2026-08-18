@@ -125,18 +125,18 @@ export default function BlogPage() {
       <section style={{ padding: "8rem 0 4rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#fbfcfd" }}>
         <div className="padding-global">
           <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-            <div style={{ textAlign: "center", maxWidth: "800px", margin: "0 auto" }}>
-              <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none', display: 'inline-flex', marginBottom: '1.5rem', alignItems: 'center', gap: '0.5rem', padding: '0.5rem 1rem', borderRadius: '4px' }}>
+            <div style={{ maxWidth: "800px" }}>
+              <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none', display: 'inline-flex', marginBottom: '1.5rem', alignItems: 'center', gap: '0.5rem', padding: '0.5rem 1rem', borderRadius: '99px' }}>
                 <div className="icon-embed-custom w-embed">
                   <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
                     <circle cx={2} cy={2} r={2} fill="currentColor" />
                   </svg>
                 </div>
-                <div className="t-label-1-rg text-weight-semibold" style={{ fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '1px' }}>UPDATES</div>
+                <div className="t-label-1-rg text-weight-semibold" style={{ fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '1px' }}>BLOGS</div>
               </div>
 
               <h1 style={{ fontSize: "clamp(2.5rem, 6vw, 4.5rem)", fontWeight: 800, lineHeight: 1.1, letterSpacing: "-0.02em", marginBottom: "1.5rem" }}>
-                Lab Automation <span style={{ color: "#C6203F" }}>Blog</span>
+                Latest <span style={{ color: "#C6203F" }}>Blogs</span>
               </h1>
               <p style={{ fontSize: "1.25rem", color: "rgba(17, 17, 17, 0.75)", lineHeight: 1.6 }}>
                 Insights, product updates, and perspectives on the frontier of self-driving laboratories.
@@ -150,7 +150,7 @@ export default function BlogPage() {
       <section style={{ padding: "4rem 0 8rem 0" }}>
         <div className="padding-global">
           <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-            
+
             {/* Categories Filter */}
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", justifyContent: "center", marginBottom: "4rem" }}>
               {CATEGORIES.map(category => (
@@ -179,27 +179,27 @@ export default function BlogPage() {
             {sortedAndFilteredBlogs.length > 0 ? (
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(350px, 1fr))", gap: "3rem 2rem" }}>
                 {sortedAndFilteredBlogs.map((post) => (
-                  <a key={post.id} href={`/blog/${post.slug}`} style={{ 
-                    textDecoration: "none", 
-                    color: "inherit", 
-                    display: "flex", 
-                    flexDirection: "column", 
+                  <a key={post.id} href={`/blog/${post.slug}`} style={{
+                    textDecoration: "none",
+                    color: "inherit",
+                    display: "flex",
+                    flexDirection: "column",
                     height: "100%",
                     transition: "transform 0.2s",
                     transform: "translateY(0)"
                   }}
-                  onMouseOver={(e) => e.currentTarget.style.transform = 'translateY(-4px)'}
-                  onMouseOut={(e) => e.currentTarget.style.transform = 'translateY(0)'}
+                    onMouseOver={(e) => e.currentTarget.style.transform = 'translateY(-4px)'}
+                    onMouseOut={(e) => e.currentTarget.style.transform = 'translateY(0)'}
                   >
-                    
+
                     <div style={{ borderRadius: "16px", overflow: "hidden", aspectRatio: "16/10", position: "relative", marginBottom: "1.5rem", border: "1px solid rgba(0,0,0,0.05)" }}>
-                      <img 
-                        src={post.imageUrl} 
-                        alt={post.title} 
-                        style={{ width: "100%", height: "100%", objectFit: "cover" }} 
+                      <img
+                        src={post.imageUrl}
+                        alt={post.title}
+                        style={{ width: "100%", height: "100%", objectFit: "cover" }}
                       />
                     </div>
-                    
+
                     <div style={{ display: "flex", flexDirection: "column", flexGrow: 1 }}>
                       <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "1rem" }}>
                         <span style={{ fontSize: "0.85rem", fontWeight: 700, color: "#C6203F", textTransform: "uppercase", letterSpacing: "1px" }}>
@@ -209,17 +209,17 @@ export default function BlogPage() {
                           {new Date(post.date).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
                         </span>
                       </div>
-                      
+
                       <h3 style={{ fontSize: "1.4rem", fontWeight: 700, lineHeight: 1.3, marginBottom: "1.5rem" }}>
                         {post.title}
                       </h3>
-                      
+
                       {/* Author Details */}
                       <div style={{ marginTop: "auto", display: "flex", alignItems: "center", gap: "1rem", borderTop: "1px solid rgba(0,0,0,0.08)", paddingTop: "1.5rem" }}>
-                        <img 
-                          src={post.authorPicture} 
-                          alt={post.authorName} 
-                          style={{ width: "44px", height: "44px", borderRadius: "50%", objectFit: "cover" }} 
+                        <img
+                          src={post.authorPicture}
+                          alt={post.authorName}
+                          style={{ width: "44px", height: "44px", borderRadius: "50%", objectFit: "cover" }}
                         />
                         <div>
                           <div style={{ fontWeight: 600, fontSize: "0.95rem" }}>{post.authorName}</div>
