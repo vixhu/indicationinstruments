@@ -24,6 +24,66 @@ export default function Header() {
           data-duration={400}
           data-distance="-2em"
         >
+          <style dangerouslySetInnerHTML={{ __html: `
+            @media (max-width: 991px) {
+              .navbar14_component {
+                position: relative !important;
+              }
+              .navbar14_container {
+                justify-content: flex-end !important;
+                min-height: 80px !important;
+                position: static !important;
+              }
+              .navbar14_logo-link,
+              .navbar14_logo-link.w-nav-brand {
+                position: absolute !important;
+                left: 50% !important;
+                top: 50% !important;
+                transform: translate(-50%, -50%) !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                float: none !important;
+              }
+              .navbar14_logo {
+                display: block !important;
+                margin: 0 auto !important;
+              }
+              .navbar14_button-wrapper {
+                display: none !important;
+              }
+              .navbar14_menu-button {
+                position: absolute !important;
+                right: 1.25rem !important;
+                top: 50% !important;
+                transform: translateY(-50%) !important;
+                padding: 0 !important;
+                width: 28px !important;
+                height: 20px !important;
+                display: flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                background: transparent !important;
+                color: #111111 !important;
+              }
+              .navbar14_menu-button.w--open {
+                background: transparent !important;
+                color: #111111 !important;
+              }
+              .nav-menu-toggle {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                width: 22px;
+                height: 14px;
+              }
+              .nav-menu-toggle span {
+                display: block;
+                width: 100%;
+                height: 1.5px;
+                background: #111111;
+              }
+            }
+          `}} />
           <div
             className="navbar14_container relative"
             style={{
@@ -403,12 +463,10 @@ export default function Header() {
               />
             </div>
             <div className="navbar14_menu-button w-nav-button">
-              <div className="menu-icon2">
-                <div className="menu-icon2_line-top" />
-                <div className="menu-icon2_line-middle">
-                  <div className="menu-icon1_line-middle-inner" />
-                </div>
-                <div className="menu-icon2_line-bottom" />
+              <div className="nav-menu-toggle" aria-hidden="true">
+                <span />
+                <span />
+                <span />
               </div>
             </div>
           </div>
