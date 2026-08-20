@@ -58,52 +58,51 @@ export default function CategoryHeader() {
   }, []);
 
   return (
-    <div className="automated_header" ref={headerRef}>
-      <div className="padding-global">
+    <div className="automated_header" ref={headerRef} style={{ width: "100%" }}>
+      <div
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "flex-start",
+          textAlign: "left",
+          gap: "0.75rem",
+          width: "100%",
+        }}
+      >
         <div
-          className="container-large"
+          className="label"
           style={{
-            display: "flex",
-            flexDirection: "column",
+            backgroundColor: "#C6203F",
+            color: "#ffffff",
+            padding: "0.5rem 1rem",
+            display: "inline-flex",
             alignItems: "center",
-            textAlign: "center",
-            gap: "0.75rem",
+            gap: "0.5rem",
+            width: "fit-content",
+            alignSelf: "flex-start",
           }}
         >
-          <div
-            className="label"
-            style={{
-              backgroundColor: "#C6203F",
-              color: "#ffffff",
-              padding: "0.5rem 1rem",
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "0.5rem",
-              width: "fit-content",
-            }}
-          >
-            <div className="icon-embed-custom w-embed text-white">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="100%"
-                height="100%"
-                viewBox="0 0 4 4"
-                fill="none"
-                preserveAspectRatio="xMidYMid meet"
-                aria-hidden="true"
-                role="img"
-              >
-                <circle cx={2} cy={2} r={2} fill="currentColor" />
-              </svg>
-            </div>
-            <div className="t-label-1-rg text-weight-semibold text-white">
-              PRODUCTS
-            </div>
+          <div className="icon-embed-custom w-embed text-white">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="100%"
+              height="100%"
+              viewBox="0 0 4 4"
+              fill="none"
+              preserveAspectRatio="xMidYMid meet"
+              aria-hidden="true"
+              role="img"
+            >
+              <circle cx={2} cy={2} r={2} fill="currentColor" />
+            </svg>
           </div>
-          <h2 data-reveal="true" className="t-heading-3-md" style={{ transition: "all 0.3s ease", textAlign: "center", margin: 0 }}>
-            {activeCategory}
-          </h2>
+          <div className="t-label-1-rg text-weight-semibold text-white">
+            PRODUCTS
+          </div>
         </div>
+        <h2 data-reveal="true" className="t-heading-3-md" style={{ transition: "all 0.3s ease", textAlign: "left", margin: 0 }}>
+          {activeCategory}
+        </h2>
       </div>
     </div>
   );
