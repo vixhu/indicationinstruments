@@ -18,10 +18,20 @@
   }
 }
 
+html,
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  overflow-x: hidden !important;
+  max-width: 100vw !important;
+  width: 100% !important;
+}
+
+.page-wrapper {
+  overflow-x: hidden !important;
+  width: 100% !important;
+  max-width: 100vw !important;
 }
 
 .hero-text {
@@ -261,6 +271,64 @@ body {
   .capabilities-mobile-section {
     margin-top: 0 !important;
     margin-bottom: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+  }
+
+  .capabilities-mobile-section .padding-global {
+    padding-left: 1.25rem !important;
+    padding-right: 1.25rem !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .capabilities-mobile-section .container-large {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+
+  .capabilities-mobile-section .the-solution-mobile_component {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    align-items: stretch !important;
+    gap: 1.25rem !important;
+    row-gap: 1.25rem !important;
+  }
+
+  .capabilities-mobile-section .the-solution-mobile-video-wrapper {
+    width: 100% !important;
+    max-width: 100% !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+  }
+
+  .capabilities-mobile-section .solution_content-item {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .capabilities-mobile-section .stats-grid-container {
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .capabilities-mobile-section .btn-icon-link {
+    width: 100% !important;
+    display: flex !important;
+    box-sizing: border-box !important;
+  }
+
+  .capabilities-mobile-section .btn-icon-content {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
   }
 
   .capabilities-mobile-section .padding-vertical.padding-80 {
@@ -268,18 +336,10 @@ body {
     padding-bottom: 2.25rem !important;
   }
 
-  .capabilities-mobile-section .the-solution-mobile_component {
-    gap: 1.25rem !important;
-    row-gap: 1.25rem !important;
-  }
-
   .capabilities-mobile-section .capabilities-heading {
     gap: 0.75rem !important;
     margin-bottom: 0 !important;
-  }
-
-  .capabilities-stats-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    width: 100% !important;
   }
 
   .capabilities-stats-grid > div {
@@ -423,6 +483,68 @@ body {
 
   .case-studies-slider .swiper-slide-duplicate {
     display: none !important;
+  }
+
+  .stats-grid-item {
+    padding: 1.75rem 1rem;
+    text-align: center;
+  }
+}
+
+/* Mobile: 2 columns (< 640px) */
+@media (max-width: 639px) {
+  .stats-grid-item {
+    padding: 1.75rem 1rem !important;
+    text-align: center !important;
+    border-right: 1px dashed rgba(0, 0, 0, 0.12) !important;
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.12) !important;
+  }
+
+  .stats-grid-item:nth-child(2n) {
+    border-right: none !important;
+  }
+
+  .stats-grid-item:nth-child(n+5) {
+    border-bottom: none !important;
+  }
+
+  .stats-grid-item h3 {
+    font-size: clamp(1.4rem, 5vw, 1.85rem) !important;
+    line-height: 1.15 !important;
+    margin-bottom: 0.35rem !important;
+    text-align: center !important;
+  }
+
+  .stats-grid-item p {
+    font-size: clamp(0.75rem, 2.7vw, 0.88rem) !important;
+    line-height: 1.35 !important;
+    text-align: center !important;
+  }
+}
+
+/* Tablet & Desktop: 3 columns (>= 640px) */
+@media (min-width: 640px) {
+  .stats-grid-item {
+    padding: 3rem 1.5rem;
+    text-align: center;
+    border-right: 1px dashed rgba(0, 0, 0, 0.1);
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.1);
+  }
+
+  .stats-grid-item:nth-child(3n) {
+    border-right: none;
+  }
+
+  .stats-grid-item:nth-child(n+4) {
+    border-bottom: none;
+  }
+
+  .stats-grid-item h3 {
+    text-align: center;
+  }
+
+  .stats-grid-item p {
+    text-align: center;
   }
 }
 

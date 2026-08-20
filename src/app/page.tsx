@@ -3911,41 +3911,7 @@ export default function Page() {
                           borderRadius: "16px",
                         }}
                       >
-                        <style dangerouslySetInnerHTML={{ __html: `
-                          .stats-grid-container {
-                            display: grid;
-                            grid-template-columns: repeat(3, 1fr);
-                          }
-                          .stats-grid-item {
-                            padding: 3rem 1.5rem;
-                            text-align: center;
-                            border-right: 1px dashed rgba(0,0,0,0.1);
-                            border-bottom: 1px dashed rgba(0,0,0,0.1);
-                          }
-                          .stats-grid-item:nth-child(3n) {
-                            border-right: none;
-                          }
-                          .stats-grid-item:nth-child(n+4) {
-                            border-bottom: none;
-                          }
-                          @media (max-width: 767px) {
-                            .stats-grid-container {
-                              grid-template-columns: repeat(2, 1fr);
-                            }
-                            .stats-grid-item {
-                              padding: 2rem 0.5rem;
-                              border-right: 1px dashed rgba(0,0,0,0.1);
-                              border-bottom: 1px dashed rgba(0,0,0,0.1);
-                            }
-                            .stats-grid-item:nth-child(2n) {
-                              border-right: none;
-                            }
-                            .stats-grid-item:nth-child(n+5) {
-                              border-bottom: none;
-                            }
-                          }
-                        `}} />
-                        <div className="stats-grid-container">
+                        <div className="stats-grid-container grid grid-cols-2 sm:grid-cols-3">
                           <div className="stats-grid-item">
                             <h3
                               className="t-heading-3-md"
@@ -4978,26 +4944,8 @@ export default function Page() {
                         borderRadius: "16px",
                       }}
                     >
-                      <div
-                        className="capabilities-stats-grid"
-                        style={{
-                          display: "grid",
-                          gridTemplateColumns: "repeat(3, 1fr)",
-                        }}
-                      >
-                        <div
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            justifyContent: "center",
-                            alignItems: "center",
-                            width: "100%",
-                            padding: "3rem 1.5rem",
-                            textAlign: "center",
-                            borderRight: "1px dashed rgba(0,0,0,0.1)",
-                            borderBottom: "1px dashed rgba(0,0,0,0.1)",
-                          }}
-                        >
+                      <div className="stats-grid-container grid grid-cols-2 sm:grid-cols-3">
+                        <div className="stats-grid-item">
                           <h3
                             className="t-heading-3-md"
                             style={{
@@ -5022,18 +4970,7 @@ export default function Page() {
                             T.M. Lalani
                           </p>
                         </div>
-                        <div
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            justifyContent: "center",
-                            alignItems: "center",
-                            width: "100%",
-                            padding: "3rem 1.5rem",
-                            textAlign: "center",
-                            borderBottom: "1px dashed rgba(0,0,0,0.1)",
-                          }}
-                        >
+                        <div className="stats-grid-item">
                           <h3
                             className="t-heading-3-md"
                             style={{
@@ -5058,19 +4995,7 @@ export default function Page() {
                             served
                           </p>
                         </div>
-                        <div
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            justifyContent: "center",
-                            alignItems: "center",
-                            width: "100%",
-                            padding: "3rem 1.5rem",
-                            textAlign: "center",
-                            borderRight: "1px dashed rgba(0,0,0,0.1)",
-                            borderBottom: "1px dashed rgba(0,0,0,0.1)",
-                          }}
-                        >
+                        <div className="stats-grid-item">
                           <h3
                             className="t-heading-3-md"
                             style={{
@@ -5095,19 +5020,7 @@ export default function Page() {
                             reached
                           </p>
                         </div>
-                        <div
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            justifyContent: "center",
-                            alignItems: "center",
-                            width: "100%",
-                            padding: "3rem 1.5rem",
-                            textAlign: "center",
-                            borderRight: "1px dashed rgba(0,0,0,0.1)",
-                            borderBottom: "1px dashed rgba(0,0,0,0.1)",
-                          }}
-                        >
+                        <div className="stats-grid-item">
                           <h3
                             className="t-heading-3-md"
                             style={{
@@ -5132,19 +5045,7 @@ export default function Page() {
                             company-wide
                           </p>
                         </div>
-                        <div
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            justifyContent: "center",
-                            alignItems: "center",
-                            width: "100%",
-                            padding: "3rem 1.5rem",
-                            textAlign: "center",
-                            borderRight: "1px dashed rgba(0,0,0,0.1)",
-                            borderBottom: "1px dashed rgba(0,0,0,0.1)",
-                          }}
-                        >
+                        <div className="stats-grid-item">
                           <h3
                             className="t-heading-3-md"
                             style={{
@@ -5169,17 +5070,7 @@ export default function Page() {
                             per year
                           </p>
                         </div>
-                        <div
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            justifyContent: "center",
-                            alignItems: "center",
-                            width: "100%",
-                            padding: "3rem 1.5rem",
-                            textAlign: "center",
-                          }}
-                        >
+                        <div className="stats-grid-item">
                           <h3
                             className="t-heading-3-md"
                             style={{
@@ -5206,7 +5097,7 @@ export default function Page() {
                         </div>
                       </div>
                     </div>
-                    <a href="#" className="btn-icon-link w-inline-block">
+                    <a href="#" className="btn-icon-link w-inline-block" style={{ width: "100%" }}>
                       <div className="btn-icon-content is-medium is-black">
                         <div className="btn-icon-content__mask">
                           <span
