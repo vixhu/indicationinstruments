@@ -443,8 +443,9 @@ export default function Page() {
               <div className="container-large">
                 <div className="automated-component">
                   <CategoryHeader />
-                  <div className="automated_item" data-category="Digital Displays" style={{ display: "grid", gridTemplateColumns: "1fr 2.5fr 1fr", gap: "3rem", alignItems: "center" }}>
+                  <div className="automated_item" data-category="Digital Displays">
                     <div>
+                      <h3 className="automated_item-mobile-title t-heading-4-md">Digital Displays</h3>
                       <p className="supporting-text text-[20px] opacity-80">Precision digital readouts and display solutions for industrial and automotive applications.</p>
                     </div>
                     <div
@@ -768,8 +769,9 @@ export default function Page() {
                     </div>
                   </div>
                   <div className="automated_border" />
-                  <div className="automated_item" data-category="Instrument Clusters" style={{ display: "grid", gridTemplateColumns: "1fr 2.5fr 1fr", gap: "3rem", alignItems: "center" }}>
+                  <div className="automated_item" data-category="Instrument Clusters">
                     <div>
+                      <h3 className="automated_item-mobile-title t-heading-4-md">Instrument Clusters</h3>
                       <p className="supporting-text text-[20px] opacity-80">Comprehensive clusters providing essential vehicle and machinery data at a glance.</p>
                     </div>
                     <div
@@ -1166,8 +1168,9 @@ export default function Page() {
                     </div>
                   </div>
                   <div className="automated_border" />
-                  <div className="automated_item" data-category="Gauges" style={{ display: "grid", gridTemplateColumns: "1fr 2.5fr 1fr", gap: "3rem", alignItems: "center" }}>
+                  <div className="automated_item" data-category="Gauges">
                     <div>
+                      <h3 className="automated_item-mobile-title t-heading-4-md">Gauges</h3>
                       <p className="supporting-text text-[20px] opacity-80">Accurate and reliable mechanical and electronic gauges for diverse applications.</p>
                     </div>
                     <div id="w-node-gauges" className="automated_item-mid">
@@ -1488,8 +1491,9 @@ export default function Page() {
                     </div>
                   </div>
                   <div className="automated_border" />
-                  <div className="automated_item" data-category="Sensors & Switches" style={{ display: "grid", gridTemplateColumns: "1fr 2.5fr 1fr", gap: "3rem", alignItems: "center" }}>
+                  <div className="automated_item" data-category="Sensors & Switches">
                     <div>
+                      <h3 className="automated_item-mobile-title t-heading-4-md">Sensors & Switches</h3>
                       <p className="supporting-text text-[20px] opacity-80">Robust sensors and switches engineered for demanding environmental conditions.</p>
                     </div>
                     <div

@@ -105,6 +105,78 @@ body {
   background-color: #f1f7f6 !important;
 }
 
+.automated_item-mobile-title {
+  display: none;
+}
+
+@media screen and (min-width: 992px) {
+  .automated-section .automated_item {
+    display: grid !important;
+    grid-template-columns: 1fr 2.5fr 1fr !important;
+    gap: 3rem !important;
+    align-items: center !important;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .automated_header {
+    display: flex !important;
+    position: sticky !important;
+    top: 88px !important;
+    padding-top: 1.25rem !important;
+    padding-bottom: 1rem !important;
+    z-index: 40 !important;
+  }
+
+  .automated_header .t-heading-3-md {
+    font-size: 1.75rem !important;
+    line-height: 1.2 !important;
+  }
+
+  .automated_item-mobile-title {
+    display: block;
+    margin: 0 0 0.5rem;
+    color: #111111;
+    font-size: 1.55rem !important;
+    line-height: 1.2 !important;
+    font-weight: 600 !important;
+  }
+
+  .automated-section .automated_item {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.25rem !important;
+    padding-top: 2rem !important;
+    padding-bottom: 2.25rem !important;
+  }
+
+  .automated-section .automated_item-mid,
+  .automated-section .automated_mid-media-wrapper,
+  .automated-section .automated_mid-media,
+  .automated-section .automated_mid-media .w-background-video {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    top: 0 !important;
+    position: relative !important;
+    height: auto !important;
+  }
+
+  .automated-section .automated_mid-media-wrapper {
+    aspect-ratio: 4 / 3 !important;
+    max-height: 260px !important;
+    overflow: hidden !important;
+  }
+
+  .automated-section .automated_item-mid img {
+    width: 100% !important;
+    height: 100% !important;
+    max-height: 260px !important;
+    object-fit: contain !important;
+    transform: none !important;
+  }
+}
+
 .navbar14_container {
   padding-left: 2rem !important;
   padding-right: 2rem !important;
