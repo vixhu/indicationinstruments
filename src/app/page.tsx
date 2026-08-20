@@ -3528,6 +3528,7 @@ export default function Page() {
                     <div
                       id="w-node-_8216e287-e7f8-cc26-be2c-b6b56e248a72-caa6f6a2"
                       className="problem_grid-center"
+                      style={{ transform: "scale(1.5)", transformOrigin: "center", zIndex: 0 }}
                     >
                       <div className="the-problem-video-wrapper">
                         <video
