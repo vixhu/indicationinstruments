@@ -4921,14 +4921,17 @@ export default function Page() {
           </section>
           <section
             data-theme="dark"
-            className="the-problem-section hide-desktop"
+            className="the-problem-section hide-desktop capabilities-mobile-section"
           >
             <div className="padding-global">
               <div className="container-large">
                 <div className="padding-vertical padding-80">
                   <div className="the-solution-mobile_component">
-                    <div className="the-problem-heading">
-                      <div className="label">
+                    <div
+                      className="the-problem-heading is-left capabilities-heading"
+                      style={{ textAlign: "left", alignItems: "flex-start", justifyContent: "flex-start" }}
+                    >
+                      <div className="label" style={{ alignSelf: "flex-start" }}>
                         <div className="icon-embed-custom w-embed text-white">
                           <svg
                             xmlns="http://www.w3.org/2000/svg"
@@ -4947,8 +4950,8 @@ export default function Page() {
                           CAPABILITIES
                         </div>
                       </div>
-                      <div className="max-width-768">
-                        <h2 className="t-heading-2-md">
+                      <div className="max-width-768" style={{ textAlign: "left", width: "100%" }}>
+                        <h2 className="t-heading-2-md" style={{ textAlign: "left" }}>
                           We engineer the future of industrial performance
                         </h2>
                       </div>
@@ -4976,7 +4979,6 @@ export default function Page() {
                         </div>
                       </div>
                     </div>
-                    <div style={{ marginTop: "2rem" }}></div>
                     <div
                       className="solution_content-item"
                       style={{
@@ -4987,6 +4989,7 @@ export default function Page() {
                       }}
                     >
                       <div
+                        className="capabilities-stats-grid"
                         style={{
                           display: "grid",
                           gridTemplateColumns: "repeat(3, 1fr)",
@@ -5213,7 +5216,6 @@ export default function Page() {
                         </div>
                       </div>
                     </div>
-                    <div style={{ marginTop: "2rem" }}></div>
                     <a href="#" className="btn-icon-link w-inline-block">
                       <div className="btn-icon-content is-medium is-black">
                         <div className="btn-icon-content__mask">
