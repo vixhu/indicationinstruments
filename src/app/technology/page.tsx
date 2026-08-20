@@ -97,72 +97,42 @@ export default function TechnologyPage() {
         >
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "3rem", alignItems: "center" }}>
-                
-                {/* Left Content */}
-                <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
-                  <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none', alignSelf: 'flex-start' }}>
-                    <div className="icon-embed-custom w-embed">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-                        <circle cx={2} cy={2} r={2} fill="currentColor" />
-                      </svg>
-                    </div>
-                    <div className="t-label-1-rg text-weight-semibold">TECHNOLOGY</div>
+              <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
+                <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none', alignSelf: 'flex-start' }}>
+                  <div className="icon-embed-custom w-embed">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+                      <circle cx={2} cy={2} r={2} fill="currentColor" />
+                    </svg>
                   </div>
-
-                  <h1
-                    data-reveal="true"
-                    style={{
-                      fontSize: "clamp(2.5rem, 5vw, 4rem)",
-                      fontWeight: 800,
-                      lineHeight: 1.1,
-                      letterSpacing: "-0.02em",
-                      color: "#111111",
-                      margin: 0
-                    }}
-                  >
-                    Technology Leadership <br />
-                    <span style={{ color: "#C6203F" }}>& Innovation At IIL</span>
-                  </h1>
-
-                  <p
-                    data-reveal="true"
-                    style={{
-                      fontSize: "1.25rem",
-                      lineHeight: 1.6,
-                      color: "rgba(17, 17, 17, 0.75)",
-                      maxWidth: "780px",
-                      margin: 0
-                    }}
-                  >
-                    At Indication Instruments Ltd. (IIL), our focus is on delivering next-generation technology solutions for automotive and industrial applications. With nearly five decades of experience, we continue to evolve by integrating advanced digital systems, smarter interfaces, and intelligent safety technologies into our products. Our commitment to innovation is reflected in our new infrastructure, global partnerships, and forward-looking vision.
-                  </p>
+                  <div className="t-label-1-rg text-weight-semibold">TECHNOLOGY</div>
                 </div>
 
-                {/* Right Video Showcase */}
-                <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
-                  <div
-                    style={{
-                      position: "relative",
-                      borderRadius: "16px",
-                      overflow: "hidden",
-                      border: "1px solid rgba(0, 0, 0, 0.08)",
-                      backgroundColor: "#ffffff",
-                      boxShadow: "0 8px 24px rgba(0, 0, 0, 0.06)",
-                      aspectRatio: "16/9"
-                    }}
-                  >
-                    <video 
-                      src="/assets/indication video.mp4" 
-                      autoPlay 
-                      muted 
-                      loop 
-                      playsInline 
-                      style={{ width: "100%", height: "100%", objectFit: "cover" }}
-                    ></video>
-                  </div>
-                </div>
+                <h1
+                  data-reveal="true"
+                  style={{
+                    fontSize: "clamp(2.5rem, 5vw, 4rem)",
+                    fontWeight: 800,
+                    lineHeight: 1.1,
+                    letterSpacing: "-0.02em",
+                    color: "#111111",
+                    margin: 0
+                  }}
+                >
+                  Technology Leadership <span style={{ color: "#C6203F" }}>& Innovation At IIL</span>
+                </h1>
 
+                <p
+                  data-reveal="true"
+                  style={{
+                    fontSize: "1.25rem",
+                    lineHeight: 1.6,
+                    color: "rgba(17, 17, 17, 0.75)",
+                    maxWidth: "960px",
+                    margin: 0
+                  }}
+                >
+                  At Indication Instruments Ltd. (IIL), our focus is on delivering next-generation technology solutions for automotive and industrial applications. With nearly five decades of experience, we continue to evolve by integrating advanced digital systems, smarter interfaces, and intelligent safety technologies into our products. Our commitment to innovation is reflected in our new infrastructure, global partnerships, and forward-looking vision.
+                </p>
               </div>
             </div>
           </div>
@@ -172,7 +142,7 @@ export default function TechnologyPage() {
         <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#fbfcfd" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "center" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "flex-start" }}>
                 
                 {/* Left Content */}
                 <div>
@@ -199,7 +169,7 @@ export default function TechnologyPage() {
                 {/* Right Image */}
                 <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
                   <div style={{ position: "relative", borderRadius: "16px", overflow: "hidden", border: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff", boxShadow: "0 8px 24px rgba(0, 0, 0, 0.06)", aspectRatio: "4/3" }}>
-                    <img src="/assets/security image.jpg" alt="Functional Safety & Cybersecurity" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                    <img src="/assets/technology%20page/security%20image.jpg" alt="Functional Safety & Cybersecurity" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                   </div>
                 </div>
 
@@ -212,12 +182,12 @@ export default function TechnologyPage() {
         <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "center" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "flex-start" }}>
                 
                 {/* Left Image */}
                 <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", order: 2 }}>
                   <div style={{ position: "relative", borderRadius: "16px", overflow: "hidden", border: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff", boxShadow: "0 8px 24px rgba(0, 0, 0, 0.06)", aspectRatio: "4/3" }}>
-                    <img src="/assets/3d modelling.png" alt="Advanced Design Infrastructure" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                    <img src="/assets/technology%20page/3d%20modelling.png" alt="Advanced Design Infrastructure" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                   </div>
                 </div>
 
@@ -240,14 +210,23 @@ export default function TechnologyPage() {
                     <p>
                       Fully equipped design labs, CAD stations, embedded software tools, modelling machines, and simulation environments for:
                     </p>
-                    <ul style={{ paddingLeft: "1.25rem", margin: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
-                      <li>3D mechanical modeling</li>
-                      <li>PCB design</li>
-                      <li>Embedded Software requirements development, software testing (black-box & white box), and SDLC management</li>
-                      <li>RPT development and design verification by physical modelling</li>
-                      <li>Signal integrity and reliability simulation</li>
-                      <li>UI/UX and graphic design</li>
-                      <li>Embedded software development with AUTOSAR and ASPICE level 2 compliance</li>
+                    <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "1rem" }}>
+                      {[
+                        "3D mechanical modeling",
+                        "PCB design",
+                        "Embedded Software requirements development, software testing (black-box & white box), and SDLC management",
+                        "RPT development and design verification by physical modelling",
+                        "Signal integrity and reliability simulation",
+                        "UI/UX and graphic design",
+                        "Embedded software development with AUTOSAR and ASPICE level 2 compliance"
+                      ].map((item, i) => (
+                        <li key={i} style={{ display: "flex", alignItems: "flex-start", gap: "0.75rem", fontSize: "1.05rem", color: "rgba(17,17,17,0.8)", lineHeight: 1.6 }}>
+                          <div style={{ flexShrink: 0, marginTop: "0.25rem", color: "#C6203F" }}>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                          </div>
+                          <span>{item}</span>
+                        </li>
+                      ))}
                     </ul>
                   </div>
                 </div>
@@ -261,7 +240,7 @@ export default function TechnologyPage() {
         <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#fbfcfd" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "center" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "flex-start" }}>
                 
                 {/* Left Content */}
                 <div>
@@ -279,13 +258,22 @@ export default function TechnologyPage() {
                     Smart Process Technologies
                   </h2>
                   <div style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.05rem", lineHeight: 1.7, display: "flex", flexDirection: "column", gap: "1.25rem" }}>
-                    <ul style={{ paddingLeft: "1.25rem", margin: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
-                      <li>Our state-of-the-art SMT (Surface Mount Technology) line ensures high precision, scalability, and traceability in PCB assembly, achieving near-zero rejection rates across high-mix production.</li>
-                      <li>Integrated robotic test rigs for simulation of mechanical operations.</li>
-                      <li>Vision-based testing rigs for display, telltale, and assembly verification.</li>
-                      <li>QR code integration across all critical components for traceability.</li>
-                      <li>Use of poka-yoke (error-proofing) mechanisms across assembly lines.</li>
-                      <li>Automated calibration and validation for critical sensor components.</li>
+                    <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "1rem" }}>
+                      {[
+                        "Our state-of-the-art SMT (Surface Mount Technology) line ensures high precision, scalability, and traceability in PCB assembly, achieving near-zero rejection rates across high-mix production.",
+                        "Integrated robotic test rigs for simulation of mechanical operations.",
+                        "Vision-based testing rigs for display, telltale, and assembly verification.",
+                        "QR code integration across all critical components for traceability.",
+                        "Use of poka-yoke (error-proofing) mechanisms across assembly lines.",
+                        "Automated calibration and validation for critical sensor components."
+                      ].map((item, i) => (
+                        <li key={i} style={{ display: "flex", alignItems: "flex-start", gap: "0.75rem", fontSize: "1.05rem", color: "rgba(17,17,17,0.8)", lineHeight: 1.6 }}>
+                          <div style={{ flexShrink: 0, marginTop: "0.25rem", color: "#C6203F" }}>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                          </div>
+                          <span>{item}</span>
+                        </li>
+                      ))}
                     </ul>
                   </div>
                 </div>
@@ -293,7 +281,7 @@ export default function TechnologyPage() {
                 {/* Right Image */}
                 <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
                   <div style={{ position: "relative", borderRadius: "16px", overflow: "hidden", border: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff", boxShadow: "0 8px 24px rgba(0, 0, 0, 0.06)", aspectRatio: "4/3" }}>
-                    <img src="/assets/lab.png" alt="Smart Process Technologies" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                    <img src="/assets/technology%20page/lab.png" alt="Smart Process Technologies" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                   </div>
                 </div>
 
@@ -306,12 +294,12 @@ export default function TechnologyPage() {
         <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "center" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "flex-start" }}>
                 
                 {/* Left Image */}
                 <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", order: 2 }}>
                   <div style={{ position: "relative", borderRadius: "16px", overflow: "hidden", border: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff", boxShadow: "0 8px 24px rgba(0, 0, 0, 0.06)", aspectRatio: "4/3" }}>
-                    <img src="/assets/testing.png" alt="Advanced Testing & Validation" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                    <img src="/assets/technology%20page/testing.png" alt="Advanced Testing & Validation" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                   </div>
                 </div>
 
@@ -331,11 +319,20 @@ export default function TechnologyPage() {
                     Advanced Testing & Validation
                   </h2>
                   <div style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.05rem", lineHeight: 1.7, display: "flex", flexDirection: "column", gap: "1.25rem" }}>
-                    <ul style={{ paddingLeft: "1.25rem", margin: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
-                      <li>In-house environmental chambers, thermal/vibration testing, and endurance cycling.</li>
-                      <li>Full EMI/EMC compliance testing.</li>
-                      <li>In-house HIL, SIL, and regression testing labs with test automation.</li>
-                      <li>Use of Azure DevOps and GIT (Azure Cloud) for software lifecycle & version control.</li>
+                    <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "1rem" }}>
+                      {[
+                        "In-house environmental chambers, thermal/vibration testing, and endurance cycling.",
+                        "Full EMI/EMC compliance testing.",
+                        "In-house HIL, SIL, and regression testing labs with test automation.",
+                        "Use of Azure DevOps and GIT (Azure Cloud) for software lifecycle & version control."
+                      ].map((item, i) => (
+                        <li key={i} style={{ display: "flex", alignItems: "flex-start", gap: "0.75rem", fontSize: "1.05rem", color: "rgba(17,17,17,0.8)", lineHeight: 1.6 }}>
+                          <div style={{ flexShrink: 0, marginTop: "0.25rem", color: "#C6203F" }}>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                          </div>
+                          <span>{item}</span>
+                        </li>
+                      ))}
                     </ul>
                   </div>
                 </div>
@@ -367,19 +364,28 @@ export default function TechnologyPage() {
                     <h2 style={{ fontSize: "2rem", fontWeight: 700, marginBottom: "1.5rem", lineHeight: 1.2, color: "#111111" }}>
                       Expanding Technology Footprint
                     </h2>
-                    <ul style={{ paddingLeft: "1.25rem", margin: 0, display: "flex", flexDirection: "column", gap: "1rem", color: "rgba(17, 17, 17, 0.75)", fontSize: "1.05rem", lineHeight: 1.7 }}>
-                      <li>We have recently launched our Advanced Technology Centre in Bengaluru, with a focused mandate on ADAS, computer vision, intelligent sensing, embedded systems, automotive clusters, and displays.</li>
-                      <li>Our Engineering & Technology Centre (Faridabad), now operating at near full capacity of 100 engineers and forming a core part of our long-term innovation engine, has been a longstanding pillar of innovation. We are currently expanding it to accommodate 50% more engineers.</li>
+                    <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "1rem" }}>
+                      {[
+                        "We have recently launched our Advanced Technology Centre in Bengaluru, with a focused mandate on ADAS, computer vision, intelligent sensing, embedded systems, automotive clusters, and displays.",
+                        "Our Engineering & Technology Centre (Faridabad), now operating at near full capacity of 100 engineers and forming a core part of our long-term innovation engine, has been a longstanding pillar of innovation. We are currently expanding it to accommodate 50% more engineers."
+                      ].map((item, i) => (
+                        <li key={i} style={{ display: "flex", alignItems: "flex-start", gap: "0.75rem", fontSize: "1.05rem", color: "rgba(17,17,17,0.8)", lineHeight: 1.7 }}>
+                          <div style={{ flexShrink: 0, marginTop: "0.25rem", color: "#C6203F" }}>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                          </div>
+                          <span>{item}</span>
+                        </li>
+                      ))}
                     </ul>
                   </div>
 
                   {/* Team Members */}
                   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(140px, 1fr))", gap: "1.5rem", marginTop: "1rem" }}>
                     <div style={{ backgroundColor: "#ffffff", borderRadius: "12px", border: "1px solid rgba(0,0,0,0.08)", padding: "1.5rem", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", boxShadow: "0 4px 12px rgba(0,0,0,0.03)" }}>
-                      <img src="/assets/exp1.png" alt="Chief Technology Officer" style={{ width: "100%", maxWidth: "120px", aspectRatio: "1/1", objectFit: "contain", marginBottom: "1rem" }} />
+                      <img src="/assets/technology%20page/exp1.png" alt="Chief Technology Officer" style={{ width: "100%", maxWidth: "120px", aspectRatio: "1/1", objectFit: "contain", marginBottom: "1rem" }} />
                     </div>
                     <div style={{ backgroundColor: "#ffffff", borderRadius: "12px", border: "1px solid rgba(0,0,0,0.08)", padding: "1.5rem", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", boxShadow: "0 4px 12px rgba(0,0,0,0.03)" }}>
-                      <img src="/assets/exp2.png" alt="Head of Technology Centre" style={{ width: "100%", maxWidth: "120px", aspectRatio: "1/1", objectFit: "contain", marginBottom: "1rem" }} />
+                      <img src="/assets/technology%20page/exp2.png" alt="Head of Technology Centre" style={{ width: "100%", maxWidth: "120px", aspectRatio: "1/1", objectFit: "contain", marginBottom: "1rem" }} />
                     </div>
                   </div>
                 </div>
@@ -408,7 +414,7 @@ export default function TechnologyPage() {
                   {/* Advisory Member */}
                   <div style={{ display: "grid", gridTemplateColumns: "1fr", maxWidth: "240px", marginTop: "1rem" }}>
                     <div style={{ backgroundColor: "#ffffff", borderRadius: "12px", border: "1px solid rgba(0,0,0,0.08)", padding: "1.5rem", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", boxShadow: "0 4px 12px rgba(0,0,0,0.03)" }}>
-                      <img src="/assets/strat1.png" alt="Technology Strategy Consultant" style={{ width: "100%", maxWidth: "160px", aspectRatio: "1/1", objectFit: "contain", marginBottom: "1rem" }} />
+                      <img src="/assets/technology%20page/strat1.png" alt="Technology Strategy Consultant" style={{ width: "100%", maxWidth: "160px", aspectRatio: "1/1", objectFit: "contain", marginBottom: "1rem" }} />
                     </div>
                   </div>
                 </div>
