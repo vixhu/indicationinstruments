@@ -2615,7 +2615,7 @@ export default function Page() {
                 >
                   {/* 1. Section label */}
                   <div className="label" style={{ alignSelf: "flex-start" }}>
-                    <div className="icon-embed-custom w-embed">
+                    <div className="icon-embed-custom w-embed text-white">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="100%"
@@ -2629,7 +2629,7 @@ export default function Page() {
                         <circle cx={2} cy={2} r={2} fill="currentColor" />
                       </svg>
                     </div>
-                    <div className="t-label-1-rg text-weight-semibold">
+                    <div className="t-label-1-rg text-weight-semibold text-white">
                       ABOUT US
                     </div>
                   </div>
@@ -2644,17 +2644,17 @@ export default function Page() {
                     style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}
                   >
                     <div className="label">
-                      <div className="t-label-1-rg text-weight-semibold">
+                      <div className="t-label-1-rg text-weight-semibold text-white">
                         THREE GENERATIONS
                       </div>
                     </div>
                     <div className="label">
-                      <div className="t-label-1-rg text-weight-semibold">
+                      <div className="t-label-1-rg text-weight-semibold text-white">
                         FIVE DECADES
                       </div>
                     </div>
                     <div className="label">
-                      <div className="t-label-1-rg text-weight-semibold">
+                      <div className="t-label-1-rg text-weight-semibold text-white">
                         ONE FAMILY BUSINESS
                       </div>
                     </div>
@@ -3323,7 +3323,7 @@ export default function Page() {
                 <div className="the-problem_component">
                   <div className="the-problem-heading">
                     <div className="label">
-                      <div className="icon-embed-custom w-embed">
+                      <div className="icon-embed-custom w-embed text-white">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
                           width="100%"
@@ -3337,7 +3337,7 @@ export default function Page() {
                           <circle cx={2} cy={2} r={2} fill="currentColor" />
                         </svg>
                       </div>
-                      <div className="t-label-1-rg text-weight-semibold">
+                      <div className="t-label-1-rg text-weight-semibold text-white">
                         OUR VALUES
                       </div>
                     </div>

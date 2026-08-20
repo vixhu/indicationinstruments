@@ -560,7 +560,7 @@ export default function CompanyProfilePage() {
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
               <div style={{ marginBottom: "3rem", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "0.5rem" }}>
                 <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
-                  <div className="icon-embed-custom w-embed">
+                  <div className="icon-embed-custom w-embed text-white">
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
                       width="100%"
@@ -574,7 +574,7 @@ export default function CompanyProfilePage() {
                       <circle cx={2} cy={2} r={2} fill="currentColor" />
                     </svg>
                   </div>
-                  <div className="t-label-1-rg text-weight-semibold">OUR VALUES</div>
+                  <div className="t-label-1-rg text-weight-semibold text-white">OUR VALUES</div>
                 </div>
                 <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginTop: "0.5rem", color: "#111111" }}>
                   Principles That Guide Our Innovation &amp; Growth
