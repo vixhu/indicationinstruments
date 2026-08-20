@@ -126,6 +126,8 @@ body {
     padding-top: 1.25rem !important;
     padding-bottom: 1rem !important;
     z-index: 40 !important;
+    justify-content: center !important;
+    text-align: center !important;
   }
 
   .automated_header .t-heading-3-md {
@@ -174,6 +176,23 @@ body {
     max-height: 260px !important;
     object-fit: contain !important;
     transform: none !important;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .about-us-leadership-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 0.85rem !important;
+    max-width: 520px;
+  }
+
+  .about-us-leadership-card {
+    aspect-ratio: 1 / 1 !important;
+    max-height: 180px;
+  }
+
+  .about-us-leadership-card > div:last-child {
+    padding: 0.75rem 0.65rem !important;
   }
 }
 

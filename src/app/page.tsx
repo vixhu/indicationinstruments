@@ -2951,6 +2951,7 @@ export default function Page() {
 
                   {/* 7. Leadership cards row */}
                   <div
+                    className="about-us-leadership-grid"
                     style={{
                       display: "grid",
                       gridTemplateColumns:
@@ -2960,6 +2961,7 @@ export default function Page() {
                     }}
                   >
                     <div
+                      className="about-us-leadership-card"
                       style={{
                         position: "relative",
                         overflow: "hidden",
@@ -3008,6 +3010,7 @@ export default function Page() {
                     </div>
 
                     <div
+                      className="about-us-leadership-card"
                       style={{
                         position: "relative",
                         overflow: "hidden",
@@ -3056,6 +3059,7 @@ export default function Page() {
                     </div>
 
                     <div
+                      className="about-us-leadership-card"
                       style={{
                         position: "relative",
                         overflow: "hidden",

@@ -60,8 +60,47 @@ export default function CategoryHeader() {
   return (
     <div className="automated_header" ref={headerRef}>
       <div className="padding-global">
-        <div className="container-large">
-          <h2 data-reveal="true" className="t-heading-3-md" style={{ transition: "all 0.3s ease" }}>
+        <div
+          className="container-large"
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            textAlign: "center",
+            gap: "0.75rem",
+          }}
+        >
+          <div
+            className="label"
+            style={{
+              backgroundColor: "#C6203F",
+              color: "#ffffff",
+              padding: "0.5rem 1rem",
+              display: "inline-flex",
+              alignItems: "center",
+              gap: "0.5rem",
+              width: "fit-content",
+            }}
+          >
+            <div className="icon-embed-custom w-embed text-white">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                height="100%"
+                viewBox="0 0 4 4"
+                fill="none"
+                preserveAspectRatio="xMidYMid meet"
+                aria-hidden="true"
+                role="img"
+              >
+                <circle cx={2} cy={2} r={2} fill="currentColor" />
+              </svg>
+            </div>
+            <div className="t-label-1-rg text-weight-semibold text-white">
+              PRODUCTS
+            </div>
+          </div>
+          <h2 data-reveal="true" className="t-heading-3-md" style={{ transition: "all 0.3s ease", textAlign: "center", margin: 0 }}>
             {activeCategory}
           </h2>
         </div>
