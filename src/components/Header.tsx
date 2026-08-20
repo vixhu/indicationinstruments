@@ -488,6 +488,9 @@ export default function Header() {
                   <a href="/technology" className="navbar14_link w-nav-link" style={{ color: "#111111" }}>
                     Technology
                   </a>
+                  <a href="/contact" className="navbar14_link w-nav-link" style={{ color: "#111111" }}>
+                    Contact Us
+                  </a>
                 </div>
               </div>
             </nav>
