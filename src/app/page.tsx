@@ -3911,20 +3911,42 @@ export default function Page() {
                           borderRadius: "16px",
                         }}
                       >
-                        <div
-                          style={{
-                            display: "grid",
-                            gridTemplateColumns: "repeat(3, 1fr)",
-                          }}
-                        >
-                          <div
-                            style={{
-                              padding: "3rem 1.5rem",
-                              textAlign: "center",
-                              borderRight: "1px dashed rgba(0,0,0,0.1)",
-                              borderBottom: "1px dashed rgba(0,0,0,0.1)",
-                            }}
-                          >
+                        <style dangerouslySetInnerHTML={{ __html: `
+                          .stats-grid-container {
+                            display: grid;
+                            grid-template-columns: repeat(3, 1fr);
+                          }
+                          .stats-grid-item {
+                            padding: 3rem 1.5rem;
+                            text-align: center;
+                            border-right: 1px dashed rgba(0,0,0,0.1);
+                            border-bottom: 1px dashed rgba(0,0,0,0.1);
+                          }
+                          .stats-grid-item:nth-child(3n) {
+                            border-right: none;
+                          }
+                          .stats-grid-item:nth-child(n+4) {
+                            border-bottom: none;
+                          }
+                          @media (max-width: 767px) {
+                            .stats-grid-container {
+                              grid-template-columns: repeat(2, 1fr);
+                            }
+                            .stats-grid-item {
+                              padding: 2rem 0.5rem;
+                              border-right: 1px dashed rgba(0,0,0,0.1);
+                              border-bottom: 1px dashed rgba(0,0,0,0.1);
+                            }
+                            .stats-grid-item:nth-child(2n) {
+                              border-right: none;
+                            }
+                            .stats-grid-item:nth-child(n+5) {
+                              border-bottom: none;
+                            }
+                          }
+                        `}} />
+                        <div className="stats-grid-container">
+                          <div className="stats-grid-item">
                             <h3
                               className="t-heading-3-md"
                               style={{
@@ -3949,14 +3971,7 @@ export default function Page() {
                               T.M. Lalani
                             </p>
                           </div>
-                          <div
-                            style={{
-                              padding: "3rem 1.5rem",
-                              textAlign: "center",
-                              borderRight: "1px dashed rgba(0,0,0,0.1)",
-                              borderBottom: "1px dashed rgba(0,0,0,0.1)",
-                            }}
-                          >
+                          <div className="stats-grid-item">
                             <h3
                               className="t-heading-3-md"
                               style={{
@@ -3981,13 +3996,7 @@ export default function Page() {
                               served
                             </p>
                           </div>
-                          <div
-                            style={{
-                              padding: "3rem 1.5rem",
-                              textAlign: "center",
-                              borderBottom: "1px dashed rgba(0,0,0,0.1)",
-                            }}
-                          >
+                          <div className="stats-grid-item">
                             <h3
                               className="t-heading-3-md"
                               style={{
@@ -4012,14 +4021,7 @@ export default function Page() {
                               reached
                             </p>
                           </div>
-                          <div
-                            style={{
-                              padding: "3rem 1.5rem",
-                              textAlign: "center",
-                              borderRight: "1px dashed rgba(0,0,0,0.1)",
-                              borderBottom: "none",
-                            }}
-                          >
+                          <div className="stats-grid-item">
                             <h3
                               className="t-heading-3-md"
                               style={{
@@ -4044,14 +4046,7 @@ export default function Page() {
                               company-wide
                             </p>
                           </div>
-                          <div
-                            style={{
-                              padding: "3rem 1.5rem",
-                              textAlign: "center",
-                              borderRight: "1px dashed rgba(0,0,0,0.1)",
-                              borderBottom: "none",
-                            }}
-                          >
+                          <div className="stats-grid-item">
                             <h3
                               className="t-heading-3-md"
                               style={{
@@ -4076,12 +4071,7 @@ export default function Page() {
                               per year
                             </p>
                           </div>
-                          <div
-                            style={{
-                              padding: "3rem 1.5rem",
-                              textAlign: "center",
-                            }}
-                          >
+                          <div className="stats-grid-item">
                             <h3
                               className="t-heading-3-md"
                               style={{
@@ -5295,7 +5285,7 @@ export default function Page() {
           >
             <div className="padding-global padding-section-medium">
               <div className="container-large">
-                <div className="team-heading" style={{ paddingBottom: "4rem" }}>
+                <div className="team-heading global-presence-heading" style={{ paddingBottom: "4rem" }}>
                   <div className="team-heading-left" style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '0.5rem' }}>
                     <div
                       className="label"
@@ -5329,16 +5319,17 @@ export default function Page() {
                       </div>
                     </div>
                     <h2
-                      className="t-heading-3-md"
+                      className="t-heading-3-md global-presence-title"
                     >
                       Engineered in India, Served Worldwide. <br />
-                      <span style={{ whiteSpace: "nowrap" }}>
+                      <span className="global-presence-title-line">
                         One roof. 200,000 sq. ft. of uncompromising standards.
                       </span>
                     </h2>
                   </div>
                 </div>
                 <div
+                  className="global-presence-grid"
                   style={{
                     display: "grid",
                     gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))",
@@ -5813,8 +5804,8 @@ export default function Page() {
                           OUR MARKETS
                         </div>
                       </div>
-                      <h2 className="t-heading-3-md">
-                        <span style={{ whiteSpace: "nowrap" }}>
+                      <h2 className="t-heading-3-md markets-section-title">
+                        <span>
                           Four markets, seventeen vehicle classes, one set of standards.
                         </span>
                       </h2>
@@ -5826,6 +5817,51 @@ export default function Page() {
                 className="case-studies-slider-wrapper"
                 style={{ marginTop: "-2rem" }}
               >
+                <div className="markets-nav-row">
+                  <div className="case-studies-slider-navigation" style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', width: '100%' }}>
+                    <div className="case-studies-slider-navigation-item is-prev-button" style={{ display: 'flex', alignItems: 'center' }}>
+                      <div className="case-studies-slider-navigation-item-arrow w-embed">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="100%"
+                          height="100%"
+                          viewBox="0 0 18 18"
+                          fill="none"
+                          preserveAspectRatio="xMidYMid meet"
+                          aria-hidden="true"
+                          role="img"
+                        >
+                          <path
+                            d="M6.37904 9.84513L14 9.84513V8.15487L6.37904 8.15487L8.27827 5.875H6.43901L4 8.70519V9.29481L6.43901 12.125H8.27827L6.37904 9.84513Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                    <div className="markets-current-label t-heading-3-md" id="markets-current-label">
+                      Automotive
+                    </div>
+                    <div className="case-studies-slider-navigation-item is-next-button" style={{ display: 'flex', alignItems: 'center' }}>
+                      <div className="case-studies-slider-navigation-item-arrow w-embed">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="100%"
+                          height="100%"
+                          viewBox="0 0 18 18"
+                          fill="none"
+                          preserveAspectRatio="xMidYMid meet"
+                          aria-hidden="true"
+                          role="img"
+                        >
+                          <path
+                            d="M11.621 9.84513L4 9.84513L4 8.15487L11.621 8.15487L9.72173 5.875H11.561L14 8.70519V9.29481L11.561 12.125H9.72173L11.621 9.84513Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
                 <div className="case-studies-slider swiper w-dyn-list">
                   <div
                     role="list"
@@ -5846,9 +5882,9 @@ export default function Page() {
                         }}
                       >
                         <h3
-                          className="t-heading-3-md"
+                          className="t-heading-3-md markets-slide-title"
                           style={{
-                            textAlign: "left",
+                            textAlign: "center",
                             margin: 0,
                             color: "white",
                           }}
@@ -5856,6 +5892,7 @@ export default function Page() {
                           Automotive
                         </h3>
                         <div
+                          className="markets-cards-grid"
                           style={{
                             display: "grid",
                             gridTemplateColumns: "repeat(3, 1fr)",
@@ -5899,11 +5936,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Bus
                               </div>
@@ -6005,11 +6043,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Truck
                               </div>
@@ -6111,11 +6150,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Three Wheeler
                               </div>
@@ -6201,9 +6241,9 @@ export default function Page() {
                         }}
                       >
                         <h3
-                          className="t-heading-3-md"
+                          className="t-heading-3-md markets-slide-title"
                           style={{
-                            textAlign: "left",
+                            textAlign: "center",
                             margin: 0,
                             color: "white",
                           }}
@@ -6211,6 +6251,7 @@ export default function Page() {
                           Off Road
                         </h3>
                         <div
+                          className="markets-cards-grid"
                           style={{
                             display: "grid",
                             gridTemplateColumns: "repeat(3, 1fr)",
@@ -6254,11 +6295,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Farm Tractor
                               </div>
@@ -6360,11 +6402,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Construction
                               </div>
@@ -6466,11 +6509,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Forklift
                               </div>
@@ -6572,11 +6616,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Marine
                               </div>
@@ -6662,9 +6707,9 @@ export default function Page() {
                         }}
                       >
                         <h3
-                          className="t-heading-3-md"
+                          className="t-heading-3-md markets-slide-title"
                           style={{
-                            textAlign: "left",
+                            textAlign: "center",
                             margin: 0,
                             color: "white",
                           }}
@@ -6672,6 +6717,7 @@ export default function Page() {
                           Speciality
                         </h3>
                         <div
+                          className="markets-cards-grid"
                           style={{
                             display: "grid",
                             gridTemplateColumns: "repeat(3, 1fr)",
@@ -6715,11 +6761,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 EV
                               </div>
@@ -6821,11 +6868,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Hydrogen
                               </div>
@@ -6927,11 +6975,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Aircraft
                               </div>
@@ -7033,11 +7082,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Defence
                               </div>
@@ -7139,11 +7189,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Lawn Mower
                               </div>
@@ -7229,9 +7280,9 @@ export default function Page() {
                         }}
                       >
                         <h3
-                          className="t-heading-3-md"
+                          className="t-heading-3-md markets-slide-title"
                           style={{
-                            textAlign: "left",
+                            textAlign: "center",
                             margin: 0,
                             color: "white",
                           }}
@@ -7239,6 +7290,7 @@ export default function Page() {
                           Non Mobility
                         </h3>
                         <div
+                          className="markets-cards-grid"
                           style={{
                             display: "grid",
                             gridTemplateColumns: "repeat(3, 1fr)",
@@ -7282,11 +7334,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Compressor
                               </div>
@@ -7388,11 +7441,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Genset
                               </div>
@@ -7494,11 +7548,12 @@ export default function Page() {
                                 left: "16px",
                                 right: "16px",
                                 zIndex: 10,
+                                textAlign: "center",
                               }}
                             >
                               <div
                                 className="t-heading-5-rg"
-                                style={{ color: "white" }}
+                                style={{ color: "white", textAlign: "center" }}
                               >
                                 Welding
                               </div>
@@ -7570,52 +7625,12 @@ export default function Page() {
                     </div>
                   </div>
                 </div>
-                <div className="case-studies-slider-navigation" style={{ display: 'flex', flexDirection: 'row', gap: '1rem', alignItems: 'center' }}>
-                  <div className="case-studies-slider-navigation-item is-prev-button" style={{ display: 'flex', alignItems: 'center' }}>
-                    <div className="case-studies-slider-navigation-item-arrow w-embed">
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="100%"
-                        height="100%"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        preserveAspectRatio="xMidYMid meet"
-                        aria-hidden="true"
-                        role="img"
-                      >
-                        <path
-                          d="M6.37904 9.84513L14 9.84513V8.15487L6.37904 8.15487L8.27827 5.875H6.43901L4 8.70519V9.29481L6.43901 12.125H8.27827L6.37904 9.84513Z"
-                          fill="currentColor"
-                        />
-                      </svg>
-                    </div>
-                  </div>
-                  <div className="case-studies-slider-navigation-item is-next-button" style={{ display: 'flex', alignItems: 'center' }}>
-                    <div className="case-studies-slider-navigation-item-arrow w-embed">
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="100%"
-                        height="100%"
-                        viewBox="0 0 18 18"
-                        fill="none"
-                        preserveAspectRatio="xMidYMid meet"
-                        aria-hidden="true"
-                        role="img"
-                      >
-                        <path
-                          d="M11.621 9.84513L4 9.84513L4 8.15487L11.621 8.15487L9.72173 5.875H11.561L14 8.70519V9.29481L11.561 12.125H9.72173L11.621 9.84513Z"
-                          fill="currentColor"
-                        />
-                      </svg>
-                    </div>
-                  </div>
-                </div>
               </div>
               <div className="w-embed w-script">
                 <style
                   dangerouslySetInnerHTML={{
                     __html:
-                      "\n.case-studies-slider .swiper-slide {\n  transition: transform 0.6s cubic-bezier(0.42, 0, 0.2, 1), opacity 0.6s cubic-bezier(0.42, 0, 0.2, 1);\n  opacity: 0.5;\n}\n.case-studies-slider .swiper-slide-active {\n  opacity: 1;\n}\n.case-studies-slider-navigation {\n  display: flex !important;\n  flex-direction: row !important;\n  align-items: center !important;\n  gap: 1rem !important;\n}\n.case-studies-slider-navigation-item {\n  display: flex !important;\n  align-items: center !important;\n}\n",
+                      "\n.case-studies-slider .swiper-slide {\n  transition: transform 0.6s cubic-bezier(0.42, 0, 0.2, 1), opacity 0.6s cubic-bezier(0.42, 0, 0.2, 1);\n  opacity: 0.5;\n}\n.case-studies-slider .swiper-slide-active {\n  opacity: 1;\n}\n@media screen and (max-width: 991px) {\n.case-studies-slider .swiper-slide {\n  opacity: 1 !important;\n  transform: none !important;\n}\n}\n.case-studies-slider-navigation {\n  display: flex !important;\n  flex-direction: row !important;\n  align-items: center !important;\n  gap: 1rem !important;\n}\n.case-studies-slider-navigation-item {\n  display: flex !important;\n  align-items: center !important;\n}\n",
                   }}
                 />
               </div>

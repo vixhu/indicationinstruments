@@ -279,11 +279,162 @@ body {
   }
 
   .capabilities-stats-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   }
 
   .capabilities-stats-grid > div {
-    padding: 1.15rem 0.75rem !important;
+    padding: 1.1rem 0.4rem !important;
+    min-width: 0 !important;
+    border: none !important;
+    border-right: 1px dashed rgba(0, 0, 0, 0.1) !important;
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.1) !important;
+  }
+
+  .capabilities-stats-grid > div:nth-child(3n) {
+    border-right: none !important;
+  }
+
+  .capabilities-stats-grid > div:nth-child(n + 4) {
+    border-bottom: none !important;
+  }
+
+  .capabilities-stats-grid h3 {
+    font-size: 1.25rem !important;
+    line-height: 1.15 !important;
+  }
+
+  .capabilities-stats-grid p {
+    font-size: 0.75rem !important;
+    line-height: 1.3 !important;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .global-presence-title-line {
+    white-space: nowrap;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .global-presence-section .padding-section-medium {
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+
+  .global-presence-heading {
+    padding-bottom: 1.5rem !important;
+  }
+
+  .global-presence-heading,
+  .global-presence-heading .team-heading-left {
+    align-items: flex-start !important;
+    text-align: left !important;
+  }
+
+  .global-presence-title,
+  .global-presence-title-line {
+    text-align: left !important;
+    white-space: normal !important;
+  }
+
+  .global-presence-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  .global-presence-grid > div {
+    gap: 0.65rem !important;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .case-studies-section {
+    margin-top: 2rem !important;
+  }
+
+  .case-studies-section .case-studies_component {
+    padding: 2rem 0 1.5rem !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    border-radius: 0 !important;
+  }
+
+  .case-studies-heading-grid {
+    margin-bottom: 1.25rem !important;
+  }
+
+  .case-studies-heading,
+  .case-studies-heading h2,
+  .markets-section-title {
+    text-align: left !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+  }
+
+  .case-studies-slider-wrapper {
+    margin-top: 0 !important;
+  }
+
+  .case-studies-slider.swiper {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .case-studies-slider-slide_component {
+    padding: 1.25rem 1rem !important;
+    gap: 1rem !important;
+  }
+
+  .markets-cards-grid {
+    grid-template-columns: 1fr !important;
+    gap: 0.85rem !important;
+    max-width: 100% !important;
+  }
+
+  .markets-cards-grid > div {
+    aspect-ratio: 16 / 10 !important;
+    max-height: 200px;
+  }
+
+  .markets-nav-row,
+  .case-studies-slider-navigation {
+    display: none !important;
+  }
+
+  .markets-slide-title {
+    display: block !important;
+    text-align: center !important;
+    padding-left: 0 !important;
+    margin: 0 0 0.5rem !important;
+  }
+
+  .case-studies-slider .swiper-wrapper {
+    display: flex !important;
+    flex-direction: column !important;
+    transform: none !important;
+    height: auto !important;
+    gap: 1.75rem !important;
+  }
+
+  .case-studies-slider .swiper-slide {
+    width: 100% !important;
+    opacity: 1 !important;
+  }
+
+  .case-studies-slider .swiper-slide-duplicate {
+    display: none !important;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .markets-nav-row {
+    height: 0;
+    overflow: visible;
+    padding: 0;
+  }
+
+  .markets-current-label {
+    display: none !important;
   }
 }
 

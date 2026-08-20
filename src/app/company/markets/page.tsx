@@ -423,7 +423,8 @@ export default function MarketsPage() {
                     marginBottom: "2.75rem",
                     display: "flex",
                     flexDirection: "column",
-                    alignItems: "flex-start",
+                    alignItems: "center",
+                    textAlign: "center",
                     gap: "0.5rem",
                   }}
                 >
@@ -456,7 +457,8 @@ export default function MarketsPage() {
                       fontSize: "1.05rem",
                       lineHeight: 1.65,
                       maxWidth: "780px",
-                      margin: 0,
+                      margin: "0 auto",
+                      textAlign: "center",
                     }}
                   >
                     {market.description}
@@ -522,6 +524,7 @@ export default function MarketsPage() {
                           left: "18px",
                           right: "18px",
                           zIndex: 10,
+                          textAlign: "center",
                         }}
                       >
                         <div
@@ -530,6 +533,7 @@ export default function MarketsPage() {
                             fontSize: "1.15rem",
                             fontWeight: 700,
                             letterSpacing: "-0.01em",
+                            textAlign: "center",
                           }}
                         >
                           {item.name}
