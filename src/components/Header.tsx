@@ -1,8 +1,14 @@
-import React from "react";
+"use client";
+
+import React, { useState } from "react";
+import MobileMenu from "./MobileMenu";
 
 export default function Header() {
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
   return (
-    <div
+    <>
+      <div
           data-animation="default"
           data-reveal-group
           className="navbar14_component w-nav"
@@ -51,6 +57,11 @@ export default function Header() {
               .navbar14_button-wrapper {
                 display: none !important;
               }
+              .navbar14_menu.w-nav-menu,
+              .w-nav-overlay {
+                display: none !important;
+                visibility: hidden !important;
+              }
               .navbar14_menu-button {
                 position: absolute !important;
                 right: 1.25rem !important;
@@ -64,6 +75,8 @@ export default function Header() {
                 justify-content: center !important;
                 background: transparent !important;
                 color: #111111 !important;
+                cursor: pointer !important;
+                z-index: 10 !important;
               }
               .navbar14_menu-button.w--open {
                 background: transparent !important;
@@ -345,25 +358,6 @@ export default function Header() {
                           </span>{" "}
                         </a>{" "}
                         <a
-                          href="/annual-returns"
-                          className="navbar14_dropdown-link w-dropdown-link"
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: "0.2rem",
-                          }}
-                        >
-                          {" "}
-                          <span
-                            style={{ fontWeight: "bold", color: "#111111" }}
-                          >
-                            Annual Returns
-                          </span>{" "}
-                          <span style={{ fontSize: "12px", opacity: 0.6 }}>
-                            Financial reports
-                          </span>{" "}
-                        </a>{" "}
-                        <a
                           href="/quality"
                           className="navbar14_dropdown-link w-dropdown-link"
                           style={{
@@ -439,6 +433,25 @@ export default function Header() {
                             Latest news and insights
                           </span>{" "}
                         </a>{" "}
+                        <a
+                          href="/annual-returns"
+                          className="navbar14_dropdown-link w-dropdown-link"
+                          style={{
+                            display: "flex",
+                            flexDirection: "column",
+                            gap: "0.2rem",
+                          }}
+                        >
+                          {" "}
+                          <span
+                            style={{ fontWeight: "bold", color: "#111111" }}
+                          >
+                            Annual Returns
+                          </span>{" "}
+                          <span style={{ fontSize: "12px", opacity: 0.6 }}>
+                            Financial reports
+                          </span>{" "}
+                        </a>{" "}
                       </div>
                     </nav>{" "}
                   </div>{" "}
@@ -462,7 +475,16 @@ export default function Header() {
                 }}
               />
             </div>
-            <div className="navbar14_menu-button w-nav-button">
+            <div
+              className="navbar14_menu-button"
+              role="button"
+              tabIndex={0}
+              aria-label="Open menu"
+              onClick={() => setIsMobileMenuOpen(true)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") setIsMobileMenuOpen(true);
+              }}
+            >
               <div className="nav-menu-toggle" aria-hidden="true">
                 <span />
                 <span />
@@ -471,5 +493,7 @@ export default function Header() {
             </div>
           </div>
         </div>
+      <MobileMenu isOpen={isMobileMenuOpen} onClose={() => setIsMobileMenuOpen(false)} />
+    </>
   );
 }
