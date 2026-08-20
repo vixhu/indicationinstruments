@@ -285,7 +285,7 @@ export default function Header() {
                           </span>{" "}
                         </a>{" "}
                         <a
-                          href="/company/returns"
+                          href="/annual-returns"
                           className="navbar14_dropdown-link w-dropdown-link"
                           style={{
                             display: "flex",
@@ -304,7 +304,7 @@ export default function Header() {
                           </span>{" "}
                         </a>{" "}
                         <a
-                          href="/company/quality"
+                          href="/quality"
                           className="navbar14_dropdown-link w-dropdown-link"
                           style={{
                             display: "flex",
@@ -323,7 +323,7 @@ export default function Header() {
                           </span>{" "}
                         </a>{" "}
                         <a
-                          href="/company/catalogues"
+                          href="/catalogues"
                           className="navbar14_dropdown-link w-dropdown-link"
                           style={{
                             display: "flex",
@@ -342,7 +342,7 @@ export default function Header() {
                           </span>{" "}
                         </a>{" "}
                         <a
-                          href="/company/careers"
+                          href="/careers"
                           className="navbar14_dropdown-link w-dropdown-link"
                           style={{
                             display: "flex",

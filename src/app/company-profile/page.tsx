@@ -60,12 +60,7 @@ const locationsData = [
   }
 ];
 
-const groupEntities = [
-  { name: "Veethree Electronics LLC", role: "Sales, Engineering & Support", loc: "Florida & Chicago, USA" },
-  { name: "Veethree Technologies Ltd.", role: "Engineering & Tech Support", loc: "United Kingdom" },
-  { name: "Veethree ANZ Ltd.", role: "Sales & Distribution Office", loc: "New Zealand" },
-  { name: "Naugatuck Glass LLC", role: "Specialized Display Glass Components", loc: "USA" }
-];
+
 
 const statsData = [
   { num: "1,000+", label: "Global Employees", sub: "Dedicated workforce" },
@@ -217,7 +212,7 @@ export default function CompanyProfilePage() {
                     </div>
                   </div>
                   <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginBottom: "1.5rem", lineHeight: 1.2, color: "#111111" }}>
-                    48+ Years of Technological Leadership &amp; Family Values
+                    50+ Years of Technological Leadership &amp; Family Values
                   </h2>
                   <div style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.05rem", lineHeight: 1.7, display: "flex", flexDirection: "column", gap: "1.25rem" }}>
                     <p>
@@ -554,42 +549,6 @@ export default function CompanyProfilePage() {
                     </div>
                   </div>
                 ))}
-              </div>
-
-              {/* Group Companies / Global Support Network */}
-              <div
-                style={{
-                  backgroundColor: "#ffffff",
-                  border: "1px solid rgba(0, 0, 0, 0.08)",
-                  borderRadius: "16px",
-                  padding: "2rem",
-                  boxShadow: "0 4px 20px rgba(0, 0, 0, 0.03)"
-                }}
-              >
-                <h3 style={{ fontSize: "1.25rem", fontWeight: 700, marginBottom: "1.5rem", color: "#111111" }}>
-                  Global Group Support Network (Veethree Group)
-                </h3>
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))", gap: "1rem" }}>
-                  {groupEntities.map((entity, i) => (
-                    <div
-                      key={i}
-                      style={{
-                        backgroundColor: "#f8f9fa",
-                        border: "1px solid rgba(0, 0, 0, 0.06)",
-                        borderRadius: "12px",
-                        padding: "1.25rem"
-                      }}
-                    >
-                      <div style={{ fontSize: "1rem", fontWeight: 700, color: "#111111", marginBottom: "0.3rem" }}>
-                        {entity.name}
-                      </div>
-                      <div style={{ fontSize: "0.82rem", color: "#C6203F", fontWeight: 600, marginBottom: "0.2rem" }}>
-                        {entity.loc}
-                      </div>
-
-                    </div>
-                  ))}
-                </div>
               </div>
             </div>
           </div>

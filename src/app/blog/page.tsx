@@ -223,7 +223,6 @@ export default function BlogPage() {
                         />
                         <div>
                           <div style={{ fontWeight: 600, fontSize: "0.95rem" }}>{post.authorName}</div>
-                          <div style={{ color: "rgba(17,17,17,0.6)", fontSize: "0.85rem" }}>{post.authorRole}</div>
                         </div>
                       </div>
                     </div>
