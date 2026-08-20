@@ -18,7 +18,7 @@ export default function Page() {
             <style
               dangerouslySetInnerHTML={{
                 __html:
-           `.the-problem-item {
+                  `.the-problem-item {
     position: relative;
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
@@ -78,7 +78,7 @@ export default function Page() {
             />
           </div>
         </div>
-        
+
         <main className="main-wrapper max-width-full">
           <section
             data-theme-trigger="top"
@@ -5283,12 +5283,12 @@ export default function Page() {
             <div className="padding-global padding-section-medium">
               <div className="container-large">
                 <div className="team-heading" style={{ paddingBottom: "4rem" }}>
-                  <div className="team-heading-left">
+                  <div className="team-heading-left" style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '0.5rem' }}>
                     <div
                       className="label"
                       style={{
                         backgroundColor: "#C6203F",
-                        color: "#000",
+                        color: "#ffffff",
                         padding: "0.5rem 1rem",
                         borderRadius: "4px",
                         display: "inline-flex",
@@ -5297,7 +5297,7 @@ export default function Page() {
                         width: "fit-content",
                       }}
                     >
-                      <div className="icon-embed-custom w-embed">
+                      <div className="icon-embed-custom w-embed text-white">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
                           width="100%"
@@ -5317,11 +5317,10 @@ export default function Page() {
                     </div>
                     <h2
                       className="t-heading-3-md"
-                      style={{ marginTop: "1rem" }}
                     >
                       Engineered in India, Served Worldwide. <br />
                       <span style={{ whiteSpace: "nowrap" }}>
-                        All under one roof of standards — 200,000 sq ft strong.
+                        One roof. 200,000 sq. ft. of uncompromising standards.
                       </span>
                     </h2>
                   </div>
@@ -5769,10 +5768,42 @@ export default function Page() {
               <div className="padding-global">
                 <div className="container-large">
                   <div className="case-studies-heading-grid">
-                    <div className="case-studies-heading">
+                    <div className="case-studies-heading" style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '0.5rem' }}>
+                      <div
+                        className="label"
+                        style={{
+                          backgroundColor: "#C6203F",
+                          color: "#ffffff",
+                          padding: "0.5rem 1rem",
+                          borderRadius: "4px",
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: "0.5rem",
+                          width: "fit-content",
+                        }}
+                      >
+                        <div className="icon-embed-custom w-embed text-white">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="100%"
+                            height="100%"
+                            viewBox="0 0 4 4"
+                            fill="none"
+                            preserveAspectRatio="xMidYMid meet"
+                            aria-hidden="true"
+                            role="img"
+                          >
+                            <circle cx={2} cy={2} r={2} fill="currentColor" />
+                          </svg>
+                        </div>
+                        <div className="t-label-1-rg text-weight-semibold text-white">
+                          OUR MARKETS
+                        </div>
+                      </div>
                       <h2 className="t-heading-3-md">
-                        Four markets, seventeen vehicle classes, one set of
-                        standards.
+                        <span style={{ whiteSpace: "nowrap" }}>
+                          Four markets, seventeen vehicle classes, one set of standards.
+                        </span>
                       </h2>
                     </div>
                   </div>
@@ -5799,7 +5830,6 @@ export default function Page() {
                           gap: "2rem",
                           padding: "2rem",
                           background: "var(--color--black)",
-                          minWidth: "min(85vw, 1400px)",
                         }}
                       >
                         <h3
@@ -5818,7 +5848,7 @@ export default function Page() {
                             gridTemplateColumns: "repeat(3, 1fr)",
                             gap: "1rem",
                             width: "100%",
-                            maxWidth: "1500px",
+                            maxWidth: "1250px",
                             margin: "0 auto",
                           }}
                         >
@@ -5830,7 +5860,7 @@ export default function Page() {
                             }}
                           >
                             <img
-                              src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=400&h=300&fit=crop&auto=format"
+                              src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=400&h=400&fit=crop&auto=format"
                               data-slot="Bus"
                               loading="lazy"
                               alt="Bus"
@@ -5936,7 +5966,7 @@ export default function Page() {
                             }}
                           >
                             <img
-                              src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=400&h=300&fit=crop&auto=format"
+                              src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=400&h=400&fit=crop&auto=format"
                               data-slot="Truck"
                               loading="lazy"
                               alt="Truck"
@@ -6185,7 +6215,7 @@ export default function Page() {
                             }}
                           >
                             <img
-                              src="https://images.unsplash.com/photo-1530267981375-f0de937f5f13?w=400&h=300&fit=crop&auto=format"
+                              src="https://images.unsplash.com/photo-1530267981375-f0de937f5f13?w=400&h=400&fit=crop&auto=format"
                               data-slot="Farm Tractor"
                               loading="lazy"
                               alt="Farm Tractor"
@@ -6291,7 +6321,7 @@ export default function Page() {
                             }}
                           >
                             <img
-                              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400&h=300&fit=crop&auto=format"
+                              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400&h=400&fit=crop&auto=format"
                               data-slot="Construction"
                               loading="lazy"
                               alt="Construction"
@@ -6503,7 +6533,7 @@ export default function Page() {
                             }}
                           >
                             <img
-                              src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=300&fit=crop&auto=format"
+                              src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=400&fit=crop&auto=format"
                               data-slot="Marine"
                               loading="lazy"
                               alt="Marine"
@@ -6646,7 +6676,7 @@ export default function Page() {
                             }}
                           >
                             <img
-                              src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=400&h=300&fit=crop&auto=format"
+                              src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=400&h=400&fit=crop&auto=format"
                               data-slot="EV"
                               loading="lazy"
                               alt="EV"
@@ -6858,7 +6888,7 @@ export default function Page() {
                             }}
                           >
                             <img
-                              src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?w=400&h=300&fit=crop&auto=format"
+                              src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?w=400&h=400&fit=crop&auto=format"
                               data-slot="Aircraft"
                               loading="lazy"
                               alt="Aircraft"
@@ -7183,7 +7213,6 @@ export default function Page() {
                           gap: "2rem",
                           padding: "2rem",
                           background: "var(--color--black)",
-                          minWidth: "min(85vw, 1400px)",
                         }}
                       >
                         <h3
@@ -7202,7 +7231,7 @@ export default function Page() {
                             gridTemplateColumns: "repeat(3, 1fr)",
                             gap: "1rem",
                             width: "100%",
-                            maxWidth: "1500px",
+                            maxWidth: "1250px",
                             margin: "0 auto",
                           }}
                         >
@@ -7426,7 +7455,7 @@ export default function Page() {
                             }}
                           >
                             <img
-                              src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&h=300&fit=crop&auto=format"
+                              src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&h=400&fit=crop&auto=format"
                               data-slot="Welding"
                               loading="lazy"
                               alt="Welding"
@@ -7582,7 +7611,7 @@ export default function Page() {
 
           <FaqSection />
         </main>
-        
+
       </div>
       {/*≡ƒñÖ https://slater.app/17512.js*/}
       {/*Text animation script BACKUP
