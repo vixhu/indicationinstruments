@@ -18,7 +18,47 @@ export default function Page() {
             <style
               dangerouslySetInnerHTML={{
                 __html:
-                  '\n\n  .the-problem-item {\n    position: relative;\n    backdrop-filter: blur(12px);\n    -webkit-backdrop-filter: blur(12px);\n    background: rgba(255, 255, 255, 0.4);\n    border: 1px solid rgba(12, 12, 12, 0.06);\n    clip-path: polygon(24px 0, 100% 0, 100% 100%, 0 100%, 0 24px);\n    overflow: hidden;\n  }\n\n  /* uko┼¢na ramka w ┼¢ci─Öciu */\n  .the-problem-item::before {\n    content: "";\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 40px;\n    height: 1px;\n    background: rgba(12, 12, 12, 0.06);\n    transform-origin: top left;\n    transform: translateY(24px) translateX(-2px) rotate(-45deg);\n    pointer-events: none;\n  }\n\n  /* Global attribute to easily control easing and timing of all targetted elements */\n  [data-button-anim-target]{\n    transition: transform 0.525s cubic-bezier(0.625, 0.05, 0, 1);\n  }\n\n  /* Fake a duplicate text element using text shadow without blur  */\n  /* We save the distance in a variable for easy use in the CSS animation */\n  .btn-icon-content__text{\n    --text-duplicate-distance: 1.5em;\n    text-shadow: 0px var(--text-duplicate-distance) currentColor;\n  }\n\n  /* Only apply hover animations if they are actually not supported */\n  @media (hover:hover) and (pointer:fine){\n\n    .btn-icon-link:hover .btn-icon-content__text{ transform: translate(0px, calc(-1 * var(--text-duplicate-distance))); }\n\n    .btn-icon-link:hover .btn-icon-icon__arrow{ transform: translate(200%, 0px); }\n\n    .btn-icon-link:hover .btn-icon-content__bg{ transform: translate(0px, 0%); }\n\n  }\n',
+           `.the-problem-item {
+    position: relative;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(12, 12, 12, 0.06);
+    clip-path: polygon(24px 0, 100% 0, 100% calc(100% - 24px), calc(100% - 24px) 100%, 0 100%, 0 24px);
+    overflow: hidden;
+    transform: scale(0.9);
+  }
+
+  /* ukośna ramka w ścięciu lewy góra */
+  .the-problem-item::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 1px;
+    background: rgba(12, 12, 12, 0.06);
+    transform-origin: top left;
+    transform: translateY(24px) translateX(-2px) rotate(-45deg);
+    pointer-events: none;
+  }
+
+  /* ukośna ramka w ścięciu prawy dół */
+  .the-problem-item::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 40px;
+    height: 1px;
+    background: rgba(12, 12, 12, 0.06);
+    transform-origin: bottom right;
+    transform: translateY(-24px) translateX(2px) rotate(-45deg);
+    pointer-events: none;
+  }
+
+  /* Global attribute to easily control easing and timing of all targetted elements */
+  [data-button-anim-target]{\n    transition: transform 0.525s cubic-bezier(0.625, 0.05, 0, 1);\n  }\n\n  /* Fake a duplicate text element using text shadow without blur  */\n  /* We save the distance in a variable for easy use in the CSS animation */\n  .btn-icon-content__text{\n    --text-duplicate-distance: 1.5em;\n    text-shadow: 0px var(--text-duplicate-distance) currentColor;\n  }\n\n  /* Only apply hover animations if they are actually not supported */\n  @media (hover:hover) and (pointer:fine){\n\n    .btn-icon-link:hover .btn-icon-content__text{ transform: translate(0px, calc(-1 * var(--text-duplicate-distance))); }\n\n    .btn-icon-link:hover .btn-icon-icon__arrow{ transform: translate(200%, 0px); }\n\n    .btn-icon-link:hover .btn-icon-content__bg{ transform: translate(0px, 0%); }\n\n  }\n`,
               }}
             />
             \n{" "}
@@ -3816,7 +3856,7 @@ export default function Page() {
                       <div className="container-large">
                         <div className="solution_header">
                           <div className="label is-black">
-                            <div className="icon-embed-custom w-embed">
+                            <div className="icon-embed-custom w-embed text-white">
                               <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 width="100%"
@@ -3835,7 +3875,7 @@ export default function Page() {
                                 />
                               </svg>
                             </div>
-                            <div className="t-label-1-rg text-weight-semibold">
+                            <div className="t-label-1-rg text-weight-semibold text-white">
                               CAPABILITIES
                             </div>
                           </div>
@@ -4139,12 +4179,12 @@ export default function Page() {
                 <div className="solution_video-scale">
                   <div className="solution_video-scale-wrapper">
                     <div className="solution_video-text">
-                      <p className="t-heading-3-md no-shrink">
+                      <p className="t-heading-3-md no-shrink" style={{ color: '#C6203F' }}>
                         Engineering Precision.
                       </p>
                     </div>
                     <div className="solution_video-text is-right">
-                      <p className="t-heading-3-md no-shrink">
+                      <p className="t-heading-3-md no-shrink" style={{ color: '#C6203F' }}>
                         Driving Reliability.
                       </p>
                     </div>
@@ -4878,7 +4918,7 @@ export default function Page() {
                   <div className="the-solution-mobile_component">
                     <div className="the-problem-heading">
                       <div className="label">
-                        <div className="icon-embed-custom w-embed">
+                        <div className="icon-embed-custom w-embed text-white">
                           <svg
                             xmlns="http://www.w3.org/2000/svg"
                             width="100%"
@@ -4892,7 +4932,7 @@ export default function Page() {
                             <circle cx={2} cy={2} r={2} fill="currentColor" />
                           </svg>
                         </div>
-                        <div className="t-label-1-rg text-weight-semibold">
+                        <div className="t-label-1-rg text-weight-semibold text-white">
                           CAPABILITIES
                         </div>
                       </div>
@@ -5271,7 +5311,7 @@ export default function Page() {
                           <circle cx={2} cy={2} r={2} fill="currentColor" />
                         </svg>
                       </div>
-                      <div className="t-label-1-rg text-weight-semibold">
+                      <div className="t-label-1-rg text-weight-semibold text-white">
                         GLOBAL PRESENCE
                       </div>
                     </div>
@@ -5279,8 +5319,10 @@ export default function Page() {
                       className="t-heading-3-md"
                       style={{ marginTop: "1rem" }}
                     >
-                      Engineered in India, Served Worldwide. All under one roof
-                      of standards — 200,000 sq ft strong.
+                      Engineered in India, Served Worldwide. <br />
+                      <span style={{ whiteSpace: "nowrap" }}>
+                        All under one roof of standards — 200,000 sq ft strong.
+                      </span>
                     </h2>
                   </div>
                 </div>

@@ -134,7 +134,7 @@ export default function QualityPage() {
                     alignSelf: "flex-start",
                   }}
                 >
-                  <div className="icon-embed-custom w-embed">
+                  <div className="icon-embed-custom w-embed text-white">
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
                       width="100%"
@@ -148,7 +148,7 @@ export default function QualityPage() {
                       <circle cx={2} cy={2} r={2} fill="currentColor" />
                     </svg>
                   </div>
-                  <div className="t-label-1-rg text-weight-semibold">
+                  <div className="t-label-1-rg text-weight-semibold text-white">
                     CERTIFICATIONS
                   </div>
                 </div>
