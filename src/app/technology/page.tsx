@@ -89,7 +89,7 @@ export default function TechnologyPage() {
         <section
           style={{
             position: "relative",
-            paddingTop: "6rem",
+            paddingTop: "3rem",
             paddingBottom: "4rem",
             borderBottom: "1px solid rgba(0, 0, 0, 0.08)",
             backgroundColor: "#ffffff"
@@ -382,21 +382,21 @@ export default function TechnologyPage() {
                   {/* Team Members */}
                   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "2rem" }}>
                     <div style={{ backgroundColor: "#ffffff", borderRadius: "16px", border: "1px solid rgba(0,0,0,0.08)", overflow: "hidden", display: "flex", flexDirection: "column", boxShadow: "0 4px 20px rgba(0,0,0,0.04)" }}>
-                      <div style={{ width: "100%", height: "220px", overflow: "hidden", backgroundColor: "rgba(198, 32, 63, 0.05)" }}>
-                        <img src="/assets/technology%20page/exp1.png" alt="Chief Technology Officer" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                      <div style={{ width: "100%", aspectRatio: "4/3", overflow: "hidden", backgroundColor: "rgba(198, 32, 63, 0.05)" }}>
+                        <img src="/assets/technology%20page/exp1.png" alt="Chief Technology Officer" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top center" }} />
                       </div>
-                      <div style={{ padding: "1.5rem", textAlign: "center" }}>
-                        <div style={{ fontSize: "1.1rem", fontWeight: 700, color: "#111111" }}>Leadership</div>
-                        <div style={{ fontSize: "0.85rem", color: "#C6203F", fontWeight: 700, marginTop: "0.3rem", textTransform: "uppercase", letterSpacing: "0.5px" }}>Chief Technology Officer</div>
+                      <div style={{ padding: "1.5rem" }}>
+                        <h3 style={{ fontSize: "1.25rem", fontWeight: 700, marginBottom: "0.25rem", color: "#111111" }}>Leadership</h3>
+                        <div style={{ fontSize: "0.95rem", color: "#C6203F", fontWeight: 600 }}>Chief Technology Officer</div>
                       </div>
                     </div>
                     <div style={{ backgroundColor: "#ffffff", borderRadius: "16px", border: "1px solid rgba(0,0,0,0.08)", overflow: "hidden", display: "flex", flexDirection: "column", boxShadow: "0 4px 20px rgba(0,0,0,0.04)" }}>
-                      <div style={{ width: "100%", height: "220px", overflow: "hidden", backgroundColor: "rgba(198, 32, 63, 0.05)" }}>
-                        <img src="/assets/technology%20page/exp2.png" alt="Head of Technology Centre" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                      <div style={{ width: "100%", aspectRatio: "4/3", overflow: "hidden", backgroundColor: "rgba(198, 32, 63, 0.05)" }}>
+                        <img src="/assets/technology%20page/exp2.png" alt="Head of Technology Centre" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top center" }} />
                       </div>
-                      <div style={{ padding: "1.5rem", textAlign: "center" }}>
-                        <div style={{ fontSize: "1.1rem", fontWeight: 700, color: "#111111" }}>Leadership</div>
-                        <div style={{ fontSize: "0.85rem", color: "#C6203F", fontWeight: 700, marginTop: "0.3rem", textTransform: "uppercase", letterSpacing: "0.5px" }}>Head of Tech Centre</div>
+                      <div style={{ padding: "1.5rem" }}>
+                        <h3 style={{ fontSize: "1.25rem", fontWeight: 700, marginBottom: "0.25rem", color: "#111111" }}>Leadership</h3>
+                        <div style={{ fontSize: "0.95rem", color: "#C6203F", fontWeight: 600 }}>Head of Tech Centre</div>
                       </div>
                     </div>
                   </div>
@@ -424,14 +424,14 @@ export default function TechnologyPage() {
                   </div>
 
                   {/* Advisory Member */}
-                  <div style={{ display: "grid", gridTemplateColumns: "1fr", maxWidth: "260px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(260px, 1fr))", gap: "2rem" }}>
                     <div style={{ backgroundColor: "#ffffff", borderRadius: "16px", border: "1px solid rgba(0,0,0,0.08)", overflow: "hidden", display: "flex", flexDirection: "column", boxShadow: "0 4px 20px rgba(0,0,0,0.04)" }}>
-                      <div style={{ width: "100%", height: "220px", overflow: "hidden", backgroundColor: "rgba(198, 32, 63, 0.05)" }}>
-                        <img src="/assets/technology%20page/strat1.png" alt="Technology Strategy Consultant" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                      <div style={{ width: "100%", aspectRatio: "4/3", overflow: "hidden", backgroundColor: "rgba(198, 32, 63, 0.05)" }}>
+                        <img src="/assets/technology%20page/strat1.png" alt="Technology Strategy Consultant" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top center" }} />
                       </div>
-                      <div style={{ padding: "1.5rem", textAlign: "center" }}>
-                        <div style={{ fontSize: "1.1rem", fontWeight: 700, color: "#111111" }}>Peter Osterberg</div>
-                        <div style={{ fontSize: "0.85rem", color: "#C6203F", fontWeight: 700, marginTop: "0.3rem", textTransform: "uppercase", letterSpacing: "0.5px" }}>Strategy Consultant</div>
+                      <div style={{ padding: "1.5rem" }}>
+                        <h3 style={{ fontSize: "1.25rem", fontWeight: 700, marginBottom: "0.25rem", color: "#111111" }}>Peter Osterberg</h3>
+                        <div style={{ fontSize: "0.95rem", color: "#C6203F", fontWeight: 600 }}>Technology Strategy Consultant</div>
                       </div>
                     </div>
                   </div>
