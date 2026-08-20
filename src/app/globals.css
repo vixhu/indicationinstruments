@@ -196,6 +196,40 @@ body {
   }
 }
 
+@media screen and (max-width: 991px) {
+  #the-problem .the-problem-heading,
+  #the-problem .our-values-heading,
+  .our-values-heading {
+    display: flex !important;
+    flex-direction: column !important;
+    text-align: left !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+  }
+
+  #the-problem .our-values-heading .label {
+    align-self: flex-start !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  #the-problem .our-values-heading h2,
+  #the-problem .our-values-heading p,
+  #the-problem .our-values-heading .t-heading-2-md,
+  #the-problem .our-values-heading .t-paragraph-2-rg {
+    text-align: left !important;
+    margin-left: 0 !important;
+    width: 100% !important;
+  }
+
+  #the-problem .our-values-heading .max-width-768 {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 2.5rem;
+    text-align: left !important;
+  }
+}
+
 .navbar14_container {
   padding-left: 2rem !important;
   padding-right: 2rem !important;

@@ -3369,8 +3369,11 @@ export default function Page() {
             <div className="padding-global" style={{ paddingBottom: "5rem" }}>
               <div className="container-large">
                 <div className="the-problem_component">
-                  <div className="the-problem-heading">
-                    <div className="label">
+                  <div
+                    className="the-problem-heading is-left our-values-heading"
+                    style={{ textAlign: "left", alignItems: "flex-start", justifyContent: "flex-start" }}
+                  >
+                    <div className="label" style={{ alignSelf: "flex-start" }}>
                       <div className="icon-embed-custom w-embed text-white">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -3389,14 +3392,14 @@ export default function Page() {
                         OUR VALUES
                       </div>
                     </div>
-                    <div className="max-width-768">
-                      <h2 data-reveal="true" className="t-heading-2-md">
+                    <div className="max-width-768" style={{ textAlign: "left", width: "100%" }}>
+                      <h2 data-reveal="true" className="t-heading-2-md" style={{ textAlign: "left" }}>
                         Ethical practice. Recognised as a top employer for
                         women.{" "}
                       </h2>
                       <p
                         className="t-paragraph-2-rg"
-                        style={{ marginTop: "1rem" }}
+                        style={{ marginTop: "1rem", textAlign: "left" }}
                       >
                         We are committed to ethical practices across our entire
                         operation. Promoting diversity is a core priority, which
