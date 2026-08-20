@@ -55,9 +55,45 @@ body {
   }
 }
 
+@media screen and (max-width: 991px) {
+  .home-hero-video-wrapper {
+    min-height: 70svh !important;
+    height: 70svh !important;
+  }
+
+  .home-hero_video-bg {
+    height: 70svh !important;
+    min-height: 70svh !important;
+  }
+
+  .home-hero_top {
+    min-height: 70svh !important;
+  }
+
+  .home-hero_video-bg video,
+  .main-hero-bg-media-video {
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+}
+
 @media screen and (max-width: 767px) {
   .home-hero_bottom {
     display: none !important;
+  }
+
+  .home-hero-video-wrapper {
+    min-height: 62svh !important;
+    height: 62svh !important;
+  }
+
+  .home-hero_video-bg {
+    height: 62svh !important;
+    min-height: 62svh !important;
+  }
+
+  .home-hero_top {
+    min-height: 62svh !important;
   }
 }
 
