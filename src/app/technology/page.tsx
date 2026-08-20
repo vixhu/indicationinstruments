@@ -1,0 +1,508 @@
+import React from "react";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Technology | Indication Instruments",
+  description: "Technology Leadership & Innovation At IIL",
+};
+
+const capabilitiesData = [
+  {
+    title: "E-Cockpit Integration",
+    items: [
+      "Seamless integration of Linux-based digital instrument clusters with Android-powered infotainment systems.",
+      "Capacitive touchscreen interfaces delivering intuitive, tablet-like user experiences."
+    ]
+  },
+  {
+    title: "Hybrid & Local Dimming Displays",
+    items: [
+      "Hybrid display technologies (TFT + Segment LCD) providing flexible and cost-effective display solutions.",
+      "Local dimming technology for improved contrast, enhanced visibility, and optimized power efficiency."
+    ]
+  },
+  {
+    title: "Flexible Display Architecture",
+    items: [
+      "Display solutions ranging from 2.4\" to 12.3\" to suit diverse vehicle platforms.",
+      "Modular display architectures designed for passenger vehicles, commercial vehicles, ADAS, and off-highway applications."
+    ]
+  },
+  {
+    title: "Advanced Vision Systems",
+    items: [
+      "Digital Side View E-Mirror systems that reduce blind spots through high-resolution camera feeds.",
+      "Surround View Systems (SVS) providing a complete 360-degree view for improved vehicle awareness.",
+      "Automotive-grade camera solutions supporting multiple resolutions and interface standards."
+    ]
+  },
+  {
+    title: "Driver Monitoring & Assistance",
+    items: [
+      "AI-powered Driver Monitoring Systems (DMS) integrated into digital instrument clusters.",
+      "Real-time alerts for driver drowsiness, distraction, and occupancy monitoring to enhance road safety."
+    ]
+  },
+  {
+    title: "Connectivity & Telematics",
+    items: [
+      "Advanced telematics solutions enabling real-time vehicle diagnostics, remote monitoring, and fleet connectivity.",
+      "Support for connected vehicle ecosystems through reliable data communication and integration."
+    ]
+  },
+  {
+    title: "Parking & Safety Systems",
+    items: [
+      "Reverse and front-view camera integration for enhanced maneuverability.",
+      "Radar-assisted predictive warning systems designed to improve collision avoidance and vehicle safety."
+    ]
+  },
+  {
+    title: "Multilingual Audio & Heads-Up Display",
+    items: [
+      "Built-in multilingual voice alerts for clear driver communication.",
+      "Heads-Up Display (HUD) technology projecting critical driving information directly onto the windshield."
+    ]
+  }
+];
+
+export default function TechnologyPage() {
+  return (
+    <div style={{ backgroundColor: "#ffffff", color: "#111111" }}>
+      {/* Dynamic Background Mesh */}
+      <div
+        style={{
+          position: "fixed",
+          top: 0,
+          left: 0,
+          right: 0,
+          bottom: 0,
+          pointerEvents: "none",
+          backgroundImage: "radial-gradient(circle at 50% 15%, rgba(198, 32, 63, 0.04) 0%, transparent 60%)",
+          zIndex: 0
+        }}
+      />
+
+      <main className="relative z-10">
+        
+        {/* HERO SECTION */}
+        <section
+          style={{
+            position: "relative",
+            paddingTop: "6rem",
+            paddingBottom: "4rem",
+            borderBottom: "1px solid rgba(0, 0, 0, 0.08)",
+            backgroundColor: "#ffffff"
+          }}
+        >
+          <div className="padding-global">
+            <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "3rem", alignItems: "center" }}>
+                
+                {/* Left Content */}
+                <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
+                  <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none', alignSelf: 'flex-start' }}>
+                    <div className="icon-embed-custom w-embed">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+                        <circle cx={2} cy={2} r={2} fill="currentColor" />
+                      </svg>
+                    </div>
+                    <div className="t-label-1-rg text-weight-semibold">TECHNOLOGY</div>
+                  </div>
+
+                  <h1
+                    data-reveal="true"
+                    style={{
+                      fontSize: "clamp(2.5rem, 5vw, 4rem)",
+                      fontWeight: 800,
+                      lineHeight: 1.1,
+                      letterSpacing: "-0.02em",
+                      color: "#111111",
+                      margin: 0
+                    }}
+                  >
+                    Technology Leadership <br />
+                    <span style={{ color: "#C6203F" }}>& Innovation At IIL</span>
+                  </h1>
+
+                  <p
+                    data-reveal="true"
+                    style={{
+                      fontSize: "1.25rem",
+                      lineHeight: 1.6,
+                      color: "rgba(17, 17, 17, 0.75)",
+                      maxWidth: "780px",
+                      margin: 0
+                    }}
+                  >
+                    At Indication Instruments Ltd. (IIL), our focus is on delivering next-generation technology solutions for automotive and industrial applications. With nearly five decades of experience, we continue to evolve by integrating advanced digital systems, smarter interfaces, and intelligent safety technologies into our products. Our commitment to innovation is reflected in our new infrastructure, global partnerships, and forward-looking vision.
+                  </p>
+                </div>
+
+                {/* Right Video Showcase */}
+                <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
+                  <div
+                    style={{
+                      position: "relative",
+                      borderRadius: "16px",
+                      overflow: "hidden",
+                      border: "1px solid rgba(0, 0, 0, 0.08)",
+                      backgroundColor: "#ffffff",
+                      boxShadow: "0 8px 24px rgba(0, 0, 0, 0.06)",
+                      aspectRatio: "16/9"
+                    }}
+                  >
+                    <video 
+                      src="/assets/indication video.mp4" 
+                      autoPlay 
+                      muted 
+                      loop 
+                      playsInline 
+                      style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                    ></video>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* FUNCTIONAL SAFETY SECTION */}
+        <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#fbfcfd" }}>
+          <div className="padding-global">
+            <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "center" }}>
+                
+                {/* Left Content */}
+                <div>
+                  <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1rem" }}>
+                    <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
+                      <div className="icon-embed-custom w-embed">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+                          <circle cx={2} cy={2} r={2} fill="currentColor" />
+                        </svg>
+                      </div>
+                      <div className="t-label-1-rg text-weight-semibold">CYBERSECURITY</div>
+                    </div>
+                  </div>
+                  <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginBottom: "1.5rem", lineHeight: 1.2, color: "#111111" }}>
+                    Strengthening Functional Safety & Cybersecurity
+                  </h2>
+                  <div style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.05rem", lineHeight: 1.7, display: "flex", flexDirection: "column", gap: "1.25rem" }}>
+                    <p>
+                      We have finalized a strategic tie-up with a global partner specializing in cybersecurity and functional safety, enhancing our readiness for ISO 26262 and UNECE WP.29 compliance.
+                    </p>
+                  </div>
+                </div>
+
+                {/* Right Image */}
+                <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
+                  <div style={{ position: "relative", borderRadius: "16px", overflow: "hidden", border: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff", boxShadow: "0 8px 24px rgba(0, 0, 0, 0.06)", aspectRatio: "4/3" }}>
+                    <img src="/assets/security image.jpg" alt="Functional Safety & Cybersecurity" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ADVANCED DESIGN INFRASTRUCTURE SECTION */}
+        <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff" }}>
+          <div className="padding-global">
+            <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "center" }}>
+                
+                {/* Left Image */}
+                <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", order: 2 }}>
+                  <div style={{ position: "relative", borderRadius: "16px", overflow: "hidden", border: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff", boxShadow: "0 8px 24px rgba(0, 0, 0, 0.06)", aspectRatio: "4/3" }}>
+                    <img src="/assets/3d modelling.png" alt="Advanced Design Infrastructure" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                  </div>
+                </div>
+
+                {/* Right Content */}
+                <div style={{ order: 1 }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1rem" }}>
+                    <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
+                      <div className="icon-embed-custom w-embed">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+                          <circle cx={2} cy={2} r={2} fill="currentColor" />
+                        </svg>
+                      </div>
+                      <div className="t-label-1-rg text-weight-semibold">INFRASTRUCTURE</div>
+                    </div>
+                  </div>
+                  <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginBottom: "1.5rem", lineHeight: 1.2, color: "#111111" }}>
+                    Advanced Design Infrastructure
+                  </h2>
+                  <div style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.05rem", lineHeight: 1.7, display: "flex", flexDirection: "column", gap: "1.25rem" }}>
+                    <p>
+                      Fully equipped design labs, CAD stations, embedded software tools, modelling machines, and simulation environments for:
+                    </p>
+                    <ul style={{ paddingLeft: "1.25rem", margin: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+                      <li>3D mechanical modeling</li>
+                      <li>PCB design</li>
+                      <li>Embedded Software requirements development, software testing (black-box & white box), and SDLC management</li>
+                      <li>RPT development and design verification by physical modelling</li>
+                      <li>Signal integrity and reliability simulation</li>
+                      <li>UI/UX and graphic design</li>
+                      <li>Embedded software development with AUTOSAR and ASPICE level 2 compliance</li>
+                    </ul>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* SMART PROCESS TECHNOLOGIES SECTION */}
+        <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#fbfcfd" }}>
+          <div className="padding-global">
+            <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "center" }}>
+                
+                {/* Left Content */}
+                <div>
+                  <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1rem" }}>
+                    <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
+                      <div className="icon-embed-custom w-embed">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+                          <circle cx={2} cy={2} r={2} fill="currentColor" />
+                        </svg>
+                      </div>
+                      <div className="t-label-1-rg text-weight-semibold">MANUFACTURING</div>
+                    </div>
+                  </div>
+                  <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginBottom: "1.5rem", lineHeight: 1.2, color: "#111111" }}>
+                    Smart Process Technologies
+                  </h2>
+                  <div style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.05rem", lineHeight: 1.7, display: "flex", flexDirection: "column", gap: "1.25rem" }}>
+                    <ul style={{ paddingLeft: "1.25rem", margin: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+                      <li>Our state-of-the-art SMT (Surface Mount Technology) line ensures high precision, scalability, and traceability in PCB assembly, achieving near-zero rejection rates across high-mix production.</li>
+                      <li>Integrated robotic test rigs for simulation of mechanical operations.</li>
+                      <li>Vision-based testing rigs for display, telltale, and assembly verification.</li>
+                      <li>QR code integration across all critical components for traceability.</li>
+                      <li>Use of poka-yoke (error-proofing) mechanisms across assembly lines.</li>
+                      <li>Automated calibration and validation for critical sensor components.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                {/* Right Image */}
+                <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
+                  <div style={{ position: "relative", borderRadius: "16px", overflow: "hidden", border: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff", boxShadow: "0 8px 24px rgba(0, 0, 0, 0.06)", aspectRatio: "4/3" }}>
+                    <img src="/assets/lab.png" alt="Smart Process Technologies" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ADVANCED TESTING & VALIDATION SECTION */}
+        <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff" }}>
+          <div className="padding-global">
+            <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "center" }}>
+                
+                {/* Left Image */}
+                <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", order: 2 }}>
+                  <div style={{ position: "relative", borderRadius: "16px", overflow: "hidden", border: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff", boxShadow: "0 8px 24px rgba(0, 0, 0, 0.06)", aspectRatio: "4/3" }}>
+                    <img src="/assets/testing.png" alt="Advanced Testing & Validation" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                  </div>
+                </div>
+
+                {/* Right Content */}
+                <div style={{ order: 1 }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1rem" }}>
+                    <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
+                      <div className="icon-embed-custom w-embed">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+                          <circle cx={2} cy={2} r={2} fill="currentColor" />
+                        </svg>
+                      </div>
+                      <div className="t-label-1-rg text-weight-semibold">VALIDATION</div>
+                    </div>
+                  </div>
+                  <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginBottom: "1.5rem", lineHeight: 1.2, color: "#111111" }}>
+                    Advanced Testing & Validation
+                  </h2>
+                  <div style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.05rem", lineHeight: 1.7, display: "flex", flexDirection: "column", gap: "1.25rem" }}>
+                    <ul style={{ paddingLeft: "1.25rem", margin: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+                      <li>In-house environmental chambers, thermal/vibration testing, and endurance cycling.</li>
+                      <li>Full EMI/EMC compliance testing.</li>
+                      <li>In-house HIL, SIL, and regression testing labs with test automation.</li>
+                      <li>Use of Azure DevOps and GIT (Azure Cloud) for software lifecycle & version control.</li>
+                    </ul>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* TEAM & STRATEGY GRID */}
+        <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#fbfcfd" }}>
+          <div className="padding-global">
+            <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "flex-start" }}>
+                
+                {/* Column 1: Footprint & Expansion */}
+                <div style={{ display: "flex", flexDirection: "column", gap: "2rem" }}>
+                  <div>
+                    <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1rem" }}>
+                      <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
+                        <div className="icon-embed-custom w-embed">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+                            <circle cx={2} cy={2} r={2} fill="currentColor" />
+                          </svg>
+                        </div>
+                        <div className="t-label-1-rg text-weight-semibold">FOOTPRINT</div>
+                      </div>
+                    </div>
+                    <h2 style={{ fontSize: "2rem", fontWeight: 700, marginBottom: "1.5rem", lineHeight: 1.2, color: "#111111" }}>
+                      Expanding Technology Footprint
+                    </h2>
+                    <ul style={{ paddingLeft: "1.25rem", margin: 0, display: "flex", flexDirection: "column", gap: "1rem", color: "rgba(17, 17, 17, 0.75)", fontSize: "1.05rem", lineHeight: 1.7 }}>
+                      <li>We have recently launched our Advanced Technology Centre in Bengaluru, with a focused mandate on ADAS, computer vision, intelligent sensing, embedded systems, automotive clusters, and displays.</li>
+                      <li>Our Engineering & Technology Centre (Faridabad), now operating at near full capacity of 100 engineers and forming a core part of our long-term innovation engine, has been a longstanding pillar of innovation. We are currently expanding it to accommodate 50% more engineers.</li>
+                    </ul>
+                  </div>
+
+                  {/* Team Members */}
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(140px, 1fr))", gap: "1.5rem", marginTop: "1rem" }}>
+                    <div style={{ backgroundColor: "#ffffff", borderRadius: "12px", border: "1px solid rgba(0,0,0,0.08)", padding: "1.5rem", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", boxShadow: "0 4px 12px rgba(0,0,0,0.03)" }}>
+                      <img src="/assets/exp1.png" alt="Chief Technology Officer" style={{ width: "100%", maxWidth: "120px", aspectRatio: "1/1", objectFit: "contain", marginBottom: "1rem" }} />
+                    </div>
+                    <div style={{ backgroundColor: "#ffffff", borderRadius: "12px", border: "1px solid rgba(0,0,0,0.08)", padding: "1.5rem", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", boxShadow: "0 4px 12px rgba(0,0,0,0.03)" }}>
+                      <img src="/assets/exp2.png" alt="Head of Technology Centre" style={{ width: "100%", maxWidth: "120px", aspectRatio: "1/1", objectFit: "contain", marginBottom: "1rem" }} />
+                    </div>
+                  </div>
+                </div>
+
+                {/* Column 2: Advisory & Strategy */}
+                <div style={{ display: "flex", flexDirection: "column", gap: "2rem" }}>
+                  <div>
+                    <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1rem" }}>
+                      <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
+                        <div className="icon-embed-custom w-embed">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+                            <circle cx={2} cy={2} r={2} fill="currentColor" />
+                          </svg>
+                        </div>
+                        <div className="t-label-1-rg text-weight-semibold">ADVISORY</div>
+                      </div>
+                    </div>
+                    <h2 style={{ fontSize: "2rem", fontWeight: 700, marginBottom: "1.5rem", lineHeight: 1.2, color: "#111111" }}>
+                      Technology Strategy Advisory
+                    </h2>
+                    <p style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.05rem", lineHeight: 1.7, margin: 0 }}>
+                      We have appointed Peter Osterberg, an internationally respected former Tier-1 executive with expertise in vehicle electronics and software platforms, as our Technology Strategy Consultant, to help formulate our long-term technology and product roadmap.
+                    </p>
+                  </div>
+
+                  {/* Advisory Member */}
+                  <div style={{ display: "grid", gridTemplateColumns: "1fr", maxWidth: "240px", marginTop: "1rem" }}>
+                    <div style={{ backgroundColor: "#ffffff", borderRadius: "12px", border: "1px solid rgba(0,0,0,0.08)", padding: "1.5rem", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", boxShadow: "0 4px 12px rgba(0,0,0,0.03)" }}>
+                      <img src="/assets/strat1.png" alt="Technology Strategy Consultant" style={{ width: "100%", maxWidth: "160px", aspectRatio: "1/1", objectFit: "contain", marginBottom: "1rem" }} />
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* CAPABILITIES SECTION (PORTFOLIO) */}
+        <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#ffffff" }}>
+          <div className="padding-global">
+            <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
+              <div style={{ marginBottom: "3rem", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "0.5rem" }}>
+                <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
+                  <div className="icon-embed-custom w-embed text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+                      <circle cx={2} cy={2} r={2} fill="currentColor" />
+                    </svg>
+                  </div>
+                  <div className="t-label-1-rg text-weight-semibold text-white">SYSTEM</div>
+                </div>
+                <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginTop: "0.5rem", color: "#111111", textTransform: "none" }}>
+                  Smart Connected & Safe Automotive System
+                </h2>
+                <p style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.15rem", lineHeight: 1.6, maxWidth: "800px", marginTop: "0.5rem" }}>
+                  Our technology roadmap is built around the future of mobility—creating connected, intelligent, safe, and user-centric solutions. We develop advanced display, sensing, connectivity, and driver assistance technologies that enable smarter cockpits and safer vehicles.
+                </p>
+              </div>
+
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))", gap: "2rem" }}>
+                {capabilitiesData.map((cap, idx) => (
+                  <div key={idx} style={{
+                    background: "linear-gradient(180deg, #ffffff 0%, #fffcfd 100%)",
+                    border: "1px solid rgba(198, 32, 63, 0.1)",
+                    borderRadius: "24px",
+                    padding: "2.5rem",
+                    display: "flex",
+                    flexDirection: "column",
+                    height: "100%",
+                    boxShadow: "0 10px 40px rgba(0, 0, 0, 0.03)"
+                  }}>
+                    <div>
+                      <h3 style={{ fontSize: "1.2rem", fontWeight: 700, marginBottom: "1rem", color: "#111111", letterSpacing: "-0.3px" }}>
+                        {idx + 1}. {cap.title}
+                      </h3>
+                      <ul style={{ paddingLeft: "1.25rem", color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.7, margin: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+                        {cap.items.map((item, i) => (
+                          <li key={i}>{item}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+                ))}
+
+                {/* Advanced Level Sensing (Item 9) handled separately for length */}
+                <div style={{
+                  background: "linear-gradient(180deg, #ffffff 0%, #fffcfd 100%)",
+                  border: "1px solid rgba(198, 32, 63, 0.1)",
+                  borderRadius: "24px",
+                  padding: "2.5rem",
+                  display: "flex",
+                  flexDirection: "column",
+                  height: "100%",
+                  gridColumn: "1 / -1",
+                  boxShadow: "0 10px 40px rgba(0, 0, 0, 0.03)"
+                }}>
+                  <div>
+                    <h3 style={{ fontSize: "1.2rem", fontWeight: 700, marginBottom: "1rem", color: "#111111", letterSpacing: "-0.3px" }}>
+                      9. Advanced Level Sensing & Sensor Technologies
+                    </h3>
+                    <p style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "0.95rem", marginBottom: "1rem" }}>High-precision sensing solutions for automotive and industrial applications, including:</p>
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1rem" }}>
+                      <ul style={{ paddingLeft: "1.25rem", color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.7, margin: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+                        <li>Capacitive, inductive, and reed-switch technologies for measuring fluid levels.</li>
+                        <li>Radar sensors for object detection and predictive safety applications.</li>
+                        <li>LiDAR technology for high-resolution 3D environmental mapping.</li>
+                        <li>Rain and Light Sensors (RLS) for automatic headlamp and wiper control.</li>
+                      </ul>
+                      <ul style={{ paddingLeft: "1.25rem", color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.7, margin: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+                        <li>Automotive-grade camera systems supporting surround view, driver monitoring.</li>
+                        <li>Tire Pressure Monitoring Systems (TPMS) for continuous tire pressure monitoring.</li>
+                        <li>Urea Quality Sensors for SCR systems and emission compliance.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  );
+}
