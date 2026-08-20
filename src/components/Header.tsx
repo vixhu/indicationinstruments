@@ -31,6 +31,18 @@ export default function Header() {
           data-distance="-2em"
         >
           <style dangerouslySetInnerHTML={{ __html: `
+            .navbar14_dropdown-link {
+              background-color: rgba(0, 0, 0, 0.08) !important;
+            }
+            .navbar14_dropdown-link:hover {
+              background-color: #C6203F !important;
+            }
+            .navbar14_dropdown-list.w--open a span {
+              color: #111111 !important;
+            }
+            .navbar14_dropdown-link:hover span {
+              color: #111111 !important;
+            }
             @media (max-width: 991px) {
               .navbar14_component {
                 position: relative !important;
