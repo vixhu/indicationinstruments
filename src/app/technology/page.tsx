@@ -346,10 +346,10 @@ export default function TechnologyPage() {
         <section style={{ padding: "5rem 0", borderBottom: "1px solid rgba(0, 0, 0, 0.08)", backgroundColor: "#fbfcfd" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "flex-start" }}>
+              <div style={{ display: "flex", flexDirection: "column", gap: "5rem" }}>
                 
                 {/* Column 1: Footprint & Expansion */}
-                <div style={{ display: "flex", flexDirection: "column", gap: "2rem" }}>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "flex-start" }}>
                   <div>
                     <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1rem" }}>
                       <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
@@ -380,18 +380,30 @@ export default function TechnologyPage() {
                   </div>
 
                   {/* Team Members */}
-                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(140px, 1fr))", gap: "1.5rem", marginTop: "1rem" }}>
-                    <div style={{ backgroundColor: "#ffffff", borderRadius: "12px", border: "1px solid rgba(0,0,0,0.08)", padding: "1.5rem", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", boxShadow: "0 4px 12px rgba(0,0,0,0.03)" }}>
-                      <img src="/assets/technology%20page/exp1.png" alt="Chief Technology Officer" style={{ width: "100%", maxWidth: "120px", aspectRatio: "1/1", objectFit: "contain", marginBottom: "1rem" }} />
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "2rem" }}>
+                    <div style={{ backgroundColor: "#ffffff", borderRadius: "16px", border: "1px solid rgba(0,0,0,0.08)", overflow: "hidden", display: "flex", flexDirection: "column", boxShadow: "0 4px 20px rgba(0,0,0,0.04)" }}>
+                      <div style={{ width: "100%", height: "220px", overflow: "hidden", backgroundColor: "rgba(198, 32, 63, 0.05)" }}>
+                        <img src="/assets/technology%20page/exp1.png" alt="Chief Technology Officer" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                      </div>
+                      <div style={{ padding: "1.5rem", textAlign: "center" }}>
+                        <div style={{ fontSize: "1.1rem", fontWeight: 700, color: "#111111" }}>Leadership</div>
+                        <div style={{ fontSize: "0.85rem", color: "#C6203F", fontWeight: 700, marginTop: "0.3rem", textTransform: "uppercase", letterSpacing: "0.5px" }}>Chief Technology Officer</div>
+                      </div>
                     </div>
-                    <div style={{ backgroundColor: "#ffffff", borderRadius: "12px", border: "1px solid rgba(0,0,0,0.08)", padding: "1.5rem", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", boxShadow: "0 4px 12px rgba(0,0,0,0.03)" }}>
-                      <img src="/assets/technology%20page/exp2.png" alt="Head of Technology Centre" style={{ width: "100%", maxWidth: "120px", aspectRatio: "1/1", objectFit: "contain", marginBottom: "1rem" }} />
+                    <div style={{ backgroundColor: "#ffffff", borderRadius: "16px", border: "1px solid rgba(0,0,0,0.08)", overflow: "hidden", display: "flex", flexDirection: "column", boxShadow: "0 4px 20px rgba(0,0,0,0.04)" }}>
+                      <div style={{ width: "100%", height: "220px", overflow: "hidden", backgroundColor: "rgba(198, 32, 63, 0.05)" }}>
+                        <img src="/assets/technology%20page/exp2.png" alt="Head of Technology Centre" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                      </div>
+                      <div style={{ padding: "1.5rem", textAlign: "center" }}>
+                        <div style={{ fontSize: "1.1rem", fontWeight: 700, color: "#111111" }}>Leadership</div>
+                        <div style={{ fontSize: "0.85rem", color: "#C6203F", fontWeight: 700, marginTop: "0.3rem", textTransform: "uppercase", letterSpacing: "0.5px" }}>Head of Tech Centre</div>
+                      </div>
                     </div>
                   </div>
                 </div>
 
                 {/* Column 2: Advisory & Strategy */}
-                <div style={{ display: "flex", flexDirection: "column", gap: "2rem" }}>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "flex-start" }}>
                   <div>
                     <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1rem" }}>
                       <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
@@ -412,9 +424,15 @@ export default function TechnologyPage() {
                   </div>
 
                   {/* Advisory Member */}
-                  <div style={{ display: "grid", gridTemplateColumns: "1fr", maxWidth: "240px", marginTop: "1rem" }}>
-                    <div style={{ backgroundColor: "#ffffff", borderRadius: "12px", border: "1px solid rgba(0,0,0,0.08)", padding: "1.5rem", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", boxShadow: "0 4px 12px rgba(0,0,0,0.03)" }}>
-                      <img src="/assets/technology%20page/strat1.png" alt="Technology Strategy Consultant" style={{ width: "100%", maxWidth: "160px", aspectRatio: "1/1", objectFit: "contain", marginBottom: "1rem" }} />
+                  <div style={{ display: "grid", gridTemplateColumns: "1fr", maxWidth: "260px" }}>
+                    <div style={{ backgroundColor: "#ffffff", borderRadius: "16px", border: "1px solid rgba(0,0,0,0.08)", overflow: "hidden", display: "flex", flexDirection: "column", boxShadow: "0 4px 20px rgba(0,0,0,0.04)" }}>
+                      <div style={{ width: "100%", height: "220px", overflow: "hidden", backgroundColor: "rgba(198, 32, 63, 0.05)" }}>
+                        <img src="/assets/technology%20page/strat1.png" alt="Technology Strategy Consultant" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                      </div>
+                      <div style={{ padding: "1.5rem", textAlign: "center" }}>
+                        <div style={{ fontSize: "1.1rem", fontWeight: 700, color: "#111111" }}>Peter Osterberg</div>
+                        <div style={{ fontSize: "0.85rem", color: "#C6203F", fontWeight: 700, marginTop: "0.3rem", textTransform: "uppercase", letterSpacing: "0.5px" }}>Strategy Consultant</div>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -445,25 +463,28 @@ export default function TechnologyPage() {
                 </p>
               </div>
 
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))", gap: "2rem" }}>
+              <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", maxWidth: "960px" }}>
                 {capabilitiesData.map((cap, idx) => (
                   <div key={idx} style={{
-                    background: "linear-gradient(180deg, #ffffff 0%, #fffcfd 100%)",
-                    border: "1px solid rgba(198, 32, 63, 0.1)",
-                    borderRadius: "24px",
-                    padding: "2.5rem",
+                    backgroundColor: "#ffffff",
+                    border: "1px solid rgba(0, 0, 0, 0.08)",
+                    borderRadius: "12px",
+                    padding: "2rem",
                     display: "flex",
-                    flexDirection: "column",
-                    height: "100%",
-                    boxShadow: "0 10px 40px rgba(0, 0, 0, 0.03)"
+                    flexDirection: "column"
                   }}>
                     <div>
-                      <h3 style={{ fontSize: "1.2rem", fontWeight: 700, marginBottom: "1rem", color: "#111111", letterSpacing: "-0.3px" }}>
+                      <h3 style={{ fontSize: "1.2rem", fontWeight: 700, marginBottom: "1.25rem", color: "#111111", letterSpacing: "-0.3px" }}>
                         {idx + 1}. {cap.title}
                       </h3>
-                      <ul style={{ paddingLeft: "1.25rem", color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.7, margin: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+                      <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.75rem" }}>
                         {cap.items.map((item, i) => (
-                          <li key={i}>{item}</li>
+                          <li key={i} style={{ display: "flex", alignItems: "flex-start", gap: "0.5rem", fontSize: "0.95rem", color: "rgba(17,17,17,0.75)", lineHeight: 1.6 }}>
+                            <div style={{ flexShrink: 0, marginTop: "0.15rem", color: "#C6203F" }}>
+                              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </div>
+                            <span>{item}</span>
+                          </li>
                         ))}
                       </ul>
                     </div>
@@ -472,34 +493,36 @@ export default function TechnologyPage() {
 
                 {/* Advanced Level Sensing (Item 9) handled separately for length */}
                 <div style={{
-                  background: "linear-gradient(180deg, #ffffff 0%, #fffcfd 100%)",
-                  border: "1px solid rgba(198, 32, 63, 0.1)",
-                  borderRadius: "24px",
-                  padding: "2.5rem",
+                  backgroundColor: "#ffffff",
+                  border: "1px solid rgba(0, 0, 0, 0.08)",
+                  borderRadius: "12px",
+                  padding: "2rem",
                   display: "flex",
-                  flexDirection: "column",
-                  height: "100%",
-                  gridColumn: "1 / -1",
-                  boxShadow: "0 10px 40px rgba(0, 0, 0, 0.03)"
+                  flexDirection: "column"
                 }}>
                   <div>
                     <h3 style={{ fontSize: "1.2rem", fontWeight: 700, marginBottom: "1rem", color: "#111111", letterSpacing: "-0.3px" }}>
                       9. Advanced Level Sensing & Sensor Technologies
                     </h3>
-                    <p style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "0.95rem", marginBottom: "1rem" }}>High-precision sensing solutions for automotive and industrial applications, including:</p>
-                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "1rem" }}>
-                      <ul style={{ paddingLeft: "1.25rem", color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.7, margin: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
-                        <li>Capacitive, inductive, and reed-switch technologies for measuring fluid levels.</li>
-                        <li>Radar sensors for object detection and predictive safety applications.</li>
-                        <li>LiDAR technology for high-resolution 3D environmental mapping.</li>
-                        <li>Rain and Light Sensors (RLS) for automatic headlamp and wiper control.</li>
-                      </ul>
-                      <ul style={{ paddingLeft: "1.25rem", color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.7, margin: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
-                        <li>Automotive-grade camera systems supporting surround view, driver monitoring.</li>
-                        <li>Tire Pressure Monitoring Systems (TPMS) for continuous tire pressure monitoring.</li>
-                        <li>Urea Quality Sensors for SCR systems and emission compliance.</li>
-                      </ul>
-                    </div>
+                    <p style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "0.95rem", marginBottom: "1.5rem" }}>High-precision sensing solutions for automotive and industrial applications, including:</p>
+                    <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.75rem" }}>
+                      {[
+                        "Capacitive, inductive, and reed-switch technologies for measuring fluid levels.",
+                        "Radar sensors for object detection and predictive safety applications.",
+                        "LiDAR technology for high-resolution 3D environmental mapping.",
+                        "Rain and Light Sensors (RLS) for automatic headlamp and wiper control.",
+                        "Automotive-grade camera systems supporting surround view, driver monitoring.",
+                        "Tire Pressure Monitoring Systems (TPMS) for continuous tire pressure monitoring.",
+                        "Urea Quality Sensors for SCR systems and emission compliance."
+                      ].map((item, i) => (
+                        <li key={i} style={{ display: "flex", alignItems: "flex-start", gap: "0.5rem", fontSize: "0.95rem", color: "rgba(17,17,17,0.75)", lineHeight: 1.6 }}>
+                          <div style={{ flexShrink: 0, marginTop: "0.15rem", color: "#C6203F" }}>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                          </div>
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 </div>
 
