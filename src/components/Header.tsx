@@ -8,6 +8,7 @@ export default function Header() {
 
   return (
     <>
+      <div className="navbar14_mobile-spacer" aria-hidden="true" />
       <div
           data-animation="default"
           data-reveal-group
@@ -43,13 +44,25 @@ export default function Header() {
             .navbar14_dropdown-link:hover span {
               color: #111111 !important;
             }
+            .navbar14_mobile-spacer {
+              display: none;
+            }
             @media (max-width: 991px) {
+              .navbar14_mobile-spacer {
+                display: block;
+                height: 88px;
+              }
               .navbar14_component {
-                position: relative !important;
+                position: fixed !important;
+                top: 0 !important;
+                left: 0 !important;
+                right: 0 !important;
+                width: 100% !important;
+                z-index: 99999 !important;
               }
               .navbar14_container {
                 justify-content: flex-end !important;
-                min-height: 80px !important;
+                min-height: 88px !important;
                 position: static !important;
               }
               .navbar14_logo-link,
@@ -65,6 +78,10 @@ export default function Header() {
               .navbar14_logo {
                 display: block !important;
                 margin: 0 auto !important;
+                width: auto !important;
+                height: 56px !important;
+                max-height: 56px !important;
+                max-width: none !important;
               }
               .navbar14_button-wrapper {
                 display: none !important;
@@ -131,8 +148,9 @@ export default function Header() {
                 alt="Indication Instruments Logo"
                 className="navbar14_logo"
                 style={{
-                  maxHeight: "60px",
                   width: "auto",
+                  height: "56px",
+                  maxHeight: "56px",
                   objectFit: "contain",
                 }}
               />

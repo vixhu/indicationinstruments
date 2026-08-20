@@ -73,7 +73,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
           display: "flex",
           alignItems: "center",
           justifyContent: "flex-end",
-          minHeight: "80px",
+          minHeight: "88px",
           padding: "0 1.25rem",
           borderBottom: "1px solid rgba(0,0,0,0.08)",
           flexShrink: 0,
@@ -83,8 +83,9 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
           src="/assets/indication/logo.png"
           alt="Indication Instruments Logo"
           style={{
-            maxHeight: "48px",
             width: "auto",
+            height: "56px",
+            maxHeight: "56px",
             objectFit: "contain",
             position: "absolute",
             left: "50%",
