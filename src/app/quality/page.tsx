@@ -303,7 +303,7 @@ export default function QualityPage() {
                           backgroundColor: "rgba(198, 32, 63, 0.08)",
                           padding: "0.3rem 0.75rem",
                           borderRadius: "20px",
-                          fontFamily: "var(--font-geist-mono, monospace)",
+                          fontFamily: "var(--font-sans, sans-serif)",
                           letterSpacing: "0.05em",
                         }}
                       >

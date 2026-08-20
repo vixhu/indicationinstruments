@@ -367,7 +367,7 @@ export default function MarketsPage() {
                       style={{
                         color: "#C6203F",
                         marginRight: "0.4rem",
-                        fontFamily: "var(--font-geist-mono, monospace)",
+                        fontFamily: "var(--font-sans, sans-serif)",
                       }}
                     >
                       {m.index}
@@ -429,7 +429,7 @@ export default function MarketsPage() {
                 >
                   <div
                     style={{
-                      fontFamily: "var(--font-geist-mono, monospace)",
+                      fontFamily: "var(--font-sans, sans-serif)",
                       fontSize: "0.85rem",
                       color: "#C6203F",
                       letterSpacing: "0.14em",
