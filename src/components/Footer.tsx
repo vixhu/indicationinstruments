@@ -576,7 +576,7 @@ export default function Footer() {
                 target="_blank"
                 className="basic-link"
               >
-                X
+                Viswajith
               </a>
             </div>
           </div>
