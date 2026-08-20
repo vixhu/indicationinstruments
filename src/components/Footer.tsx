@@ -566,7 +566,7 @@ export default function Footer() {
         >
           <div className="is-date" style={{ display: "flex", flexDirection: "row", flexWrap: "wrap", gap: "0.5rem", paddingBottom: "2rem" }}>
             <div className="opacity-40 t-paragraph-4-rg">
-              © <span className="copyright-year">2026</span> Indication. All
+              © <span className="copyright-year">2026</span> Indication Instruments. All
               Rights Reserved.
             </div>
             <div className="opacity-40 t-paragraph-4-rg">
