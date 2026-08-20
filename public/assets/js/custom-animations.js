@@ -110,7 +110,8 @@ setTimeout(() => {
 
     on: {
       init: positionArrows,
-      slideChange: positionArrows,
+      slideChangeTransitionEnd: positionArrows,
+      transitionEnd: positionArrows,
       resize: positionArrows,
     }
   });
