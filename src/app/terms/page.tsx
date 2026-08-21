@@ -239,7 +239,7 @@ export default function TermsPage() {
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
               <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
-                <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none', alignSelf: 'flex-start' }}>
+                <div className="label is-black" data-reveal="true" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none', alignSelf: 'flex-start' }}>
                   <div className="icon-embed-custom w-embed">
                     <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
                       <circle cx={2} cy={2} r={2} fill="currentColor" />
@@ -249,6 +249,7 @@ export default function TermsPage() {
                 </div>
 
                 <h1
+                  data-reveal="true"
                   style={{
                     fontSize: "clamp(2.5rem, 5vw, 4rem)",
                     fontWeight: 800,
@@ -262,6 +263,7 @@ export default function TermsPage() {
                 </h1>
 
                 <div
+                  data-reveal="true"
                   style={{
                     display: "flex",
                     flexWrap: "wrap",
