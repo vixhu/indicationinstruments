@@ -102,7 +102,7 @@ export default function QualityPage() {
       <section
         style={{
           position: "relative",
-          paddingTop: "6.5rem",
+          paddingTop: "3.5rem",
           paddingBottom: "2.5rem",
           backgroundColor: "#ffffff",
           borderBottom: "1px solid rgba(0, 0, 0, 0.08)",
