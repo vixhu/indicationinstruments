@@ -88,11 +88,19 @@ const returnsData = [
 export default function AnnualReturnsPage() {
   return (
     <div style={{ backgroundColor: "#ffffff", color: "#111111", minHeight: "100vh" }}>
+      <style>{`
+        @media screen and (max-width: 991px) {
+          .returns-hero-section {
+            padding-top: 2.5rem !important;
+          }
+        }
+      `}</style>
       {/* 1. Hero Section */}
       <section
+        className="returns-hero-section"
         style={{
           position: "relative",
-          paddingTop: "3.5rem",
+          paddingTop: "6.5rem",
           paddingBottom: "2.5rem",
           backgroundColor: "#ffffff",
           borderBottom: "1px solid rgba(0, 0, 0, 0.08)",

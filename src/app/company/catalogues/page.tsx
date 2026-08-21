@@ -29,7 +29,7 @@ export default function CataloguesPage() {
         className="catalogues-hero-section"
         style={{
           position: "relative",
-          paddingTop: "3.5rem",
+          paddingTop: "6.5rem",
           paddingBottom: "2.5rem",
           backgroundColor: "#ffffff",
           borderBottom: "1px solid rgba(0, 0, 0, 0.08)",

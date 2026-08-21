@@ -32,9 +32,18 @@ export default function CareersPage() {
         }}
       />
 
+      <style>{`
+        @media screen and (max-width: 991px) {
+          .careers-main-hero {
+            padding-top: 3.5rem !important;
+            padding-bottom: 3.5rem !important;
+          }
+        }
+      `}</style>
       <main className="relative z-10">
         {/* HERO SECTION */}
         <section
+          className="careers-main-hero"
           style={{
             position: "relative",
             paddingTop: "10rem",

@@ -36,78 +36,141 @@ export default function JobDetailsPage({ params }: { params: Promise<{ slug: str
 
   return (
     <div style={{ backgroundColor: "#ffffff", color: "#111111", minHeight: "100vh" }}>
-      <section style={{ padding: "4rem 0 8rem 0" }}>
-        <div className="padding-global">
-          <div className="container-large" style={{ maxWidth: "1300px", margin: "0 auto" }}>
-            
-            <div style={{ display: "grid", gridTemplateColumns: "1fr", gap: "4rem", alignItems: "start" }}>
-              {/* Responsive layout: we'll use a media query trick or just standard grid layout */}
-              <style>{`
-                @media (min-width: 992px) {
-                  .job-details-grid {
-                    display: grid;
-                    grid-template-columns: 1fr 400px;
-                    gap: 8rem;
-                    align-items: start;
-                  }
-                  .sticky-form {
-                    position: sticky;
-                    top: 2rem;
-                    margin-top: 5rem;
-                  }
-                }
-                
-                input[type="file"]::file-selector-button {
-                  background-color: #3b82f6;
-                  color: white;
-                  border: none;
-                  padding: 0.5rem 1rem;
-                  border-radius: 4px;
-                  font-weight: 600;
-                  font-size: 0.85rem;
-                  margin-right: 1rem;
-                  cursor: pointer;
-                  transition: background-color 0.2s;
-                }
-                input[type="file"]::file-selector-button:hover {
-                  background-color: #2563eb;
-                }
-              `}</style>
-              
-              <div className="job-details-grid">
-                
-                {/* Left Column: Job Info */}
-                <div>
-                  {/* Department Label */}
-                  <div style={{ marginTop: "2.5rem", marginBottom: "1.5rem" }}>
-                    <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none', display: 'inline-flex', alignItems: 'center' }}>
-                      <div className="icon-embed-custom w-embed">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-                          <circle cx={2} cy={2} r={2} fill="currentColor" />
-                        </svg>
-                      </div>
-                      <div className="t-label-1-rg text-weight-semibold">
-                        {job.department}
-                      </div>
-                    </div>
+      <style>{`
+        @media screen and (max-width: 991px) {
+          .careers-hero-section {
+            padding-top: 2.5rem !important;
+          }
+          .careers-hero-title {
+            font-size: 2.25rem !important;
+          }
+        }
+        @media (min-width: 992px) {
+          .job-details-grid {
+            display: grid;
+            grid-template-columns: 1fr 400px;
+            gap: 8rem;
+            align-items: start;
+          }
+          .sticky-form {
+            position: sticky;
+            top: 2rem;
+            margin-top: 0;
+          }
+        }
+        
+        input[type="file"]::file-selector-button {
+          background-color: #3b82f6;
+          color: white;
+          border: none;
+          padding: 0.5rem 1rem;
+          border-radius: 4px;
+          font-weight: 600;
+          font-size: 0.85rem;
+          margin-right: 1rem;
+          cursor: pointer;
+          transition: background-color 0.2s;
+        }
+        input[type="file"]::file-selector-button:hover {
+          background-color: #2563eb;
+        }
+      `}</style>
+
+      {/* 1. Hero Section */}
+      <section
+        className="careers-hero-section"
+        style={{
+          position: "relative",
+          paddingTop: "6.5rem",
+          paddingBottom: "2.5rem",
+          backgroundColor: "#ffffff",
+          borderBottom: "1px solid rgba(0, 0, 0, 0.08)",
+          overflow: "hidden",
+        }}
+      >
+        <div style={{ position: "relative", zIndex: 10, width: "100%" }}>
+          <div className="padding-global">
+            <div
+              className="container-large"
+              style={{ maxWidth: "1280px", margin: "0 auto" }}
+            >
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "flex-start",
+                  gap: "1.5rem",
+                  maxWidth: "900px",
+                }}
+              >
+                {/* Red Label Pill */}
+                <div
+                  className="label is-black"
+                  style={{
+                    backgroundColor: "#C6203F",
+                    color: "#ffffff",
+                    border: "none",
+                    alignSelf: "flex-start",
+                  }}
+                >
+                  <div className="icon-embed-custom w-embed">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      height="100%"
+                      viewBox="0 0 4 4"
+                      fill="none"
+                      preserveAspectRatio="xMidYMid meet"
+                      aria-hidden="true"
+                      role="img"
+                    >
+                      <circle cx={2} cy={2} r={2} fill="currentColor" />
+                    </svg>
                   </div>
+                  <div className="t-label-1-rg text-weight-semibold" style={{ textTransform: 'uppercase' }}>
+                    {job.department}
+                  </div>
+                </div>
 
-                  {/* Title */}
-                  <h1 style={{ fontSize: "clamp(2.5rem, 4vw, 3.5rem)", fontWeight: 700, lineHeight: 1.2, color: "#111111", marginBottom: "3rem" }}>
-                    {job.title}
-                  </h1>
+                <h1
+                  data-reveal="true"
+                  className="careers-hero-title"
+                  style={{
+                    fontSize: "clamp(2.5rem, 5vw, 4rem)",
+                    fontWeight: 800,
+                    lineHeight: 1.15,
+                    letterSpacing: "-0.02em",
+                    color: "#111111",
+                    margin: 0,
+                  }}
+                >
+                  {job.title}
+                </h1>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-                  {/* Optional "Career Description" header */}
-                  <h2 style={{ fontSize: "1.5rem", fontWeight: 700, marginBottom: "1.5rem" }}>Career Description</h2>
+      {/* 2. Content Grid Section */}
+      <main className="relative z-10" style={{ padding: "4rem 0 8rem", backgroundColor: "#fbfcfd" }}>
+        <div className="padding-global">
+          <div className="container-large" style={{ maxWidth: "1280px", margin: "0 auto" }}>
+            <div className="job-details-grid">
+              
+              {/* Left Column: Job Info */}
+              <div>
+                {/* Optional "Career Description" header */}
+                <h2 style={{ fontSize: "1.5rem", fontWeight: 700, marginBottom: "1.5rem" }}>Career Description</h2>
 
-                  {job.aboutCompany && (
-                    <>
-                      <h3 style={{ fontSize: "1.25rem", fontWeight: 700, marginBottom: "1rem" }}>About the Company</h3>
-                      <p style={{ fontSize: "1.05rem", lineHeight: 1.8, color: "rgba(17, 17, 17, 0.7)", marginBottom: "2.5rem" }}>
-                        {job.aboutCompany}
-                      </p>
-                    </>
-                  )}
+                {job.aboutCompany && (
+                  <>
+                    <h3 style={{ fontSize: "1.25rem", fontWeight: 700, marginBottom: "1rem" }}>About the Company</h3>
+                    <p style={{ fontSize: "1.05rem", lineHeight: 1.8, color: "rgba(17, 17, 17, 0.7)", marginBottom: "2.5rem" }}>
+                      {job.aboutCompany}
+                    </p>
+                  </>
+                )}
 
                   {job.jobSummary && (
                     <>
@@ -258,12 +321,11 @@ export default function JobDetailsPage({ params }: { params: Promise<{ slug: str
                       </form>
                     )}
                   </div>
-                </div>
               </div>
             </div>
           </div>
         </div>
-      </section>
+      </main>
     </div>
   );
 }

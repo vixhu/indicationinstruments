@@ -99,10 +99,18 @@ export default function QualityPage() {
   return (
     <div style={{ backgroundColor: "#ffffff", color: "#111111", minHeight: "100vh" }}>
       {/* 1. Hero Section */}
+      <style>{`
+        @media screen and (max-width: 991px) {
+          .quality-hero-section {
+            padding-top: 2.5rem !important;
+          }
+        }
+      `}</style>
       <section
+        className="quality-hero-section"
         style={{
           position: "relative",
-          paddingTop: "3.5rem",
+          paddingTop: "6.5rem",
           paddingBottom: "2.5rem",
           backgroundColor: "#ffffff",
           borderBottom: "1px solid rgba(0, 0, 0, 0.08)",
