@@ -1,26 +1,342 @@
-import React from 'react';
+import React from "react";
+import { Metadata } from "next";
 
-export default function Page() {
-  return (
+export const metadata: Metadata = {
+  title: "Terms and Conditions | Veethree (Indication Instruments Limited)",
+  description: "Terms and Conditions for Indication Instruments Limited.",
+};
+
+export default function TermsPage() {
+  const introContent = (
     <>
-      <div>
-        <div className="color-schemes w-embed"><style dangerouslySetInnerHTML={{ __html: "\n/* Color Schemes Controls*/\n<meta name=\"relume-color-schemes\" content=\"false\"/>\n\n  .color-scheme-1 {\n/*All sections should point to Color Scheme 1*/\n\n  }\n\n  .color-scheme-2 {\n    --color-scheme-1--text: var(--color-scheme-2--text);\n    --color-scheme-1--background: var(--color-scheme-2--background);\n    --color-scheme-1--foreground: var(--color-scheme-2--foreground);\n    --color-scheme-1--border: var(--color-scheme-2--border);\n    --color-scheme-1--accent: var(--color-scheme-2--accent);\n  }\n\n  .color-scheme-3 {\n    --color-scheme-1--text: var(--color-scheme-3--text);\n    --color-scheme-1--background: var(--color-scheme-3--background);\n    --color-scheme-1--foreground: var(--color-scheme-3--foreground);\n    --color-scheme-1--border: var(--color-scheme-3--border);\n    --color-scheme-1--accent: var(--color-scheme-3--accent);\n  }\n\n  .color-scheme-4 {\n    --color-scheme-1--text: var(--color-scheme-4--text);\n    --color-scheme-1--background: var(--color-scheme-4--background);\n    --color-scheme-1--foreground: var(--color-scheme-4--foreground);\n    --color-scheme-1--border: var(--color-scheme-4--border);\n    --color-scheme-1--accent: var(--color-scheme-4--accent);\n  }\n\n  .color-scheme-5 {\n    --color-scheme-1--text: var(--color-scheme-5--text);\n    --color-scheme-1--background: var(--color-scheme-5--background);\n    --color-scheme-1--foreground: var(--color-scheme-5--foreground);\n    --color-scheme-1--border: var(--color-scheme-5--border);\n    --color-scheme-1--accent: var(--color-scheme-5--accent);\n  }\n\n  .color-scheme-6 {\n    --color-scheme-1--text: var(--color-scheme-6--text);\n    --color-scheme-1--background: var(--color-scheme-6--background);\n    --color-scheme-1--foreground: var(--color-scheme-6--foreground);\n    --color-scheme-1--border: var(--color-scheme-6--border);\n    --color-scheme-1--accent: var(--color-scheme-6--accent);\n  }\n\n  .color-scheme-7 {\n    --color-scheme-1--text: var(--color-scheme-7--text);\n    --color-scheme-1--background: var(--color-scheme-7--background);\n    --color-scheme-1--foreground: var(--color-scheme-7--foreground);\n    --color-scheme-1--border: var(--color-scheme-7--border);\n    --color-scheme-1--accent: var(--color-scheme-7--accent);\n  }\n\n  .color-scheme-8 {\n    --color-scheme-1--text: var(--color-scheme-8--text);\n    --color-scheme-1--background: var(--color-scheme-8--background);\n    --color-scheme-1--foreground: var(--color-scheme-8--foreground);\n    --color-scheme-1--border: var(--color-scheme-8--border);\n    --color-scheme-1--accent: var(--color-scheme-8--accent);\n  }\n\n  .color-scheme-9 {\n    --color-scheme-1--text: var(--color-scheme-9--text);\n    --color-scheme-1--background: var(--color-scheme-9--background);\n    --color-scheme-1--foreground: var(--color-scheme-9--foreground);\n    --color-scheme-1--border: var(--color-scheme-9--border);\n    --color-scheme-1--accent: var(--color-scheme-9--accent);\n  }\n\n  .color-scheme-10 {\n    --color-scheme-1--text: var(--color-scheme-10--text);\n    --color-scheme-1--background: var(--color-scheme-10--background);\n    --color-scheme-1--foreground: var(--color-scheme-10--foreground);\n    --color-scheme-1--border: var(--color-scheme-10--border);\n    --color-scheme-1--accent: var(--color-scheme-10--accent);\n  }\n  \n/* Inherit slider dot colors */\n.w-slider-dot {\n  background-color: var(--color-scheme-1--text);\n  opacity: 0.20;\n}\n\n.w-slider-dot.w-active {\n  background-color: var(--color-scheme-1--text);\n  opacity: 1;\n}\n\n/* Override .w-slider-nav-invert styles */\n.w-slider-nav-invert .w-slider-dot {\n  background-color: var(--color-scheme-1--text) !important;\n  opacity: 0.20 !important;\n}\n\n.w-slider-nav-invert .w-slider-dot.w-active {\n  background-color: var(--color-scheme-1--text) !important;\n  opacity: 1 !important;\n}\n\n" }} /></div><main data-theme="dark" className="main-wrapper max-width-full"><section className="blog-header-section"><div className="padding-global"><div className="container-large"><div className="padding-vertical padding-100 padding-48-mobile"><div className="blog-header_component is-legal-page"><div id="w-node-a3a7231a-1366-4d61-9e5f-7248491d352b-9a613373" className="blog-header-left is-legal"><div className="t-label-1-rg">Indication, Inc.</div><h1 className="t-heading-1-md">Terms of Service</h1><div className="t-paragraph-4-md">Last Updated: December 30, 2025</div></div></div></div></div></div><div className="automated-platform-item-border" /></section><section className="blog-featured-section"><div className="padding-global"><div className="container-large"><div className="padding-vertical padding-80"><div className="max-width-large"><div className="text-rich-text w-richtext"><p>These Terms of Service constitute a legally binding agreement between you and Indication Inc. (together with its affiliates, “Company”, “we,” “our” or “us”) governing your use of our products, services, software application, and website (the “Site” and collectively with the foregoing, the “Services”).</p><p>YOU ACKNOWLEDGE AND AGREE THAT, BY ACCESSING OR USING THE SERVICES, YOU ARE INDICATING THAT YOU HAVE READ, UNDERSTAND AND AGREE TO BE BOUND BY THESE TERMS OF SERVICE, WHETHER OR NOT YOU HAVE REGISTERED WITH THE SITE. IF YOU DO NOT AGREE TO THESE TERMS OF SERVICE, THEN YOU HAVE NO RIGHT TO ACCESS OR USE THE SERVICES. These Terms of Service are effective as of the date you first click “I agree” (or similar button or checkbox) or use or access the Services, whichever is earlier. If you accept or agree to these Terms of Service on behalf of your employer or another legal entity, you represent and warrant that (i) you have full legal authority to bind your employer or such entity to these Terms of Service; (ii) you have read and understand these Terms of Service; and (iii) you agree to these Terms of Service on behalf of the party that you represent. In such event, “you” and “your” will refer and apply to your employer or such other legal entity.</p><p>Any personal data you submit to the us or which we collect about you is governed by our Privacy Policy (“Privacy Policy”), available at <a target="_new" href="privacy">https://www.indication.bio/privacy</a>. You acknowledge that by using the Services, you have reviewed the Privacy Policy. The Privacy Policy is incorporated by reference into these Terms of Service and together form and are hereinafter referred to as this “Agreement.” This Agreement will govern as to the following terms unless the parties agree otherwise in a separate agreement.</p><h2>Definitions and Interpretation</h2><p>The following terms have their respective meanings set forth below, and grammatical variations have corresponding meanings.</p><p>“Affiliate” means, with respect to a Person, any entity that controls or is controlled by such Person, or is under common control with such Person, wherein an entity will be deemed to control another entity if it owns or controls, directly or indirectly, more than fifty percent (50%) of the voting equity of another entity (or other comparable interest for an entity other than a corporation).</p><p>“Company Software” means the software described in the applicable documentation, and software embedded in the Products (the “Company OS”).</p><p>“Company Technology” means all Technology to be provided, or that is actually provided, by Company to Customer, together with all improvements, modifications and enhancements of the foregoing, whether derived by or on behalf of either party.</p><p>“Confidential Information” means any and all proprietary or confidential data and information disclosed by a party (the “Discloser”) to the other party (the “Recipient”), or obtained by or on behalf of the Recipient through inspection or observation of the foregoing; in any case whether in writing, or in oral, graphic, electronic or any other form, and whether disclosed or obtained before, on, or after the Effective Date. Confidential Information does not include information to the extent that it (a) is or becomes publicly known through no act or omission of the Recipient, (b) was rightfully known by Recipient without confidential or proprietary restriction before receipt from the Discloser, (c) becomes rightfully known to Recipient by a third party without confidential or proprietary restriction, or (d) is independently developed by the Recipient without the use of or reference to the Confidential Information of the Discloser. For clarity and notwithstanding anything to the contrary in this Agreement, Company’s Confidential Information includes the Company Technology and any other nonpublic information about the Services.</p><p>“Customer Data” means non-public data provided by Customer and its Users to Company to enable the provision of the Services.</p><p>“Customer Materials” means Customer’s samples or other materials handled or processed through the Services.</p><p>“Derived” or “derived” means acquired, obtained, conceived, reduced to practice, developed, created, synthesized, derived or resulting from, based upon or otherwise generated (whether directly or indirectly, solely or jointly with others, or in whole or in part).</p><p>“Person” means an individual, corporation, partnership, trust, business trust, association, joint stock company, joint venture, pool, syndicate, sole proprietorship, unincorporated organization, governmental authority or any other form of entity.</p><p>“Technology” means any and all discoveries, inventions, processes, procedures, methods, uses, protocols, techniques, systems, platforms, architecture, algorithms, software, designs, developments, improvements, works of authorship, information or data fixed in any tangible medium of expression, know-how, ideas, mask works, trademarks, service marks, trade names, trade dress or other technology, intellectual property or other results of any type or nature whatsoever.</p><p>“indicationbots” means the robot offerings described in the applicable documentation.</p><p>As used in this Agreement: (a) the words “include” and “including,” and variations thereof, will not be deemed to be terms of limitation, but rather will be deemed to be followed by the words “without limitation;” (b) the terms “hereof,” “herein,” “hereby,” “hereto,” and derivatives or similar words refer to this entire Agreement, including the Exhibits hereto; (c) the word “will” will be construed to have the same meaning and effect as the word “will;” and (d) references to “written” or “in writing” include writings in electronic form.</p><h2>Mutual Representations and Warranties</h2><p>Each party represents and warrants to the other party as follows:<br />(a) such party is duly organized, validly existing and in good standing under the laws of the jurisdiction in which it is organized;<br />(b) such party has the requisite power and authority and the legal right to enter into this Agreement and to perform its obligations hereunder; and has taken all requisite action on its part to authorize the execution and delivery of this Agreement and the performance of its obligations hereunder;<br />(c) this Agreement has been duly executed and delivered on behalf of such party, and constitutes a legal, valid, binding obligation, enforceable against such party in accordance with its terms;<br />(d) all necessary consents, approvals and authorizations of all governmental authorities and other persons or entities required to be obtained by such party in connection with this Agreement have been obtained; and<br />(e) the execution and delivery of this Agreement and the performance of such party’s obligations or exercise of such party’s rights hereunder do not conflict with or violate any requirement of applicable laws, regulations or orders of governmental bodies; and do not conflict with, or constitute a default under, any contractual obligation of such party.</p><h2>Shipping</h2><p>Company may defer shipment of any Products if and while Customer is in default of any of its obligations owing to Company under this Agreement, including in the event that Customer is more than 30 days past due with respect to any payment obligations, unless Customer disputes such amount in good faith. Customer will be responsible to pay all carrier costs, shipping and handling charges, insurance charges, and all customs duties, taxes and any other charges levied by any governmental body in connection with shipping of the Products. Any time quoted for delivery is an estimate only. No delay in the shipment or delivery of any Products relieves Customer of its obligations under this Agreement.</p><h2>Export Laws</h2><p>Customer will comply fully with all relevant export laws and regulations of the United States and any other country where Customer access or use any portion of the Products or Services and other subject matter made available hereunder (“Export Laws”). Customer certifies that Customer is not on any of the relevant U.S. government lists of prohibited persons, including the Treasury Department’s List of Specially Designated Nationals and the Commerce Department’s List of Denied Persons or Entity List. Customer further certifies that Customer will not export, re-export, ship, transfer, or otherwise use the Products or Services or any other subject matter made available hereunder in any country subject to an embargo or other sanction by the United States, including Iran, Syria, Cuba, Sudan, and North Korea and that Customer will not use the Services or any other subject matter made available hereunder for any purpose prohibited by the Export Laws.</p><h2>Company Technology</h2><p>Customer acknowledges that, as between Company and Customer, Company is the sole owner or licensee of the Company Technology, together with all intellectual property rights therein and thereto, and Customer hereby assigns to Company all right, title and interest in and to the foregoing. Customer may use the Company Technology during the term of this Agreement solely for its own internal use in connection with the Services and not for any other purpose. Customer will not (and will not attempt or purport to) file, prosecute or support in any country any patent application which claims or uses or purports to claim or use the Company Technology or its use, without the prior express written consent of Company. Customer will not transfer the Company Technology, or any information or other materials directly or indirectly derived therefrom, to any third party without the prior express written consent of Company. Customer will limit transfer and disclosure of the Company Technology, and any information or other materials directly or indirectly derived therefrom, on a need to know basis, as reasonably necessary to exercise its rights hereunder, to its employees who are bound by written agreements with Customer to hold in confidence and not make use of the Company Technology, and such information and other materials, for any purpose other than those permitted by this Agreement. Customer will notify Company promptly upon discovery of any unauthorized use or disclosure of the Company Technology. This clause will survive termination of this Agreement.</p><h2>Access to Company Software</h2><p>If agreed to between the parties, Company may deliver certain Company Software to Customer and Customer may access and use the Company Software during the applicable term and in accordance with the terms and conditions of this Agreement, any applicable documentation. Access to and use of the Company Software is permitted only by personnel of Customer designated by Customer (“Users”). Customer may permit its independent contractors and consultants and Affiliates to serve as Users, provided that any use of the Service by each such contractor or Affiliate is solely for the benefit of Customer. The total number of Users who are permitted access to and use of the Company Software shall not exceed the number of authorized Users expressly agreed to in writing by the parties and subject to any appropriate adjustment of Fees payable hereunder. Customer will be responsible for compliance by each User with all of the terms and conditions of this Agreement, any applicable documentation.</p><h2>License to Company OS</h2><p>Notwithstanding anything to the contrary in this Agreement, Company OS is licensed to Customer, not sold. Company hereby grants to Customer a non-exclusive, non-transferable license to install and use the Company OS solely for the operation of Products purchased under this Agreement.</p><h2>Certain Restrictions</h2><p>Customer will not, directly or indirectly, (and will not permit any third party to):<br />(a) sell, rent, lease, license, distribute, provide access to, sublicense or otherwise make available the Company Software to a third party (except as expressly set forth in this Section) or in a service bureau or outsourcing offering;<br />(b) reverse engineer, decompile, disassemble or otherwise seek to obtain the source code to the Company Software, except to the extent expressly permitted by applicable law (and then only upon advance written notice to Company);<br />(c) remove or obscure any proprietary or other notices contained in the Company Software;<br />(d) modify, translate, or create derivative works based on the Company Software (except to the extent expressly permitted by Company or authorized within the Services);<br />(e) use the Company Software to violate any international, federal, provincial or state regulations, rules, laws or local ordinances;<br />(f) interfere with or engage in any activity that threatens the performance, security or proper functioning of the Company Software;<br />(g) attempt to bypass any security features of the Company Software;<br />(h) use the Company Software for any purpose or in any manner that infringes the rights of any third party; or<br />(i) without the prior written consent of Company make or permit any changes or alterations to the Company Software. All changes or alterations which are added to or become attached to the Company Software will immediately become part of the Company Software and subject to the terms and conditions of this Agreement.</p><h2>Customer Materials and Data</h2><p>Customer acknowledges that certain data or information derived from the Customer Materials may be made available to Company through the Services, (such data or information, the “Sample Data”). As between the parties, Customer retains all right, title and interest (including any and all intellectual property rights) in and to the Customer Data, including Sample Data. Customer hereby grants Company a non-exclusive, worldwide, royalty-free license and right (with the right to grant sublicenses through multiple tiers) to use, copy, store, transmit, modify, create derivative works of, display and otherwise exploit Customer Data (a) to provide the Services to Customer during the term agreed upon between the parties, (b) for purposes of improving Company’s products and services, and (c) creating de-identified or anonymized data sets that do not directly or indirectly identify Customer or any User (“Aggregate Data”), which will be owned solely by Company. Aggregate Data may be made publicly available and may be used for any legal purpose, so long as the Aggregate Data does not directly or indirectly identify Customer or any User. Customer represents and warrants that none of the Customer Materials and Customer Data nor the use thereof will infringe, misappropriate or otherwise violate any right of any third party. Customer acknowledges that the Products or Services may provide to Company, and Company may monitor, collect, use, and store statistical and other usage data related to Customer’s use of the Products or Services, such as information on the Products’ or Services’ performance, uptime, and diagnostics (“Usage Data”). As between Company and Customer, Company solely owns all Usage Data, Usage Data may be made publicly available and may be used for any legal purpose, so long as the Usage Data does not directly or indirectly identify Customer or any User. This clause will survive termination of this Agreement.</p><h2>Customer Equipment</h2><p>Customer will be solely responsible, at Customer’s expense, for acquiring, installing and maintaining all connectivity all equipment, hardware, software and other equipment as may be necessary to access and use the Services (“Customer Equipment”). Customer will comply with Company’s then-current minimum hardware, equipment and infrastructure requirements for access to and use of the Services that may be provided to Customer by Company. Customer will also be responsible for maintaining the security of the Customer Equipment, and for all uses of the Customer Equipment with or without Customer’s knowledge or consent.</p><h2>No Implied Rights or Licenses</h2><p>Only rights and licenses expressly granted herein will be of legal force and effect. No license or other right will be created hereunder by implication, estoppel or otherwise. This clause will survive termination of this Agreement.</p><h2>Fees and Payment</h2><p>Customer will pay all fees charged by the Company and will reimburse all reasonable expenses Company incurs in providing the Services. Unless otherwise set forth in a separate agreement, Company will invoice Customer for the Services on an annual basis beginning on the Effective Date, and Customer will pay all invoiced amounts within 30 days after receipt of each invoice. Company may charge interest for any past due amounts at the lesser rate of 1.5% per month or the highest rate allowed by law, and Customer will indemnify Company for all costs, including expenses and attorney’s fees, Company incurs in the collection of overdue payments. All fees paid are non-refundable. Customer will be responsible for all sales, use, value added, withholding or other taxes or duties arising under or otherwise in connection with this Agreement, other than Company’s income taxes. If Company pays any such taxes on Customer’s behalf, Customer will promptly, but in no event more than 10 days after Company’s invoice to Customer, reimburse Company for such payment.</p><h2>No Other Terms</h2><p>The terms and conditions contained in any purchase order or other document supplied by Customer are expressly rejected by Company and superseded by this Agreement, unless agreed to in a writing signed by both parties.</p><h2>Shipping and Handling</h2><p>Shipping and handling charges are not included in the Fees. Company may prepay the cost of shipping any Products and add such cost to invoices to Customer as a separate line item that is identified as either a “freight,” “shipping” or “handling” charge. Unless otherwise specified by Customer, all orders will be sent by such transportation means, mode and carrier as selected by Company. Unless otherwise agreed, Company will exercise its own discretion with respect to the manner of shipment, packaging, insurance, carrier and the like. Company reserves the right to make partial shipments. Customer will be charged all applicable taxes unless tax exemption certificates are provided to Company.</p><h2>Limited Warranty</h2><p>Company warrants to Customer that (a) the Services will be performed with reasonable care in a diligent and workmanlike manner, consistent with industry standards, and (b) under normal use, and when used in accordance with the applicable instructions, for the amount of time agreed to between the parties in writing, the Products (i) are of good quality and free from material defects, and (ii) function in accordance with the material specifications referenced in the documentation. The foregoing warranty will apply for the amount of time agreed to between the parties in writing (the “Warranty Period”), and excludes coverage for damage that occurs from misuse or abuse, theft of the Product, damage as a result of acts of nature (i.e. fire, flood, lightning, power outages, internet issues), damage caused by failure to follow use and care instructions or provided documentation, modifications  Developed and maintained by Customer, use by an untrained or unauthorized individual, minor imperfections that do not affect the performance or functionality of the Product, damage to laboratory samples, specimens, reagents, chemicals, patient samples, or non-Company-approved laboratory supplies, and normal wear and tear.</p><h2>Warranty Claim</h2><p>Should the Products become inoperable or otherwise fail to perform in accordance with the performance specifications during the Warranty Period, Customer will so inform Company. Company will promptly respond to such inquiries during the applicable Warranty Period.</p><h2>Exclusive Remedy</h2><p>REMEDIES AGAINST COMPANY FOR BREACH OF THE FOREGOING WARRANTY OR OTHER RELATED OBLIGATIONS ARE LIMITED, AT COMPANY’S ELECTION, SOLELY TO (A) REPERFORMANCE OF THE APPLICABLE SERVICES, (B) REPLACEMENT OF THE AFFECTED PRODUCT, (C) REPAIR OF AFFECTED PRODUCT UNDER THIS CLAUSE, OR (D) REFUNDING THE APPLICABLE FEES FOR THE AFFECTED PRODUCT OR SERVICES. Any such claim against Company must be made in writing and promptly pursued within the applicable Warranty Period. The foregoing warranty will not apply if the Product has been subjected to: (a) physical abuse, misuse, abnormal use or use not consistent with Company’s published directions; (b) modification or repair by anyone other than Company or third parties designated by Company; (c) fraud, tampering, unusual physical stress, negligence or accidents; (d) removal or alteration of the serial number tag; or (e) improper packaging of returns.</p><h2>Warranty Disclaimer</h2><p>EXCEPT FOR THE LIMITED WARRANTY STATED ABOVE, COMPANY HEREBY DISCLAIMS ANY AND ALL REPRESENTATIONS AND WARRANTIES, EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, ANY WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. THE PRODUCTS AND SERVICES ARE PROVIDED “AS IS” AND “AS AVAILABLE.” COMPANY NEITHER ASSUMES NOR AUTHORIZES ANY EMPLOYEE, AGENT OR OTHER PERSON OR ENTITY TO ASSUME FOR COMPANY ANY LIABILITY HEREUNDER. COMPANY’S AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT WILL NOT EXCEED THE ACTUAL AMOUNT PAID BY CUSTOMER TO COMPANY. CUSTOMER HAS ACCEPTED THIS WARRANTY DISCLAIMER AS PART OF A BARGAIN WITH RESPECT TO THE PRICING OF THE SERVICES AND UNDERSTANDS THAT THE PRICING WOULD BE HIGHER IF COMPANY WERE REQUIRED TO BEAR LIABILITY IN EXCESS OF THAT STATED HEREIN. This clause will survive termination of this Agreement.</p><h2>Support and Maintenance</h2><p>Company will use reasonable efforts to provide to Customer with reasonable support and maintenance services as may be agreed to in writing between the parties. Customer will permit Company, upon reasonable notice and during normal business hours, to access to such facility as is reasonably necessary for Company to perform its support and maintenance obligations under this Agreement. Company will not be responsible for any delays or other non-performance if caused in whole or in part by any act or omission performed by or on behalf of Customer (other than by Company) or any failure or delay in Customer providing access to any portion of the Product or Customer’s facilities.</p><p>Notwithstanding anything to the contrary stated in this Agreement, Company is not obligated to provide support or maintenance services if the problem or incident at issue resulted from any of the following: (a) use of the Products with items not manufactured by or for Company, or not in conformance with the instructions for use provided by Company and all other documentation for the Products, (b) the negligent or intentional acts of Users, Customer, its agents or employees, (c) a casualty event (including fire, natural disaster, theft or other disappearance), (d) physical abuse, misuse, abnormal use or use not consistent with Company’s published directions, (e) modification or repair by anyone other than Company or third parties designated by Company, or (f) fraud, tampering, unusual physical stress, negligence or accidents.</p><h2>Limited Liability</h2><p>IN NO EVENT WILL COMPANY BE LIABLE OR OBLIGATED TO CUSTOMER IN ANY MANNER FOR ANY INDIRECT DAMAGES OF ANY KIND, INCLUDING, WITHOUT LIMITATION, LOST PROFITS AND LOST REVENUE, EVEN IF INFORMED OF OR AWARE OF THE POSSIBILITY OF ANY SUCH DAMAGES IN ADVANCE. COMPANY’S MAXIMUM LIABILITY UNDER THIS AGREEMENT SHALL BE THE AMOUNTS PAID BY CUSTOMER IN THE TWELVE (12) MONTHS PRIOR TO THE INCIDENT GIVING RISE TO LIABILITY. THE LIMITATIONS SET FORTH ABOVE WILL APPLY TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW AND NOTWITHSTANDING THE FAILURE OF THE ESSENTIAL PURPOSE OF ANY LIMITED REMEDIES. THE PARTIES AGREE THAT THE LIMITED WARRANTIES AND LIMITED LIABILITY ALLOCATE THE RISKS OF THESE TERMS AND CONDITIONS BETWEEN THE PARTIES, AND THAT SUCH ALLOCATION OF RISK IS REASONABLE. THIS ALLOCATION IS REFLECTED IN THE PRICING OF THE PRODUCTS AND IS AN ESSENTIAL ELEMENT OF THE BASIS OF THE BARGAIN BETWEEN THE PARTIES. This clause will survive termination of this Agreement.</p><h2>Confidentiality</h2><p>Each party (a) will maintain in confidence the Confidential Information of the other party, (b) will not use or grant the use of the Confidential Information of the other party except to the extent reasonably necessary in connection with such party’s activities as expressly authorized by this Agreement, and (c) will not disclose the Confidential Information of the other party except on a need-to-know basis to such party’s directors, officers, employees, vendors and consultants, provided they are under a written obligation to maintain the confidentiality of the Confidential Information, to the extent such disclosure is reasonably necessary in connection with such party’s activities as expressly authorized by this Agreement.</p><p>Each party will notify the other party promptly upon discovery of any unauthorized use or disclosure of the other party’s Confidential Information. Each party agrees that the terms and conditions of this Agreement will be treated as Confidential Information of both parties and will not be disclosed to any third party; provided, however, that each party may disclose the terms and conditions of this Agreement:<br />(i) to such party’s legal counsel, accountants, banks, financing sources and their advisors;<br />(ii) in connection with the enforcement of this Agreement or rights under this Agreement; or<br />(iii) in connection with an actual or proposed equity investment, merger, acquisition or similar transaction.</p><p>The confidentiality and non-disclosure obligations hereunder will not apply to the extent that a party is required to disclose information by applicable law, regulation, rule (including rule of a stock exchange or automated quotation system), or order of a governmental agency or a court of competent jurisdiction or legal process, including tax authorities (in each case as determined by the party’s legal counsel); provided, however, that the party will, to the extent reasonably feasible, provide advanced written notice of such disclosure to the other party, consult with the other party with respect to such disclosure and provide the other party sufficient opportunity to object to any such disclosure or to request confidential treatment or a protective order (if applicable). This clause will survive termination of this Agreement.</p><h2>Feedback</h2><p>Notwithstanding anything to the contrary herein, Company may freely use, incorporate into Company’s products and services, and otherwise exploit for no additional consideration any suggestions, enhancement requests, recommendations, corrections or other feedback provided by Customer or by any users of the Services. This clause will survive termination of this Agreement.</p><h2>Company Indemnification</h2><p>Company will defend, indemnify and hold harmless Customer and its directors, officers, employees and agents from and against any and all losses, liabilities, damages and expenses (including reasonable attorney’s fees and costs of litigation) (“Losses”) incurred as a result of any third-party claim, demand, action or proceeding (each, a “Claim”) to the extent arising out of the Products or Services (solely in the form delivered to Customer) infringing any intellectual property of any third party.</p><p>In the event of any Claim that all or a portion of the Services infringes, misappropriates, or otherwise violates any intellectual property right of a third party or if Company believes such a Claim may be brought, Company may, in its sole discretion<br />(i) replace the applicable Product or Services with substantially similar services that are reasonably acceptable to Customer,<br />(ii) modify the applicable Product or Services in a manner reasonably acceptable to Customer,<br />(iii) procure for Customer the right to continue using the Product or Services, or<br />(iv) terminate this Agreement upon 30 days written notice to Customer.</p><p>Company will not be responsible for any Losses in excess of the Fees actually received for the applicable Products or Services.</p><h2>Customer Indemnification</h2><p>Customer will defend, indemnify and hold harmless Company, its Affiliates and its and their respective directors, officers, employees and agents from and against any and all Losses incurred as a result of any Claim (including for bodily injury (including death), personal injury and property damage) to the extent arising out of<br />(a) Customer’s or its User’s use of the Products or Services,<br />(b) Customer’s failure to comply with laws applicable to this Agreement, or<br />(c) Customer’s breach of this Agreement.</p><p>This clause will survive termination of this Agreement.</p><h2>Indemnification Procedure</h2><p>A party (the “Indemnitee”) that intends to claim indemnification hereunder will promptly notify the other party (the “Indemnitor”) of any Claim for which the Indemnitee intends to claim such indemnification. The Indemnitor will have the right to participate in, and to the extent the Indemnitor so desires jointly with any other Indemnitor similarly noticed, to assume the defense thereof with counsel selected by the Indemnitor; provided, however, that the Indemnitee will have the right to retain its own counsel, with the fees and expenses to be paid by the Indemnitor, if representation of the Indemnitee by the counsel retained by the Indemnitor would be inappropriate due to actual or potential differing interests between the Indemnitee and any other party represented by such counsel in such proceedings.</p><p>The indemnity obligations hereunder will not apply to amounts paid in settlement of any Claim if such settlement is effected without the prior express written consent of the Indemnitor, which consent will not be unreasonably withheld or delayed. The failure to deliver notice to the Indemnitor within a reasonable time after notice of any such claim or demand, or the commencement of any such action or other proceeding, if prejudicial to its ability to defend such Claim, will relieve such Indemnitor of any liability to the Indemnitee hereunder with respect thereto, but the omission to deliver notice to the Indemnitor will not relieve it of any liability that it may have to the Indemnitee otherwise than hereunder.</p><p>The Indemnitor may not settle or otherwise consent to an adverse judgment in any such Claim that diminishes the rights or interests of the Indemnitee without the prior express written consent of the Indemnitee, which consent will not be unreasonably withheld or delayed. The Indemnitee, its employees and agents, will reasonably cooperate with the Indemnitor and its legal representatives in the investigation of any Claim covered hereby. This clause will survive termination of this Agreement.</p><h2>Marketing</h2><p>Company may use and display Customer’s name, logo, trademarks and service marks on Company’s website and in Company’s marketing materials in connection with identifying Customer as a customer of Company. Upon Customer’s written request, Company will promptly remove any such marks from Company’s website and, to the extent commercially feasible, Company’s marketing materials.</p><h2>Miscellaneous</h2><p>Company may use and display Customer’s name, logo, trademarks and service marks on Company’s website and in Company’s marketing materials in connection with identifying Customer as a customer of Company. Upon Customer’s written request, Company will promptly remove any such marks from Company’s website and, to the extent commercially feasible, Company’s marketing materials.</p><p>Any consent, notice or report required or permitted to be given or made under this Agreement by one of the parties to the other will be in writing and addressed to such other party at its address indicated on the order form providing the shipping address, or to such other address as the addressee will have last furnished in writing to the addressor, and will be effective upon receipt by the addressee.</p><p>Neither this Agreement nor any right or obligation hereunder may be assigned or otherwise transferred (whether voluntarily, by operation of law or otherwise) by Customer, without the prior express written consent of Company; provided, however, that either party may, without such consent, assign this Agreement and its rights and obligations hereunder in connection with the transfer or sale of all or substantially all of its business, or in the event of its merger, consolidation, change in control or similar transaction. Any permitted assignee will assume all obligations of its assignor under these Terms and Conditions. Any purported assignment or transfer in violation hereof will be void.</p><p>This Agreement will be governed by and construed in accordance with the laws of the State of California, without regard to the conflicts of law principles thereof. The United Nations Convention on Contracts for the International Sale of Goods (1980) is specifically excluded from application to this Agreement.</p><p>All disputes and litigation arising out of or related to this Agreement will be subject to the exclusive jurisdiction of the state or federal courts sitting in San Francisco County, California (the “Chosen Courts”) in any litigation arising out of or relating to this Agreement or the Services, agrees that all claims in respect of any such litigation will be heard and decided only in any such Chosen Court, waives any claim of inconvenient forum or other challenge to venue in any such Chosen Court, and agrees not to bring or maintain any such litigation before any tribunal other than the Chosen Courts (except, for clarity, in any proper appeal from a Chosen Court).</p><p>This Agreement, including these Terms and Conditions, the Company-Owned Materials Addendum (if applicable) and all other documents and agreements incorporated herein by reference, contain the entire understanding of the parties with respect to the subject matter hereof. All express or implied representations, agreements and understandings with respect to the subject matter hereof, either oral or written heretofore made are expressly superseded by this Agreement.</p><p>Each party hereby acknowledges that the parties will be independent contractors and that the relationship between the parties will not constitute a partnership, joint venture or agency. Neither party will have the authority to make any statements, representations or commitments of any kind, or to take any action, that will be binding on the other party, without the prior consent of the other party to do so.</p><p>No waiver, alteration or modification of any of the provisions hereof will be binding on Customer or Company unless made in writing and duly authorized and executed by Customer or Company, as applicable. A waiver or modification by Customer or Company of any condition or obligation of Customer hereunder will not be construed as a waiver or modification of any other condition or obligation, and no waiver or modification by Customer or Company granted on any one occasion will be construed as applying to any other occasion.</p><p>Company will use its reasonable efforts to fill orders, but Company will not be liable for nonperformance or delays caused by a shortage of raw materials, delivery or labor problems, acts of regulatory agencies, discontinuation of a product line, acts of God, acts of terrorism or other causes beyond its control. Customer agrees that in such event Company, at its sole option and discretion, may allocate Services among its customers without liability.</p><p>If any provision is deemed by a court of competent jurisdiction to be unenforceable or invalid, that provision will be stricken or modified so as to be enforceable to the maximum extent permitted by law, and the remainder of this Agreement will be in full force and effect. This clause will survive termination of this Agreement.</p><p>‍</p></div></div></div></div></div><div className="automated-platform-item-border" /></section><section data-theme="dark" className="cta-section"><div className="padding-global"><div className="container-large"><div className="padding-vertical padding-160"><div className="cta_component"><div className="cta-heading"><div className="margin-bottom margin-24"><div className="label-group"><div className="label is-black"><div className="icon-embed-custom w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-          <circle cx={2} cy={2} r={2} fill="currentColor" />
-        </svg></div><div className="t-label-1-rg text-weight-semibold">DESIGN</div></div><div className="label is-green"><div className="icon-embed-custom w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-          <circle cx={2} cy={2} r={2} fill="currentColor" />
-        </svg></div><div className="t-label-1-rg text-weight-semibold">Execute</div></div><div className="label is-magenta"><div className="icon-embed-custom w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-          <circle cx={2} cy={2} r={2} fill="currentColor" />
-        </svg></div><div className="t-label-1-rg text-weight-semibold">scale</div></div></div></div><h2 className="t-heading-2-md">Accelerate discovery <br />with reliable, affordable <br />automation</h2></div><div id="w-node-_7d89bf0f-fdcc-cb91-db12-2b24a2d5de09-a2d5ddef" className="cta-content"><div className="t-paragraph-1-rg">Say goodbye to calibration headaches and weeks of coding. Indication is built for biologists, not roboticists.</div><a href="lets-talk" className="btn-icon-link w-inline-block"><div className="btn-icon-content is-medium is-black"><div className="btn-icon-content__mask"><span data-button-anim-target className="btn-icon-content__text">Talk to our Team</span></div><div data-icon-size="normal" className="btn-icon-icon is-medium"><div data-button-anim-target className="btn-icon-icon__bg is-medium" /><div className="btn-icon-icon__wrap"><div className="btn-icon-icon__list"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 10 8" fill="none" data-button-anim-target className="btn-icon-icon__arrow"><path d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z" fill="currentColor" /></svg><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 10 8" fill="none" data-button-anim-target className="btn-icon-icon__arrow"><path d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z" fill="currentColor" /></svg><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 10 8" fill="none" data-button-anim-target className="btn-icon-icon__arrow"><path d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z" fill="currentColor" /></svg></div></div></div><div data-button-anim-target className="btn-icon-content__bg is-black" /></div></a></div></div></div></div></div><div className="cta-section-background-wrapper"><div className="w-embed w-script"><div className="cta-section-background" data-spline-placeholder />
-          <style dangerouslySetInnerHTML={{ __html: "\n.cta-section-background canvas {\n    width: 100% !important;\n    height: 100% !important;\n    object-fit: cover !important;\n}\n" }} />
-        </div></div></section></main>
-        {/*🤙 https://slater.app/17512.js*/}
-        {/*Text animation script BACKUP
-*/}
-      </div>
-
+      <p style={{ marginBottom: "1rem" }}>
+        These Terms and Conditions govern access to and use of{" "}
+        <a href="https://indicationinstruments.com/" style={{ color: "#C6203F", textDecoration: "underline" }}>
+          https://indicationinstruments.com/
+        </a>
+        , owned and operated by <br />Indication Instruments Limited ("Indication Instruments", "Veethree", "we", "our", or "us").
+      </p>
+      <p>
+        By accessing, browsing, or using the Website, users agree to comply with these Terms. If a user does not agree with any part of these Terms, they should discontinue use of the Website.
+      </p>
     </>
   );
+
+  const sections = [
+    {
+      title: "About Us",
+      content: (
+        <>
+          <p style={{ marginBottom: "0.75rem" }}>
+            Indication Instruments Limited operates under the brand name Veethree and has been manufacturing precision instruments since 1976. The company is incorporated and operates according to the laws of India.
+          </p>
+          <p>The Website provides information about the company, products, technologies, services, and related business activities.</p>
+        </>
+      ),
+    },
+    {
+      title: "Use of the Website",
+      content: (
+        <>
+          <h4 style={{ fontSize: "1.05rem", fontWeight: 700, margin: "1rem 0 0.5rem", color: "#111" }}>Permitted Use</h4>
+          <p style={{ marginBottom: "1rem" }}>
+            The Website may only be accessed and used for lawful purposes and in accordance with these Terms. Users must use the Website responsibly and must not interfere with its operation or the rights of other users.
+          </p>
+          <h4 style={{ fontSize: "1.05rem", fontWeight: 700, margin: "1rem 0 0.5rem", color: "#111" }}>Prohibited Activities</h4>
+          <p style={{ marginBottom: "0.5rem" }}>Users must not:</p>
+          <ul style={{ paddingLeft: "1.5rem", listStyleType: "disc", margin: "0.5rem 0 0 0" }}>
+            <li>Violate applicable local, national, or international laws or regulations.</li>
+            <li>Upload, transmit, or distribute malicious software, viruses, worms, Trojan horses, or harmful code.</li>
+            <li>Attempt unauthorized access to the Website, servers, databases, or related systems.</li>
+            <li>Interfere with or disrupt Website security or functionality.</li>
+            <li>Harvest, scrape, or collect personal information without permission.</li>
+            <li>Copy, reproduce, distribute, modify, or commercially exploit Website content unless expressly permitted.</li>
+            <li>Send unsolicited advertising, spam, or promotional communications through the Website.</li>
+          </ul>
+        </>
+      ),
+    },
+    {
+      title: "Intellectual Property",
+      content: (
+        <>
+          <p style={{ marginBottom: "0.75rem" }}>
+            All Website content, including text, images, graphics, logos, icons, product information, technical documentation, videos, software, and Website design, is owned by or licensed to Indication Instruments Limited and protected by applicable copyright, trademark, and other intellectual-property laws.
+          </p>
+          <p style={{ marginBottom: "0.75rem" }}>Users may view, download, or print content solely for personal, informational, and non-commercial purposes.</p>
+          <p>Users may not reproduce, modify, distribute, publish, transmit, create derivative works from, or commercially exploit Website content without prior written permission.</p>
+        </>
+      ),
+    },
+    {
+      title: "Product Information",
+      content: (
+        <>
+          <p style={{ marginBottom: "0.75rem" }}>Reasonable efforts are made to keep Website information accurate and current. However:</p>
+          <ul style={{ paddingLeft: "1.5rem", listStyleType: "disc", margin: "0.5rem 0 0 0" }}>
+            <li>Product specifications may change without prior notice.</li>
+            <li>Product images are illustrative and may differ from actual products.</li>
+            <li>Technical specifications, availability, and features may vary by region or product version.</li>
+            <li>Website information does not constitute a legally binding offer to sell a product or service.</li>
+            <li>Purchases and commercial transactions are governed by separate contractual agreements.</li>
+          </ul>
+        </>
+      ),
+    },
+    {
+      title: "Disclaimer",
+      content: (
+        <>
+          <p style={{ marginBottom: "0.75rem" }}>The Website and all content are provided on an "as is" and "as available" basis.</p>
+          <p style={{ marginBottom: "0.75rem" }}>To the maximum extent permitted by law, Indication Instruments makes no warranties or representations regarding:</p>
+          <ul style={{ paddingLeft: "1.5rem", listStyleType: "disc", margin: "0.5rem 0 0 0" }}>
+            <li>Uninterrupted Website availability.</li>
+            <li>Freedom from viruses or harmful components.</li>
+            <li>Accuracy, completeness, or reliability of Website content.</li>
+            <li>Suitability for any particular purpose.</li>
+          </ul>
+          <p style={{ marginTop: "1rem", marginBottom: 0 }}>Use of the Website is entirely at the user's own risk.</p>
+        </>
+      ),
+    },
+    {
+      title: "Limitation of Liability",
+      content: (
+        <>
+          <p style={{ marginBottom: "0.75rem" }}>
+            To the fullest extent permitted by law, Indication Instruments Limited shall not be liable for direct, indirect, incidental, consequential, special, or punitive damages arising from or relating to:
+          </p>
+          <ul style={{ paddingLeft: "1.5rem", listStyleType: "disc", margin: "0.5rem 0 0 0" }}>
+            <li>Use of or inability to use the Website.</li>
+            <li>Errors or omissions in Website content.</li>
+            <li>Loss of business, revenue, profits, or data.</li>
+            <li>Website interruptions or technical failures.</li>
+            <li>Security breaches beyond the company's reasonable control.</li>
+          </ul>
+          <p style={{ marginTop: "1rem", marginBottom: 0 }}>Nothing in these Terms excludes liability where such exclusion is prohibited by applicable law.</p>
+        </>
+      ),
+    },
+    {
+      title: "Third-Party Websites",
+      content: (
+        <>
+          <p style={{ marginBottom: "0.75rem" }}>The Website may contain links to third-party websites for convenience.</p>
+          <p>
+            Such links do not imply endorsement. Indication Instruments is not responsible for the availability, content, security, or privacy practices of third-party websites. Users access such websites at their own discretion.
+          </p>
+        </>
+      ),
+    },
+    {
+      title: "Analytics and Data Collection",
+      content: (
+        <>
+          <p style={{ marginBottom: "0.75rem" }}>To improve Website performance and usability, the Website uses:</p>
+          <ul style={{ paddingLeft: "1.5rem", listStyleType: "disc", margin: "0.5rem 0 0 0" }}>
+            <li>Microsoft Clarity</li>
+            <li>Google Analytics</li>
+          </ul>
+          <p style={{ marginTop: "1rem", marginBottom: "0.75rem" }}>These services collect information about how visitors interact with the Website.</p>
+          <p>Further details about the information collected and how it is processed are available in the Privacy Policy and Cookies Policy.</p>
+        </>
+      ),
+    },
+    {
+      title: "Privacy",
+      content: (
+        <>
+          <p style={{ marginBottom: "0.75rem" }}>Use of the Website is also governed by the Privacy Policy and Cookies Policy.</p>
+          <p>By using the Website, users acknowledge that their information may be collected, processed, and stored in accordance with those policies.</p>
+        </>
+      ),
+    },
+    {
+      title: "Accuracy of Website Content",
+      content: (
+        <>
+          <p style={{ marginBottom: "0.75rem" }}>While the company strives to maintain accurate and up-to-date information, it does not guarantee that all Website content is complete, current, or error-free.</p>
+          <p>The company reserves the right to modify, update, or remove Website information without prior notice.</p>
+        </>
+      ),
+    },
+    {
+      title: "Governing Law",
+      content: (
+        <>
+          <p style={{ marginBottom: "0.75rem" }}>These Terms shall be governed by and interpreted according to the laws of India.</p>
+          <p>Any disputes arising from or relating to these Terms or use of the Website shall be subject to the exclusive jurisdiction of the competent courts in India.</p>
+        </>
+      ),
+    },
+    {
+      title: "Changes to These Terms",
+      content: (
+        <>
+          <p style={{ marginBottom: "0.75rem" }}>The company may revise these Terms from time to time to reflect changes in its business, legal obligations, or Website functionality.</p>
+          <p style={{ marginBottom: "0.75rem" }}>Updated versions will be published on this page together with a revised Last Updated date.</p>
+          <p>Continued use of the Website following any changes constitutes acceptance of the updated Terms.</p>
+        </>
+      ),
+    },
+    {
+      title: "Severability",
+      content: (
+        <>
+          <p>If any provision of these Terms is found to be invalid, unlawful, or unenforceable, the remaining provisions shall continue in full force and effect.</p>
+        </>
+      ),
+    },
+    {
+      title: "Contact Us",
+      content: (
+        <>
+          <p style={{ marginBottom: "0.75rem" }}>Indication Instruments Limited</p>
+          <p style={{ marginBottom: "0.5rem" }}>
+            <strong style={{ color: "#111" }}>Website:</strong>{" "}
+            <a href="https://indicationinstruments.com/" style={{ color: "#C6203F", textDecoration: "underline" }}>
+              https://indicationinstruments.com/
+            </a>
+          </p>
+          <p>
+            <strong style={{ color: "#111" }}>Email:</strong>{" "}
+            <a href="mailto:info@indicationinstruments.com" style={{ color: "#C6203F", textDecoration: "underline" }}>
+              info@indicationinstruments.com
+            </a>
+          </p>
+        </>
+      ),
+    },
+  ];
+
+  return (
+    <div style={{ backgroundColor: "#ffffff", color: "#111111", minHeight: "100vh" }}>
+      {/* Dynamic Background Mesh */}
+      <div
+        style={{
+          position: "fixed",
+          top: 0,
+          left: 0,
+          right: 0,
+          bottom: 0,
+          pointerEvents: "none",
+          backgroundImage: "radial-gradient(circle at 50% 15%, rgba(198, 32, 63, 0.04) 0%, transparent 60%)",
+          zIndex: 0,
+        }}
+      />
+
+      <main className="relative z-10">
+        {/* HERO SECTION */}
+        <section
+          style={{
+            position: "relative",
+            paddingTop: "6rem",
+            paddingBottom: "4rem",
+            borderBottom: "1px solid rgba(0, 0, 0, 0.08)",
+            backgroundColor: "#ffffff",
+          }}
+        >
+          <div className="padding-global">
+            <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
+              <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
+                <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none', alignSelf: 'flex-start' }}>
+                  <div className="icon-embed-custom w-embed">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+                      <circle cx={2} cy={2} r={2} fill="currentColor" />
+                    </svg>
+                  </div>
+                  <div className="t-label-1-rg text-weight-semibold">LEGAL</div>
+                </div>
+
+                <h1
+                  style={{
+                    fontSize: "clamp(2.5rem, 5vw, 4rem)",
+                    fontWeight: 800,
+                    lineHeight: 1.1,
+                    letterSpacing: "-0.02em",
+                    color: "#111111",
+                    margin: 0,
+                  }}
+                >
+                  Terms and <span style={{ color: "#C6203F" }}>Conditions</span>
+                </h1>
+
+                <div
+                  style={{
+                    display: "flex",
+                    flexWrap: "wrap",
+                    alignItems: "center",
+                    gap: "2rem",
+                    marginTop: "2rem",
+                    paddingTop: "2rem"
+                  }}
+                >
+                  <div style={{ display: "flex", flexDirection: "column", gap: "0.35rem" }}>
+                    <span style={{ fontSize: "0.85rem", textTransform: "uppercase", letterSpacing: "0.5px", color: "rgba(17,17,17,0.5)", fontWeight: 600 }}>
+                      Last Updated
+                    </span>
+                    <span style={{ fontSize: "1.05rem", color: "#111111", fontWeight: 500 }}>
+                      23 June 2026
+                    </span>
+                  </div>
+                  
+                  <div style={{ width: "1px", height: "32px", backgroundColor: "rgba(0,0,0,0.1)" }}></div>
+                  
+                  <div style={{ display: "flex", flexDirection: "column", gap: "0.35rem" }}>
+                    <span style={{ fontSize: "0.85rem", textTransform: "uppercase", letterSpacing: "0.5px", color: "rgba(17,17,17,0.5)", fontWeight: 600 }}>
+                      Effective Date
+                    </span>
+                    <span style={{ fontSize: "1.05rem", color: "#111111", fontWeight: 500 }}>
+                      23 June 2026
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* CONTENT SECTION */}
+        <section style={{ padding: "5rem 0", backgroundColor: "#fbfcfd" }}>
+          <div className="padding-global">
+            <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
+              
+              {/* Introduction Text Block */}
+              <div style={{ marginBottom: "4rem" }}>
+                <h2 style={{ fontSize: "2.25rem", fontWeight: 700, marginBottom: "1.5rem", color: "#111111", letterSpacing: "-0.02em" }}>
+                  Introduction
+                </h2>
+                <div style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.1rem", lineHeight: 1.7 }}>
+                  {introContent}
+                </div>
+              </div>
+
+              {/* Stack of Sections */}
+              <div style={{ display: "flex", flexDirection: "column", gap: "2rem" }}>
+                {sections.map((section, idx) => (
+                    <div 
+                      key={idx}
+                      style={{
+                        display: "flex",
+                        flexDirection: "column",
+                        borderBottom: idx !== sections.length - 1 ? "1px solid rgba(0,0,0,0.08)" : "none",
+                        paddingBottom: idx !== sections.length - 1 ? "2rem" : "0"
+                      }}
+                    >
+                      <h3 style={{ fontSize: "1.35rem", fontWeight: 700, marginBottom: "1rem", color: "#111111", letterSpacing: "-0.01em" }}>
+                        {section.title}
+                      </h3>
+                      <div style={{ color: "rgba(17, 17, 17, 0.7)", fontSize: "0.95rem", lineHeight: 1.6 }}>
+                        {section.content}
+                      </div>
+                    </div>
+                ))}
+              </div>
+
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  );
 }
-
-
-
