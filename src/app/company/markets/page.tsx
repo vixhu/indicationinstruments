@@ -156,7 +156,7 @@ const productOfferings = [
 
 function TechnicalCorners() {
   return (
-    <div className="corners is-number pointer-events-none">
+    <div className="corners is-number pointer-events-none" style={{ position: "absolute", inset: 0 }}>
       <div className="corner is-top-left w-embed">
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -234,8 +234,20 @@ function SectionWrap({ children }: { children: React.ReactNode }) {
 export default function MarketsPage() {
   return (
     <div style={{ backgroundColor: "#ffffff", color: "#111111" }}>
+      <style>{`
+        @media screen and (max-width: 991px) {
+          .markets-hero-section {
+            padding-top: 1rem !important;
+          }
+          .market-quote-box {
+            padding: 2.5rem 1.5rem !important;
+          }
+        }
+      `}</style>
+      
       {/* 1. Hero Section on White Background */}
       <section
+        className="markets-hero-section"
         style={{
           position: "relative",
           paddingTop: "6.5rem",
@@ -701,6 +713,7 @@ export default function MarketsPage() {
         >
           <SectionWrap>
             <div
+              className="market-quote-box"
               style={{
                 position: "relative",
                 background: "#ffffff",
