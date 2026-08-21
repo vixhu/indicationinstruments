@@ -8,21 +8,21 @@ export const metadata: Metadata = {
 };
 
 const timelineData = [
-  { year: "1976", title: "Company Founded", description: "Founded by T.M. Lalani as a family-owned business in Faridabad, India." },
-  { year: "1977", title: "First OEM Customer", description: "Secured first Original Equipment Manufacturer (OEM) partnership." },
-  { year: "1983", title: "Global Exports Begin", description: "Dispatched first international export shipment, beginning global expansion." },
-  { year: "1994", title: "First Electronic Product", description: "Successfully developed and launched our first electronic tachometer." },
-  { year: "1995", title: "ISO 9001 Certification", description: "Achieved international ISO 9001 quality management standard certification." },
-  { year: "1998", title: "QS 9000 Certification", description: "Attained automotive-specific QS 9000 quality certification." },
-  { year: "2003", title: "Veethree North America", description: "Established sales and distribution office in Chicago, USA." },
-  { year: "2006", title: "TS 16949 Certification", description: "Upgraded automotive quality management systems to ISO/TS 16949." },
-  { year: "2007", title: "Global Expansion (USA & ANZ)", description: "Established Veethree Electronics LLC in Florida, USA, and sales office in New Zealand." },
-  { year: "2012", title: "Stepper Motor Clusters", description: "Pioneered and launched our first stepper-based automotive instrument cluster." },
-  { year: "2017", title: "J1939 & UK Tech Centre", description: "Introduced bulk production J1939 CAN instruments and established Veethree Technology Ltd in the UK." },
-  { year: "2018", title: "IATF 16949 Certification", description: "Achieved current gold-standard IATF 16949 automotive certification." },
-  { year: "2020", title: "Self-Calibrating Sensors", description: "Innovated and launched capacitive self-calibrating fuel level sensors." },
+  { year: "2024", title: "Tech Centres Setup", description: "Established dedicated Tech Centres in Faridabad & Bengaluru for advanced R&D." },
   { year: "2023", title: "Plant-2 Established", description: "Commissioned new state-of-the-art Manufacturing Plant-2 to double production capacity." },
-  { year: "2024", title: "Tech Centres Setup", description: "Established dedicated Tech Centres in Faridabad & Bengaluru for advanced R&D." }
+  { year: "2020", title: "Self-Calibrating Sensors", description: "Innovated and launched capacitive self-calibrating fuel level sensors." },
+  { year: "2018", title: "IATF 16949 Certification", description: "Achieved current gold-standard IATF 16949 automotive certification." },
+  { year: "2017", title: "J1939 & UK Tech Centre", description: "Introduced bulk production J1939 CAN instruments and established Veethree Technology Ltd in the UK." },
+  { year: "2012", title: "Stepper Motor Clusters", description: "Pioneered and launched our first stepper-based automotive instrument cluster." },
+  { year: "2007", title: "Global Expansion (USA & ANZ)", description: "Established Veethree Electronics LLC in Florida, USA, and sales office in New Zealand." },
+  { year: "2006", title: "TS 16949 Certification", description: "Upgraded automotive quality management systems to ISO/TS 16949." },
+  { year: "2003", title: "Veethree North America", description: "Established sales and distribution office in Chicago, USA." },
+  { year: "1998", title: "QS 9000 Certification", description: "Attained automotive-specific QS 9000 quality certification." },
+  { year: "1995", title: "ISO 9001 Certification", description: "Achieved international ISO 9001 quality management standard certification." },
+  { year: "1994", title: "First Electronic Product", description: "Successfully developed and launched our first electronic tachometer." },
+  { year: "1983", title: "Global Exports Begin", description: "Dispatched first international export shipment, beginning global expansion." },
+  { year: "1977", title: "First OEM Customer", description: "Secured first Original Equipment Manufacturer (OEM) partnership." },
+  { year: "1976", title: "Company Founded", description: "Founded by T.M. Lalani as a family-owned business in Faridabad, India." }
 ];
 
 const locationsData = [
@@ -88,9 +88,44 @@ export default function CompanyProfilePage() {
         }}
       />
 
+      <style>{`
+        @media screen and (max-width: 991px) {
+          .global-ops-grid, .capabilities-grid {
+            grid-template-columns: 1fr !important;
+          }
+          .metrics-grid {
+            grid-template-columns: repeat(2, 1fr) !important;
+          }
+          .journey-timeline-item {
+            flex-direction: column !important;
+          }
+          .journey-timeline-year {
+            width: 100% !important;
+            text-align: left !important;
+            padding-right: 0 !important;
+            padding-left: 2.5rem !important;
+            padding-bottom: 0.5rem !important;
+          }
+          .journey-timeline-content {
+            padding-left: 2.5rem !important;
+          }
+          .journey-timeline-line {
+            left: 14px !important;
+          }
+          .journey-timeline-node {
+            left: 9px !important;
+            top: 10px !important;
+          }
+          .company-hero-section {
+            padding-top: 2.5rem !important;
+          }
+        }
+      `}</style>
+
       <main className="relative z-10">
         {/* HERO SECTION */}
         <section
+          className="company-hero-section"
           style={{
             position: "relative",
             paddingTop: "6rem",
@@ -150,9 +185,10 @@ export default function CompanyProfilePage() {
 
                 {/* Key Metrics Banner */}
                 <div
+                  className="metrics-grid"
                   style={{
                     display: "grid",
-                    gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))",
+                    gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
                     gap: "1rem",
                     marginTop: "2.5rem"
                   }}
@@ -381,7 +417,7 @@ export default function CompanyProfilePage() {
                 </h2>
               </div>
 
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "2rem" }}>
+              <div className="capabilities-grid" style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "2rem" }}>
                 {/* Capability Card 1 */}
                 <div style={{
                   background: "linear-gradient(180deg, #ffffff 0%, #fffcfd 100%)",
@@ -498,7 +534,7 @@ export default function CompanyProfilePage() {
               </div>
 
               {/* Main Plants Grid */}
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(450px, 1fr))", gap: "2rem", marginBottom: "3rem" }}>
+              <div className="global-ops-grid" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(450px, 1fr))", gap: "2rem", marginBottom: "3rem" }}>
                 {locationsData.map((loc, index) => (
                   <div
                     key={index}
@@ -662,7 +698,7 @@ export default function CompanyProfilePage() {
         <section style={{ padding: "5rem 0", backgroundColor: "#f8f9fa" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ marginBottom: "3rem", display: "flex", flexDirection: "column", alignItems: "center", gap: "0.5rem", textAlign: "center" }}>
+              <div style={{ marginBottom: "3rem", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "0.5rem" }}>
                 <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
                   <div className="icon-embed-custom w-embed">
                     <svg
@@ -694,7 +730,7 @@ export default function CompanyProfilePage() {
                 }}
               >
                 {/* The vertical timeline axis */}
-                <div style={{
+                <div className="journey-timeline-line" style={{
                   position: "absolute",
                   left: "120px",
                   top: 0,
@@ -707,6 +743,7 @@ export default function CompanyProfilePage() {
                 {timelineData.map((item, idx) => (
                   <div
                     key={idx}
+                    className="journey-timeline-item"
                     style={{
                       display: "flex",
                       alignItems: "flex-start",
@@ -716,7 +753,7 @@ export default function CompanyProfilePage() {
                     }}
                   >
                     {/* Left side: Year */}
-                    <div style={{
+                    <div className="journey-timeline-year" style={{
                       width: "120px",
                       flexShrink: 0,
                       textAlign: "right",
@@ -734,7 +771,7 @@ export default function CompanyProfilePage() {
                     </div>
 
                     {/* Timeline Node */}
-                    <div style={{
+                    <div className="journey-timeline-node" style={{
                       position: "absolute",
                       left: "115px", /* 120px width - half node width to center */
                       top: "14px",
@@ -748,7 +785,7 @@ export default function CompanyProfilePage() {
                     }} />
 
                     {/* Right side: Card */}
-                    <div style={{
+                    <div className="journey-timeline-content" style={{
                       flex: 1,
                       paddingLeft: "2.5rem"
                     }}>
