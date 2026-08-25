@@ -45,6 +45,9 @@ export default function RootLayout({
         <Script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js" strategy="beforeInteractive" />
         <Script src="https://rm8grw.csb.app/text-animation3.js" />
         <Script src="/assets/js/custom-animations.js" strategy="lazyOnload" />
+        {/* Start of HubSpot Embed Code */}
+        <script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/247163586.js"></script>
+        {/* End of HubSpot Embed Code */}
       </body>
     </html>
   );
