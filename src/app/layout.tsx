@@ -45,6 +45,20 @@ export default function RootLayout({
         <Script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js" strategy="beforeInteractive" />
         <Script src="https://rm8grw.csb.app/text-animation3.js" />
         <Script src="/assets/js/custom-animations.js" strategy="lazyOnload" />
+        {/* Smartsupp Live Chat script */}
+        <Script id="smartsupp-script" strategy="afterInteractive">
+          {`
+            var _smartsupp = _smartsupp || {};
+            _smartsupp.key = '86cb7a57c6f98b1850e4f40c817d98d2083ffcfd';
+            window.smartsupp||(function(d) {
+              var s,c,o=smartsupp=function(){ o._.push(arguments)};o._=[];
+              s=d.getElementsByTagName('script')[0];c=d.createElement('script');
+              c.type='text/javascript';c.charset='utf-8';c.async=true;
+              c.src='https://www.smartsuppchat.com/loader.js?';s.parentNode.insertBefore(c,s);
+            })(document);
+          `}
+        </Script>
+        <noscript>Powered by <a href="https://www.smartsupp.com" target="_blank" rel="noopener noreferrer">Smartsupp</a></noscript>
       </body>
     </html>
   );
