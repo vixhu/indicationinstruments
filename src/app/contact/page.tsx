@@ -10,7 +10,8 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <div style={{ backgroundColor: "#ffffff", color: "#111111" }}>
-      <style dangerouslySetInnerHTML={{ __html: `
+      <style dangerouslySetInnerHTML={{
+        __html: `
         .contact-form-input {
           width: 100%;
           padding: 14px 18px;
@@ -58,8 +59,8 @@ export default function ContactPage() {
           box-shadow: 0 2px 8px rgba(198, 32, 63, 0.3);
         }
       `}} />
-      
-      {/* Dynamic Background Mesh */}
+
+      {/* Dynamic Background */}
       <div
         style={{
           position: "fixed",
@@ -141,9 +142,9 @@ export default function ContactPage() {
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(350px, 1fr))", gap: "4rem", alignItems: "flex-start" }}>
-                
+
                 <div style={{ display: "flex", flexDirection: "column", gap: "3rem" }}>
-                  
+
                   {/* HQ Info */}
                   <div className="offices-support" style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '8px' }}>
                     <h2 data-reveal="true" style={{ fontSize: "2rem", fontWeight: 700, marginBottom: "0.5rem", color: "#111111" }}>
@@ -152,7 +153,7 @@ export default function ContactPage() {
                     <p data-reveal="true" style={{ color: "rgba(17, 17, 17, 0.7)", fontSize: "1.05rem", lineHeight: 1.6, margin: 0, marginBottom: "1.5rem" }}>
                       Get in touch with our headquarters or contact us directly.
                     </p>
-                    
+
                     <a data-reveal="true" href="https://maps.google.com/?q=Plot%20No.%2019%2C%20Sector%206%2C%20Faridabad-121006%20(INDIA)" target="_blank" rel="noopener noreferrer" className="card-support w-inline-block" style={{ display: 'flex', flexDirection: 'row', alignItems: 'stretch', textDecoration: 'none', color: 'inherit', textAlign: 'left', border: '1px solid rgba(0,0,0,0.1)', borderRadius: '12px', padding: '0', backgroundColor: '#fff', maxWidth: '480px', overflow: 'hidden' }}>
                       <div className="image-wrap-author-contact" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#fff', width: '80px', flexShrink: 0 }}>
                         <img src="/assets/icons/icons8-company-96.png" width="44" height="44" alt="Company Icon" />
@@ -164,7 +165,7 @@ export default function ContactPage() {
                         </div>
                       </div>
                     </a>
-                    
+
                     <a data-reveal="true" href="tel:+91 129 4195300" className="card-support w-inline-block" style={{ display: 'flex', flexDirection: 'row', alignItems: 'stretch', textDecoration: 'none', color: 'inherit', textAlign: 'left', border: '1px solid rgba(0,0,0,0.1)', borderRadius: '12px', padding: '0', backgroundColor: '#fff', maxWidth: '480px', overflow: 'hidden' }}>
                       <div className="image-wrap-author-contact" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#fff', width: '80px', flexShrink: 0 }}>
                         <img src="/assets/icons/icons8-technical-support-94.png" width="44" height="44" alt="Phone Icon" />
@@ -204,7 +205,7 @@ export default function ContactPage() {
                   </div>
 
                   <form data-reveal="true" style={{ display: 'flex', flexDirection: 'column', gap: '1.75rem', backgroundColor: '#ffffff', padding: '3rem', borderRadius: '20px', border: '1px solid rgba(0,0,0,0.05)', boxShadow: '0 20px 40px rgba(0,0,0,0.06)' }}>
-                    
+
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
                       <label style={{ fontSize: '0.75rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Full Name *</label>
                       <input type="text" required placeholder="Akash" className="contact-form-input" />
@@ -223,7 +224,7 @@ export default function ContactPage() {
 
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
                       <label style={{ fontSize: '0.75rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Inquiry Type *</label>
-                      <CustomSelect 
+                      <CustomSelect
                         name="inquiry_type"
                         required={true}
                         placeholder="Select Inquiry Type"
@@ -250,9 +251,9 @@ export default function ContactPage() {
         <section style={{ padding: "5rem 0", backgroundColor: "#fbfcfd", borderBottom: "1px solid rgba(0, 0, 0, 0.08)" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              
+
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(400px, 1fr))", gap: "4rem", alignItems: "flex-start" }}>
-                
+
                 {/* Left Side: Departments */}
                 <div>
                   <div style={{ marginBottom: "3rem", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "0.5rem" }}>
@@ -366,12 +367,12 @@ export default function ContactPage() {
                 <div style={{ height: "100%", minHeight: "400px" }}>
                   <div className="contact-map-wrap" style={{ minHeight: "400px", height: "100%", borderRadius: "12px", overflow: "hidden", position: "sticky", top: "100px" }}>
                     <div className="image-map" style={{ height: "100%", width: "100%" }}>
-                      <iframe 
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3584.023616036879!2d77.31855139999999!3d28.362469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cdc776aaaaaab%3A0x74564360be13c7c4!2sIndication%20Instruments%20Limited!5e1!3m2!1sen!2sin!4v1782181268467!5m2!1sen!2sin" 
-                        width="100%" 
-                        height="100%" 
-                        style={{ border: 0, minHeight: "600px" }} 
-                        loading="lazy" 
+                      <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3584.023616036879!2d77.31855139999999!3d28.362469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cdc776aaaaaab%3A0x74564360be13c7c4!2sIndication%20Instruments%20Limited!5e1!3m2!1sen!2sin!4v1782181268467!5m2!1sen!2sin"
+                        width="100%"
+                        height="100%"
+                        style={{ border: 0, minHeight: "600px" }}
+                        loading="lazy"
                         referrerPolicy="no-referrer-when-downgrade"
                       ></iframe>
                     </div>
