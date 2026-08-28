@@ -23,6 +23,7 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
 }
 
 .hero-text {
@@ -63,50 +64,148 @@ body {
 }
 
 .page-wrapper {
-  overflow-x: clip;
+  overflow: visible;
 }
 
 .automated-section {
   background-color: #f1f7f6 !important;
+  overflow: visible !important;
+}
+
+.automated-component {
+  overflow: visible !important;
+}
+
+.automated-section-body {
+  position: relative;
+  z-index: 1;
 }
 
 .automated_item-mobile-title {
   display: none;
 }
 
-@media screen and (min-width: 992px) {
-  .automated-section .automated_item {
-    display: grid !important;
-    grid-template-columns: 1fr 2.5fr 1fr !important;
-    gap: 3rem !important;
-    align-items: center !important;
+.automated-section .automated_header {
+  display: flex !important;
+  position: sticky !important;
+  top: 88px !important;
+  z-index: 50 !important;
+  justify-content: center !important;
+  align-items: center !important;
+  text-align: center !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 1.25rem 1.5rem !important;
+  background-color: #f1f7f6 !important;
+  border-bottom: 1px solid rgba(12, 12, 12, 0.08);
+}
+
+.automated-section .automated_item,
+.automated-section .automated_item-mid,
+.automated-section .automated_border {
+  z-index: 1 !important;
+}
+
+.category-sticky-title {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  margin: 0 auto !important;
+  width: 100% !important;
+  max-width: 56rem;
+  color: #111111 !important;
+  text-align: center !important;
+  overflow: hidden;
+  min-height: 1.2em;
+}
+
+.category-sticky-title-text {
+  display: inline-block;
+  animation: category-title-in 0.35s ease;
+}
+
+@keyframes category-title-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.6em);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
+.automated-section .automated_item-left h3,
+.automated_item-left-heading {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+}
+
+.automated-section .automated_item {
+  display: grid !important;
+  grid-template-columns: 0.9fr 1.2fr 0.9fr !important;
+  align-items: center !important;
+  gap: 2rem !important;
+  max-height: none !important;
+  overflow: visible !important;
+  padding-top: 4rem !important;
+  padding-bottom: 4rem !important;
+}
+
+.automated-section .automated_item-left,
+.automated-section .automated-item-right {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.automated-section .automated_item-mid {
+  position: relative !important;
+  top: auto !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+.automated-section .automated_mid-media-wrapper,
+.automated-section .automated_mid-media,
+.automated-section .automated_mid-media .w-background-video {
+  position: relative !important;
+  top: 0 !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 !important;
+  transform: none !important;
+}
+
+.automated-section .automated_mid-media-wrapper {
+  aspect-ratio: 4 / 3 !important;
+  overflow: hidden !important;
+}
+
+.automated-section .automated_item-mid img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  transform: none !important;
+}
+
 @media screen and (max-width: 991px) {
-  .automated_header {
+  .automated-section .automated_header {
     display: flex !important;
-    position: sticky !important;
-    top: 88px !important;
+    top: 56px !important;
     padding-top: 1.25rem !important;
     padding-bottom: 1rem !important;
-    z-index: 40 !important;
-    justify-content: center !important;
-    text-align: center !important;
   }
 
   .automated_header .t-heading-3-md {
     font-size: 1.75rem !important;
     line-height: 1.2 !important;
-  }
-
-  .automated_item-mobile-title {
-    display: block;
-    margin: 0 0 0.5rem;
-    color: #111111;
-    font-size: 1.55rem !important;
-    line-height: 1.2 !important;
-    font-weight: 600 !important;
   }
 
   .automated-section .automated_item {
@@ -117,30 +216,20 @@ body {
     padding-bottom: 2.25rem !important;
   }
 
-  .automated-section .automated_item-mid,
-  .automated-section .automated_mid-media-wrapper,
-  .automated-section .automated_mid-media,
-  .automated-section .automated_mid-media .w-background-video {
-    width: 100% !important;
-    max-width: 100% !important;
-    margin: 0 !important;
-    top: 0 !important;
-    position: relative !important;
-    height: auto !important;
+  .automated-section .automated_item-mid {
+    order: 1;
+  }
+
+  .automated-section .automated_item-left {
+    order: 2;
+  }
+
+  .automated-section .automated-item-right {
+    order: 3;
   }
 
   .automated-section .automated_mid-media-wrapper {
-    aspect-ratio: 4 / 3 !important;
     max-height: 260px !important;
-    overflow: hidden !important;
-  }
-
-  .automated-section .automated_item-mid img {
-    width: 100% !important;
-    height: 100% !important;
-    max-height: 260px !important;
-    object-fit: contain !important;
-    transform: none !important;
   }
 }
 

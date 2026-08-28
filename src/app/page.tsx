@@ -1,5 +1,6 @@
 import React from "react";
 import { FaqSection } from "@/components/FaqSection";
+import CategoryHeader from "@/components/CategoryHeader";
 
 export default function Page() {
   return (
@@ -398,21 +399,12 @@ export default function Page() {
             className="automated-section"
             style={{ backgroundColor: "#f1f7f6" }}
           >
-            <div className="padding-global">
+            <CategoryHeader />
+            <div className="automated-section-body padding-global">
               <div className="container-large">
                 <div className="automated-component">
-                  <div className="automated_header">
-                    <div className="padding-global">
-                      <div className="container-large">
-                        <h2 data-reveal="true" className="t-heading-3-md">
-                          Our Product Categories
-                        </h2>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="automated_item">
+                  <div className="automated_item" data-category-title="Digital Displays">
                     <div data-reveal="true" className="automated_item-left">
-                      <h3 className="t-heading-3-md">Digital Displays</h3>
                       <p className="t-paragraph-2-rg">
                         Precision digital readouts and display solutions for
                         industrial and automotive applications.
@@ -738,9 +730,8 @@ export default function Page() {
                     </div>
                   </div>
                   <div className="automated_border" />
-                  <div className="automated_item">
+                  <div className="automated_item" data-category-title="Instrument Clusters">
                     <div data-reveal="true" className="automated_item-left">
-                      <h3 className="t-heading-3-md">Instrument Clusters</h3>
                       <p className="t-paragraph-2-rg">
                         Fully integrated cluster solutions combining multiple
                         instruments into a single assembly.
@@ -1139,9 +1130,8 @@ export default function Page() {
                     </div>
                   </div>
                   <div className="automated_border" />
-                  <div className="automated_item">
+                  <div className="automated_item" data-category-title="Gauges">
                     <div data-reveal="true" className="automated_item-left">
-                      <h3 className="t-heading-3-md">Gauges</h3>
                       <p className="t-paragraph-2-rg">
                         Reliable analogue and digital gauges for accurate
                         measurement across demanding environments.
@@ -1464,9 +1454,8 @@ export default function Page() {
                     </div>
                   </div>
                   <div className="automated_border" />
-                  <div className="automated_item">
+                  <div className="automated_item" data-category-title="Sensors & Switches">
                     <div data-reveal="true" className="automated_item-left">
-                      <h3 className="t-heading-3-md">Sensors &amp; Switches</h3>
                       <p className="t-paragraph-2-rg">
                         High-durability sensors and switches designed for
                         precise signal detection in harsh conditions.
