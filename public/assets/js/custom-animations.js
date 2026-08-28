@@ -51,25 +51,6 @@ setTimeout(() => {
 setTimeout(() => {
   const slider = document.querySelector(".case-studies-slider .swiper-wrapper");
   const slides = Array.from(document.querySelectorAll(".case-studies-slider .swiper-slide"));
-  if (!slider || !slides.length) return;
-
-  const dedupeMarketSlides = () => {
-    const seen = new Set();
-    Array.from(slider.querySelectorAll(".swiper-slide")).forEach((slide) => {
-      const title = slide.querySelector(".markets-slide-title")?.textContent.trim();
-      if (!title || seen.has(title) || slide.classList.contains("swiper-slide-duplicate")) {
-        slide.remove();
-      } else {
-        seen.add(title);
-      }
-    });
-  };
-
-  const isMobile = window.innerWidth <= 991;
-  if (isMobile) {
-    dedupeMarketSlides();
-    return;
-  }
 
   // Duplicate slides 3 times (to extend infinite loop)
   for (let i = 0; i < 3; i++) {
@@ -128,26 +109,11 @@ setTimeout(() => {
     },
 
     on: {
-      init() {
-        positionArrows();
-        updateMarketsLabel(this);
-      },
-      slideChange() {
-        updateMarketsLabel(this);
-      },
-      slideChangeTransitionEnd: positionArrows,
-      transitionEnd: positionArrows,
+      init: positionArrows,
+      slideChange: positionArrows,
       resize: positionArrows,
     }
   });
-
-  function updateMarketsLabel(swiper) {
-    const label = document.getElementById("markets-current-label");
-    if (!label || !swiper) return;
-    const active = swiper.slides[swiper.activeIndex];
-    const title = active && active.querySelector(".markets-slide-title");
-    if (title) label.textContent = title.textContent.trim();
-  }
 
   // ---------- ARROW POSITIONING (2.5rem OUTSIDE the slide, only > 991px) ----------
   function positionArrows() {
@@ -156,13 +122,8 @@ setTimeout(() => {
 
     // If mobile/tablet (<= 991px) → reset and exit
     if (window.innerWidth <= 991) {
-      [prevButton, nextButton].forEach((btn) => {
-        if (!btn) return;
-        btn.style.left = "";
-        btn.style.right = "";
-        btn.style.position = "static";
-        btn.style.transform = "";
-      });
+      if (prevButton) prevButton.style.left = "";
+      if (nextButton) nextButton.style.left = "";
       return;
     }
 
