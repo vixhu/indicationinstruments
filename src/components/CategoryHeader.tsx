@@ -7,102 +7,50 @@ export default function CategoryHeader() {
   const headerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const mq = window.matchMedia("(max-width: 991px)");
+    // Select all the automated item sections
+    const items = document.querySelectorAll(".automated_item");
+    if (!items || items.length === 0) return;
 
-    const setup = () => {
-      if (mq.matches) {
-        setActiveCategory("Our Product Categories");
-        return undefined;
-      }
-
-      const items = document.querySelectorAll(".automated_item");
-      if (!items.length) return undefined;
-
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              const categoryName = entry.target.getAttribute("data-category");
-              if (categoryName) {
-                setActiveCategory(categoryName);
-              }
-            } else if (entry.target === items[0] && entry.boundingClientRect.top > 0) {
+    // Set up an Intersection Observer
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const categoryName = entry.target.getAttribute("data-category");
+            if (categoryName) {
+              setActiveCategory(categoryName);
+            }
+          } else {
+            // If the first item leaves the viewport by scrolling up, revert to default
+            if (entry.target === items[0] && entry.boundingClientRect.top > 0) {
               setActiveCategory("Our Product Categories");
             }
-          });
-        },
-        {
-          rootMargin: "-40% 0px -40% 0px",
-          threshold: 0,
-        }
-      );
+          }
+        });
+      },
+      {
+        // Adjust the root margin to trigger when the item hits the middle of the viewport
+        rootMargin: "-40% 0px -40% 0px",
+        threshold: 0,
+      }
+    );
 
-      items.forEach((item) => observer.observe(item));
-      return () => {
-        items.forEach((item) => observer.unobserve(item));
-        observer.disconnect();
-      };
-    };
+    items.forEach((item) => observer.observe(item));
 
-    let teardown = setup();
-    const onChange = () => {
-      teardown?.();
-      teardown = setup();
-    };
-
-    mq.addEventListener("change", onChange);
     return () => {
-      mq.removeEventListener("change", onChange);
-      teardown?.();
+      items.forEach((item) => observer.unobserve(item));
+      observer.disconnect();
     };
   }, []);
 
   return (
-    <div className="automated_header" ref={headerRef} style={{ width: "100%" }}>
-      <div
-        style={{
-          display: "flex",
-          flexDirection: "column",
-          alignItems: "flex-start",
-          textAlign: "left",
-          gap: "0.75rem",
-          width: "100%",
-        }}
-      >
-        <div
-          className="label"
-          style={{
-            backgroundColor: "#C6203F",
-            color: "#ffffff",
-            padding: "0.5rem 1rem",
-            display: "inline-flex",
-            alignItems: "center",
-            gap: "0.5rem",
-            width: "fit-content",
-            alignSelf: "flex-start",
-          }}
-        >
-          <div className="icon-embed-custom w-embed text-white">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="100%"
-              height="100%"
-              viewBox="0 0 4 4"
-              fill="none"
-              preserveAspectRatio="xMidYMid meet"
-              aria-hidden="true"
-              role="img"
-            >
-              <circle cx={2} cy={2} r={2} fill="currentColor" />
-            </svg>
-          </div>
-          <div className="t-label-1-rg text-weight-semibold text-white">
-            PRODUCTS
-          </div>
+    <div className="automated_header" ref={headerRef}>
+      <div className="padding-global">
+        <div className="container-large">
+          <h2 data-reveal="true" className="t-heading-3-md" style={{ transition: "all 0.3s ease" }}>
+            {activeCategory}
+          </h2>
         </div>
-        <h2 data-reveal="true" className="t-heading-3-md" style={{ transition: "all 0.3s ease", textAlign: "left", margin: 0 }}>
-          {activeCategory}
-        </h2>
       </div>
     </div>
   );

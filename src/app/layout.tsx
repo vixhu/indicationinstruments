@@ -44,7 +44,7 @@ export default function RootLayout({
         <Script src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js" strategy="beforeInteractive" />
         <Script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js" strategy="beforeInteractive" />
         <Script src="https://rm8grw.csb.app/text-animation3.js" />
-        <Script src="/assets/js/custom-animations.js" strategy="lazyOnload" />
+        <Script src="/assets/js/custom-animations.js" strategy="afterInteractive" />
         {/* Smartsupp Live Chat script */}
         <Script id="smartsupp-script" strategy="afterInteractive">
           {`

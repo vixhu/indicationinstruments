@@ -399,17 +399,11 @@ export default function Page() {
             className="automated-section"
             style={{ backgroundColor: "#f1f7f6" }}
           >
-            <CategoryHeader />
-            <div className="automated-section-body padding-global">
+            <div className="padding-global">
               <div className="container-large">
                 <div className="automated-component">
-                  <div className="automated_item" data-category-title="Digital Displays">
-                    <div data-reveal="true" className="automated_item-left">
-                      <p className="t-paragraph-2-rg">
-                        Precision digital readouts and display solutions for
-                        industrial and automotive applications.
-                      </p>
-                    </div>
+                  <CategoryHeader />
+                  <div className="automated_item" data-category="Digital Displays" style={{ display: "grid", gridTemplateColumns: "2.5fr 1fr", gap: "3rem", alignItems: "start" }}>
                     <div
                       id="w-node-digital-displays"
                       className="automated_item-mid"
@@ -428,6 +422,7 @@ export default function Page() {
                                 width: "100%",
                                 height: "100%",
                                 objectFit: "cover",
+                                transform: "scale(1.25)",
                               }}
                             />
                           </div>
@@ -730,13 +725,7 @@ export default function Page() {
                     </div>
                   </div>
                   <div className="automated_border" />
-                  <div className="automated_item" data-category-title="Instrument Clusters">
-                    <div data-reveal="true" className="automated_item-left">
-                      <p className="t-paragraph-2-rg">
-                        Fully integrated cluster solutions combining multiple
-                        instruments into a single assembly.
-                      </p>
-                    </div>
+                  <div className="automated_item" data-category="Instrument Clusters" style={{ display: "grid", gridTemplateColumns: "2.5fr 1fr", gap: "3rem", alignItems: "start" }}>
                     <div
                       id="w-node-instrument-clusters"
                       className="automated_item-mid"
@@ -755,6 +744,7 @@ export default function Page() {
                                 width: "100%",
                                 height: "100%",
                                 objectFit: "cover",
+                                transform: "scale(1.25)",
                               }}
                             />
                           </div>
@@ -1130,13 +1120,7 @@ export default function Page() {
                     </div>
                   </div>
                   <div className="automated_border" />
-                  <div className="automated_item" data-category-title="Gauges">
-                    <div data-reveal="true" className="automated_item-left">
-                      <p className="t-paragraph-2-rg">
-                        Reliable analogue and digital gauges for accurate
-                        measurement across demanding environments.
-                      </p>
-                    </div>
+                  <div className="automated_item" data-category="Gauges" style={{ display: "grid", gridTemplateColumns: "2.5fr 1fr", gap: "3rem", alignItems: "start" }}>
                     <div id="w-node-gauges" className="automated_item-mid">
                       <div className="automated_mid-media-wrapper">
                         <div className="automated_mid-media is-3 w-embed">
@@ -1152,6 +1136,7 @@ export default function Page() {
                                 width: "100%",
                                 height: "100%",
                                 objectFit: "cover",
+                                transform: "scale(1.25)",
                               }}
                             />
                           </div>
@@ -1454,13 +1439,7 @@ export default function Page() {
                     </div>
                   </div>
                   <div className="automated_border" />
-                  <div className="automated_item" data-category-title="Sensors & Switches">
-                    <div data-reveal="true" className="automated_item-left">
-                      <p className="t-paragraph-2-rg">
-                        High-durability sensors and switches designed for
-                        precise signal detection in harsh conditions.
-                      </p>
-                    </div>
+                  <div className="automated_item" data-category="Sensors & Switches" style={{ display: "grid", gridTemplateColumns: "2.5fr 1fr", gap: "3rem", alignItems: "start" }}>
                     <div
                       id="w-node-sensors-switches"
                       className="automated_item-mid"
@@ -1479,6 +1458,7 @@ export default function Page() {
                                 width: "100%",
                                 height: "100%",
                                 objectFit: "cover",
+                                transform: "scale(1.25)",
                               }}
                             />
                           </div>
@@ -5764,6 +5744,7 @@ export default function Page() {
                           gap: "2rem",
                           padding: "2rem",
                           background: "var(--color--black)",
+                          minWidth: "min(85vw, 1400px)",
                         }}
                       >
                         <h3
@@ -5782,7 +5763,7 @@ export default function Page() {
                             gridTemplateColumns: "repeat(3, 1fr)",
                             gap: "1rem",
                             width: "100%",
-                            maxWidth: "1250px",
+                            maxWidth: "1500px",
                             margin: "0 auto",
                           }}
                         >
@@ -7147,6 +7128,7 @@ export default function Page() {
                           gap: "2rem",
                           padding: "2rem",
                           background: "var(--color--black)",
+                          minWidth: "min(85vw, 1400px)",
                         }}
                       >
                         <h3
@@ -7165,7 +7147,7 @@ export default function Page() {
                             gridTemplateColumns: "repeat(3, 1fr)",
                             gap: "1rem",
                             width: "100%",
-                            maxWidth: "1250px",
+                            maxWidth: "1500px",
                             margin: "0 auto",
                           }}
                         >

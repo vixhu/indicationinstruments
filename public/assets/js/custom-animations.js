@@ -51,6 +51,7 @@ setTimeout(() => {
 setTimeout(() => {
   const slider = document.querySelector(".case-studies-slider .swiper-wrapper");
   const slides = Array.from(document.querySelectorAll(".case-studies-slider .swiper-slide"));
+  if (!slider || !slides.length || typeof Swiper === "undefined") return;
 
   // Duplicate slides 3 times (to extend infinite loop)
   for (let i = 0; i < 3; i++) {
@@ -288,7 +289,10 @@ setTimeout(function () {
 
 
 
-gsap.registerPlugin(ScrollTrigger,SplitText);
+if (typeof gsap !== "undefined") {
+  if (typeof ScrollTrigger !== "undefined") gsap.registerPlugin(ScrollTrigger);
+  if (typeof SplitText !== "undefined") gsap.registerPlugin(SplitText);
+}
 
 
 
@@ -492,6 +496,9 @@ setTimeout(() => {
 
 
 setTimeout(() => {
+  if (typeof scrollTl === "undefined") return;
+  if (typeof ScrollTrigger === "undefined") return;
+  if (!document.querySelector(".automated-platform-section")) return;
   ScrollTrigger.create({
     animation: scrollTl,
     trigger: ".automated-platform-section",
@@ -499,9 +506,8 @@ setTimeout(() => {
     end: "bottom center",
     invalidateOnRefresh: true,
     pin: true,
-    pinspacing: false,
+    pinSpacing: false,
     scrub: true,
-    markers: true,
   });
 });
 
@@ -533,6 +539,10 @@ setTimeout(() => {
 
 //HERO ANIMATION
 setTimeout(() => {
+  const heroLines = document.querySelector(".home-hero_bottom .hero-text_text");
+  const trigger = document.querySelector(".home-hero_bottom");
+  if (!heroLines || !trigger || typeof SplitText === "undefined") return;
+
   const hasPlayedAnimation = sessionStorage.getItem("heroAnimationPlayed");
 
   // Detect iPad / touch device, only on 768px+ breakpoints
@@ -544,7 +554,6 @@ setTimeout(() => {
 
   const staggerValue = isIPad ? 0.5 : 1;
 
-  const trigger = document.querySelector(".home-hero_bottom");
   const triggerTop = trigger.getBoundingClientRect().top + window.scrollY;
   const isAtTop = window.scrollY < triggerTop;
 
