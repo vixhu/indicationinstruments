@@ -70,6 +70,69 @@ body {
   background-color: #f1f7f6 !important;
 }
 
+.automated-section .automated_item {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 2.5rem;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.automated-section .automated_item-left {
+  text-align: left;
+  position: sticky;
+  top: 120px;
+}
+
+.automated-section .automated_item-left p {
+  margin: 0;
+  max-width: 22rem;
+}
+
+.automated-section .automated_item-mid {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100%;
+  position: sticky;
+  top: 120px;
+}
+
+.automated-section .automated_mid-media-wrapper,
+.automated-section .automated_mid-media {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.automated-section .automated_item-mid img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transform: none;
+}
+
+@media screen and (max-width: 991px) {
+  .automated-section .automated_item {
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.25rem;
+    padding-top: 2rem;
+    padding-bottom: 2.25rem;
+  }
+
+  .automated-section .automated_item-mid {
+    order: -1;
+  }
+
+  .automated-section .automated_item-left p {
+    max-width: none;
+  }
+}
+
 @media screen and (max-width: 767px) {
   .about-us-leadership-grid {
     display: flex !important;
