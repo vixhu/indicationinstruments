@@ -342,6 +342,22 @@ export default async function BlogDetailPage({ params }: Props) {
                             <span style={{ fontWeight: 700, fontSize: "1.08rem", color: "#111111" }}>
                               Indication Instruments
                             </span>
+                            <svg
+                              width="19"
+                              height="19"
+                              viewBox="0 0 24 24"
+                              aria-label="Verified"
+                              style={{ display: "inline-block", verticalAlign: "middle", flexShrink: 0 }}
+                            >
+                              <path
+                                d="M22.25 12c0-1.43-.88-2.67-2.19-3.34.46-1.39.2-2.9-.81-3.91s-2.52-1.27-3.91-.81c-.67-1.31-1.91-2.19-3.34-2.19s-2.67.88-3.34 2.19c-1.39-.46-2.9-.2-3.91.81s-1.27 2.52-.81 3.91c-1.31.67-2.19 1.91-2.19 3.34s.88 2.67 2.19 3.34c-.46 1.39-.2 2.9.81 3.91s2.52 1.27 3.91.81c.67 1.31 1.91 2.19 3.34 2.19s2.67-.88 3.34-2.19c1.39.46 2.9.2 3.91-.81s1.27-2.52.81-3.91c1.31-.67 2.19-1.91 2.19-3.34z"
+                                fill="#1d9bf0"
+                              />
+                              <path
+                                d="M10.25 16.25l-3.5-3.5 1.41-1.41 2.09 2.09 5.59-5.59 1.41 1.41-7 7z"
+                                fill="#ffffff"
+                              />
+                            </svg>
                             {formattedDate && (
                               <span style={{ color: "rgba(17, 17, 17, 0.5)", fontSize: "0.95rem" }}>
                                 · {formattedDate}
