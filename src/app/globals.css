@@ -694,6 +694,24 @@ body {
   transform: translateY(-50%) scale(1.05) !important;
 }
 
+/* Keep button square background red */
+.btn-icon-icon__bg {
+  background-color: #C6203F !important;
+}
+
+/* Make the arrow icons inside the red square buttons pure white */
+.btn-icon-icon__wrap,
+.btn-icon-icon__list,
+.btn-icon-icon__arrow,
+.btn-icon-icon__arrow path,
+.btn-icon-icon svg,
+.btn-icon-icon svg path,
+.case-studies-slider-navigation-item svg,
+.case-studies-slider-navigation-item svg path {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+}
+
 .case-studies-slider-navigation-item.is-prev-button {
   left: max(1.25rem, calc(50% - 590px - 4.25rem)) !important;
   right: auto !important;
