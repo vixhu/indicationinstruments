@@ -1,12 +1,21 @@
 
 
 
+function isMobileLayout() {
+  return window.matchMedia("(max-width: 991px)").matches;
+}
+
+function isHomePage() {
+  return Boolean(document.querySelector(".home-hero"));
+}
+
 setTimeout(() => {
   const gradients = document.querySelectorAll(".circle-bg-gradient");
   if (!gradients.length) {
     console.warn("Brak elementów .circle-bg-gradient");
     return;
   }
+  if (isHomePage() && isMobileLayout()) return;
 
   let mouse = { x: 0, y: 0 };
 
@@ -451,6 +460,7 @@ setTimeout(() => {
   if (typeof scrollTl === "undefined") return;
   if (typeof ScrollTrigger === "undefined") return;
   if (!document.querySelector(".automated-platform-section")) return;
+  if (isHomePage() && isMobileLayout()) return;
   ScrollTrigger.create({
     animation: scrollTl,
     trigger: ".automated-platform-section",
@@ -491,6 +501,7 @@ setTimeout(() => {
 
 //HERO ANIMATION
 setTimeout(() => {
+  if (isMobileLayout()) return;
   const heroLines = document.querySelector(".home-hero_bottom .hero-text_text");
   const trigger = document.querySelector(".home-hero_bottom");
   if (!heroLines || !trigger || typeof SplitText === "undefined") return;
@@ -574,6 +585,7 @@ setTimeout(() => {
 
 
 setTimeout(() => {
+  if (isMobileLayout()) return;
   gsap.from(".solution_video-overlay", {
     opacity: 0,
     scrollTrigger: {
@@ -633,7 +645,7 @@ setTimeout(() => {
 
 
   setTimeout(() => {
-  
+  if (isMobileLayout()) return;
 let buttonTL = gsap.timeline({scrollTrigger: {
 trigger: ".home-hero_bottom",
 start: "bottom 140%",
@@ -658,6 +670,7 @@ display: "flex",
 
 
   setTimeout(() => {
+    if (isMobileLayout()) return;
 
     // 🔥 Twoja animacja shrink (przykład)
     const shrinkAnimation = gsap.timeline({ paused: true })
@@ -818,6 +831,7 @@ display: "flex",
 
   // Initialize Elements Reveal on Scroll
   setTimeout(() => {
+    if (isHomePage() && isMobileLayout()) return;
     initContentRevealScroll();
   })
 

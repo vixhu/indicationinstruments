@@ -4962,6 +4962,7 @@ export default function Page() {
                       }}
                     >
                       <div
+                        className="home-mobile-stats-grid"
                         style={{
                           display: "grid",
                           gridTemplateColumns: "repeat(3, 1fr)",

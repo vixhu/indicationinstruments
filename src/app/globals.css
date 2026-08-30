@@ -733,11 +733,10 @@ body {
   }
 }
 
-/* Match Smartsupp launcher: 56px circle, 20px from bottom/right */
+/* Match Smartsupp launcher: distinct gap between WhatsApp and Chatbot */
 .floating-whatsapp-btn {
   position: fixed !important;
-  /* 20px chat offset + 56px chat button + 8px gap */
-  bottom: 84px !important;
+  bottom: 98px !important;
   right: 20px !important;
   width: 56px !important;
   height: 56px !important;
@@ -761,11 +760,49 @@ body {
 }
 
 .floating-whatsapp-btn svg {
-  width: 28px !important;
-  height: 28px !important;
+  width: 30px !important;
+  height: 30px !important;
   display: block !important;
   fill: #ffffff !important;
   color: #ffffff !important;
+}
+
+@media screen and (max-width: 991px) {
+  .floating-whatsapp-btn {
+    bottom: 96px !important;
+    right: 20px !important;
+    width: 54px !important;
+    height: 54px !important;
+  }
+  .floating-whatsapp-btn svg {
+    width: 28px !important;
+    height: 28px !important;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .floating-whatsapp-btn {
+    bottom: 86px !important;
+    right: 16px !important;
+    width: 48px !important;
+    height: 48px !important;
+  }
+  .floating-whatsapp-btn svg {
+    width: 26px !important;
+    height: 26px !important;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .home-mobile-stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .home-mobile-stats-grid {
+    grid-template-columns: 1fr !important;
+  }
 }
 
 .navbar14_container {
@@ -1201,5 +1238,196 @@ body {
 .label.is-black circle {
   color: #ffffff !important;
   fill: #ffffff !important;
+}
+
+/* Homepage mobile only — desktop styles are untouched */
+@media screen and (max-width: 991px) {
+  body:has(.home-hero) .home-hero,
+  body:has(.home-hero) .automated-section,
+  body:has(.home-hero) .solution-section,
+  body:has(.home-hero) .the-problem-section,
+  body:has(.home-hero) .case-studies-section {
+    animation: none !important;
+  }
+
+  body:has(.home-hero) .home-hero [data-reveal],
+  body:has(.home-hero) .home-hero [data-reveal-group],
+  body:has(.home-hero) .automated-section [data-reveal],
+  body:has(.home-hero) .automated-section [data-reveal-group],
+  body:has(.home-hero) .solution-section [data-reveal],
+  body:has(.home-hero) .solution-section [data-reveal-group],
+  body:has(.home-hero) .the-problem-section [data-reveal],
+  body:has(.home-hero) .the-problem-section [data-reveal-group],
+  body:has(.home-hero) .case-studies-section [data-reveal],
+  body:has(.home-hero) .case-studies-section [data-reveal-group] {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    translate: none !important;
+  }
+
+  body:has(.home-hero) .heading-wrap {
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  body:has(.home-hero) .heading-wrap h1,
+  body:has(.home-hero) .heading-wrap h2 {
+    transform: none !important;
+  }
+
+  body:has(.home-hero) .home-hero,
+  body:has(.home-hero) .home-hero_heading,
+  body:has(.home-hero) .home-hero_heading h1,
+  body:has(.home-hero) .home-hero_subtext,
+  body:has(.home-hero) .home-hero_subtext p,
+  body:has(.home-hero) .automated-section h2,
+  body:has(.home-hero) .automated-section h3,
+  body:has(.home-hero) .automated-section h4,
+  body:has(.home-hero) .automated-section p,
+  body:has(.home-hero) .automated_item-left,
+  body:has(.home-hero) .automated-item-right,
+  body:has(.home-hero) .the-solution-content-item-content,
+  body:has(.home-hero) .solution-section h2,
+  body:has(.home-hero) .solution-section h3,
+  body:has(.home-hero) .solution-section p,
+  body:has(.home-hero) .solution_header,
+  body:has(.home-hero) .the-problem-heading,
+  body:has(.home-hero) .the-problem-heading h2,
+  body:has(.home-hero) .the-problem-item-heading,
+  body:has(.home-hero) .the-problem-item,
+  body:has(.home-hero) .case-studies-heading,
+  body:has(.home-hero) .case-studies-heading h2 {
+    text-align: left !important;
+  }
+
+  body:has(.home-hero) .home-hero_heading,
+  body:has(.home-hero) .hero-heading-wrapper,
+  body:has(.home-hero) .automated_header-inner,
+  body:has(.home-hero) .automated_header .container-large,
+  body:has(.home-hero) .solution_header,
+  body:has(.home-hero) .the-problem-heading {
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+  }
+
+  body:has(.home-hero) .automated_header .label,
+  body:has(.home-hero) .solution_header .label,
+  body:has(.home-hero) .the-problem-heading .label {
+    margin-left: 0 !important;
+    margin-right: auto !important;
+    align-self: flex-start !important;
+  }
+
+  body:has(.home-hero) .automated_header h2 {
+    text-align: left !important;
+  }
+
+  body:has(.home-hero) .automated-section .automated_item-left,
+  body:has(.home-hero) .automated-section .automated_item-mid {
+    position: relative !important;
+    top: auto !important;
+    margin-top: 0 !important;
+  }
+
+  body:has(.home-hero) .automated-section .automated_mid-media,
+  body:has(.home-hero) .automated-section .automated_mid-media-wrapper {
+    transform: none !important;
+    width: 100% !important;
+    max-width: 280px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  body:has(.home-hero) .automated-section .automated_item-mid,
+  body:has(.home-hero) .automated-section .automated_item-mid img,
+  body:has(.home-hero) .the-solution-mobile-video-wrapper,
+  body:has(.home-hero) .the-problem-video-wrapper,
+  body:has(.home-hero) .solution_video,
+  body:has(.home-hero) .solution_video-scale-wrapper,
+  body:has(.home-hero) .case-studies-slider .markets-cards-grid > div {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+
+  body:has(.home-hero) .automated-section .automated_item-mid img,
+  body:has(.home-hero) .the-solution-mobile-video-wrapper img,
+  body:has(.home-hero) .the-problem-video-wrapper img,
+  body:has(.home-hero) .markets-cards-grid img {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    object-position: center !important;
+  }
+
+  body:has(.home-hero) .home-hero_video-bg {
+    clip-path: none !important;
+    -webkit-clip-path: none !important;
+  }
+
+  body:has(.home-hero) .problem_grid-center {
+    transform: none !important;
+  }
+
+  body:has(.home-hero) .solution_video-scale-wrapper {
+    width: 100% !important;
+    height: auto !important;
+    z-index: auto !important;
+  }
+
+  body:has(.home-hero) .solution_video-text,
+  body:has(.home-hero) .solution_video-overlay,
+  body:has(.home-hero) .home-hero_buttons {
+    opacity: 1 !important;
+    display: block !important;
+  }
+
+  body:has(.home-hero) .solution_left-sticky {
+    position: relative !important;
+    top: auto !important;
+  }
+
+  body:has(.home-hero) .solution_component,
+  body:has(.home-hero) .solution_content {
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  body:has(.home-hero) .solution_trigger {
+    display: none !important;
+    height: 0 !important;
+  }
+
+  body:has(.home-hero) .solution_video-transition,
+  body:has(.home-hero) .solution_video-scale {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    inset: auto !important;
+  }
+
+  body:has(.home-hero) .the-problem_component,
+  body:has(.home-hero) .the-solution-mobile_component {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+  }
+
+  body:has(.home-hero) .home-mobile-stats-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  body:has(.home-hero) .home-mobile-stats-grid > div {
+    align-items: flex-start !important;
+    text-align: left !important;
+    padding: 1.5rem 1rem !important;
+  }
+
+  body:has(.home-hero) .circle-bg-gradient {
+    display: none !important;
+  }
 }
 

@@ -55,7 +55,7 @@ export default function CategoryHeader() {
       }}
     >
       <div className="padding-global">
-        <div className="container-large" style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
+        <div className="container-large automated_header-inner" style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
           <div
             className="label"
             style={{
