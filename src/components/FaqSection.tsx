@@ -129,7 +129,8 @@ export function FaqSection() {
       className="faq-section"
       style={{ backgroundColor: "#ffffff", color: "#111111", padding: "4rem 0" }}
     >
-      <style dangerouslySetInnerHTML={{ __html: `
+      <style dangerouslySetInnerHTML={{
+        __html: `
         .faq-section {
           background-color: #ffffff !important;
           color: #111111 !important;
@@ -160,14 +161,14 @@ export function FaqSection() {
       <div className="padding-global">
         <div className="container-large">
           <div className="faq_component" style={{ display: "grid", gridTemplateColumns: "1fr 1.5fr", gap: "4rem", alignItems: "start" }}>
-            
+
             {/* LEFT COLUMN */}
             <div className="faq-heading" style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
               <div style={{ display: "inline-flex", alignItems: "center", gap: "0.75rem", backgroundColor: "#C6203F", padding: "0.5rem 1rem", borderRadius: "4px", alignSelf: "flex-start", color: "white" }}>
                 <div className="icon-embed-custom w-embed" style={{ width: "4px", height: "4px", display: "flex" }}><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
                   <circle cx={2} cy={2} r={2} fill="currentColor" />
                 </svg></div>
-                <div className="t-label-1-rg text-weight-semibold">STILL HAVE QUESTIONS?</div>
+                <div className="t-label-1-rg text-weight-semibold">FAQ</div>
               </div>
               <div className="faq-heading-wrapper">
                 <h2 className="t-heading-2-md" style={{ color: "#111", lineHeight: "1.2" }}>Questions, answered with clarity.</h2>
@@ -209,10 +210,10 @@ export function FaqSection() {
                 </a>
               </div>
             </div>
-            
+
             {/* RIGHT COLUMN */}
             <div className="faq-content" style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
-              
+
               {/* TABS */}
               <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
                 <FaqTab
@@ -231,7 +232,7 @@ export function FaqSection() {
                   onClick={() => handleTabSwitch("orders")}
                 />
               </div>
-              
+
               {/* ACCORDION ITEMS */}
               <div className="faq6_list-grid" style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
                 {faqData[activeTab].map((faq, idx) => {

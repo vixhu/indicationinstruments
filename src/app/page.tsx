@@ -5739,6 +5739,38 @@ export default function Page() {
                 <div className="container-large">
                   <div className="case-studies-heading-grid">
                     <div className="case-studies-heading">
+                      <div
+                        className="label"
+                        style={{
+                          backgroundColor: "#C6203F",
+                          color: "#ffffff",
+                          padding: "0.5rem 1rem",
+                          borderRadius: "4px",
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: "0.5rem",
+                          width: "fit-content",
+                          marginBottom: "1rem",
+                        }}
+                      >
+                        <div className="icon-embed-custom w-embed">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="100%"
+                            height="100%"
+                            viewBox="0 0 4 4"
+                            fill="none"
+                            preserveAspectRatio="xMidYMid meet"
+                            aria-hidden="true"
+                            role="img"
+                          >
+                            <circle cx={2} cy={2} r={2} fill="currentColor" />
+                          </svg>
+                        </div>
+                        <div className="t-label-1-rg text-weight-semibold">
+                          OUR MARKETS
+                        </div>
+                      </div>
                       <h2 className="t-heading-3-md">
                         Four markets, seventeen vehicle classes, one set of
                         standards.
