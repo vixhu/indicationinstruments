@@ -1,10 +1,200 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect, useMemo } from "react";
 import MobileMenu from "./MobileMenu";
+import { fetchProductsTree, ApiProductCategory, ApiProduct, getAllProductsFromNode, getFlatFamilies } from "@/lib/products";
+
+const DEFAULT_PRODUCTS_TREE: ApiProductCategory[] = [
+  {
+    id: 4,
+    name: "Digital Displays",
+    slug: "digital-displays",
+    children: [
+      {
+        id: 23,
+        name: "Made in USA (with SDK)",
+        slug: "made-in-usa-sdk",
+        launched: [
+          { product_id: 85, product_name: "C4.3", slug: "c43" },
+          { product_id: 86, product_name: "M2.3", slug: "m23" },
+          { product_id: 87, product_name: "N5T", slug: "n5t" },
+          { product_id: 7, product_name: "R2s - 2\" Round Square LCD", slug: "r2s-2-round-square-lcd" },
+          { product_id: 8, product_name: "R3s - 3\" Round With 2.8\" LCD", slug: "r3s-3-round-with-2-8-lcd" },
+          { product_id: 9, product_name: "R3 - 3\" Round Touch", slug: "r3-3-round-touch" },
+          { product_id: 10, product_name: "C3il / C3l", slug: "c3il-c3l" },
+          { product_id: 11, product_name: "C3-3.5\" Color display", slug: "c3-3-5-color-display" },
+          { product_id: 12, product_name: "C7-7\" Resistive Touch Display", slug: "c7-7-resistive-touch-display" },
+          { product_id: 13, product_name: "T5 - 5\" PCAP Display", slug: "t5-5-pcap-display" },
+          { product_id: 14, product_name: "T7i – 7″ PCAP Digital Display", slug: "t7i-7-pcap-display" },
+          { product_id: 2, product_name: "D7", slug: "d7" },
+        ],
+        upcoming: [],
+      },
+      {
+        id: 22,
+        name: "Non-Touch Screen",
+        slug: "non-touch-screen",
+        launched: [],
+        upcoming: [
+          { product_id: 47, product_name: "L10 Display", slug: "l10-display-2" },
+          { product_id: 49, product_name: "L5K Display", slug: "l5k-display" },
+          { product_id: 46, product_name: "L5 Display", slug: "l5-display-2" },
+          { product_id: 45, product_name: "N24", slug: "n24" },
+          { product_id: 44, product_name: "N76", slug: "n76" },
+          { product_id: 15, product_name: "N10.25 Display", slug: "n10-25-display" },
+          { product_id: 20, product_name: "N54", slug: "n54" },
+          { product_id: 33, product_name: "N12 Display", slug: "n12-display" },
+        ],
+      },
+      {
+        id: 21,
+        name: "Touch Screen",
+        slug: "touch-screen",
+        launched: [],
+        upcoming: [
+          { product_id: 24, product_name: "N7T", slug: "n7t" },
+        ],
+      },
+    ],
+  },
+  {
+    id: 1,
+    name: "Gauges",
+    slug: "gauges",
+    children: [
+      {
+        id: 5,
+        name: "Electronic Gauges",
+        slug: "electronic-gauges",
+        launched: [
+          { product_id: 42, product_name: "J1939 Gauges", slug: "j1939-gauges" },
+          { product_id: 40, product_name: "Analog Clock", slug: "stepper-motor" },
+          { product_id: 39, product_name: "Shut-off Gauge", slug: "shut-off-gauge" },
+          { product_id: 75, product_name: "Speedometer", slug: "speedometer" },
+          { product_id: 77, product_name: "Hour Meters", slug: "hour-meter" },
+          { product_id: 78, product_name: "Digital Fuel/Hour Meter", slug: "fuel-cum-hourmeter" },
+        ],
+        upcoming: [
+          { product_id: 74, product_name: "Tachometer", slug: "tachometer" },
+        ],
+      },
+      {
+        id: 6,
+        name: "Mechanical Gauges",
+        slug: "mechanical-gauges",
+        launched: [
+          { product_id: 41, product_name: "Mechanical Pressure Gauge", slug: "mechanical-pressure-gauge" },
+          { product_id: 76, product_name: "Mechanical Temperature Gauge", slug: "mechanical-temperature-gauge" },
+        ],
+        upcoming: [],
+      },
+    ],
+  },
+  {
+    id: 3,
+    name: "Instrument Clusters",
+    slug: "instrument-clusters",
+    children: [
+      {
+        id: 17,
+        name: "Agriculture Cluster",
+        slug: "agriculture-cluster",
+        launched: [
+          { product_id: 28, product_name: "T2C Cluster", slug: "t2c-cluster" },
+          { product_id: 32, product_name: "N3C", slug: "n3c" },
+        ],
+        upcoming: [],
+      },
+      {
+        id: 18,
+        name: "Commercial Vehicle Cluster",
+        slug: "commercial-vehicle-cluster",
+        launched: [
+          { product_id: 48, product_name: "H6", slug: "h6-4" },
+          { product_id: 3, product_name: "T3C", slug: "t3-1-6" },
+        ],
+        upcoming: [],
+      },
+      {
+        id: 20,
+        name: "EV Cluster",
+        slug: "ev-cluster",
+        launched: [
+          { product_id: 89, product_name: "EH50", slug: "eh50" },
+        ],
+        upcoming: [],
+      },
+    ],
+  },
+  {
+    id: 2,
+    name: "Sensors & Switches",
+    slug: "sensors-switches",
+    children: [
+      {
+        id: 7,
+        name: "Sensors",
+        slug: "sensors",
+        launched: [
+          { product_id: 50, product_name: "Pressure Sensor", slug: "pressure-sensor" },
+          { product_id: 51, product_name: "Temperature Sensor", slug: "temperature-sensor" },
+          { product_id: 52, product_name: "Speed Sensor", slug: "speed-sensor" },
+          { product_id: 53, product_name: "Fuel Level Sensor", slug: "fuel-level-sensor" },
+        ],
+        upcoming: [],
+      },
+      {
+        id: 8,
+        name: "Switches",
+        slug: "switches",
+        launched: [
+          { product_id: 54, product_name: "Pressure Switch", slug: "pressure-switch" },
+          { product_id: 55, product_name: "Temperature Switch", slug: "temperature-switch" },
+        ],
+        upcoming: [],
+      },
+    ],
+  },
+];
 
 export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [productsTree, setProductsTree] = useState<ApiProductCategory[]>(DEFAULT_PRODUCTS_TREE);
+  const [activeCategorySlug, setActiveCategorySlug] = useState<string>("digital-displays");
+  const [activeFamilySlug, setActiveFamilySlug] = useState<string>("all");
+
+  useEffect(() => {
+    fetchProductsTree().then((data) => {
+      if (data && data.length > 0) {
+        setProductsTree(data);
+      }
+    });
+  }, []);
+
+  const activeCategory = useMemo(() => {
+    return productsTree.find((c) => c.slug === activeCategorySlug) || productsTree[0] || DEFAULT_PRODUCTS_TREE[0];
+  }, [productsTree, activeCategorySlug]);
+
+  const families = useMemo(() => {
+    if (!activeCategory) return [];
+    return getFlatFamilies(activeCategory);
+  }, [activeCategory]);
+
+  const activeFamilyObj = useMemo(() => {
+    if (activeFamilySlug === "all") return null;
+    return families.find((f) => f.slug === activeFamilySlug) || null;
+  }, [families, activeFamilySlug]);
+
+  const displayedModels = useMemo(() => {
+    if (activeFamilyObj) {
+      return activeFamilyObj.models;
+    }
+    return activeCategory ? getAllProductsFromNode(activeCategory) : [];
+  }, [activeCategory, activeFamilyObj]);
+
+  const displayedModelsTotal = useMemo(() => {
+    return activeCategory ? getAllProductsFromNode(activeCategory).length : 0;
+  }, [activeCategory]);
 
   return (
     <>
@@ -225,78 +415,163 @@ export default function Header() {
                     >
                       <div style={{ display: "flex", gap: "1.5rem" }}>
                         {/* Column 1: Products */}
-                        <div style={{ width: "180px", flexShrink: 0 }}>
+                        <div style={{ width: "190px", flexShrink: 0 }}>
                           <div style={{ fontSize: "10px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(0,0,0,0.4)", marginBottom: "0.75rem" }}>
                             Products
                           </div>
-                          <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
-                            {[
-                              { label: "Digital Displays", href: "/products/digital-displays" },
-                              { label: "Gauges", href: "/products/gauges" },
-                              { label: "Instrument Clusters", href: "/products/instrument-clusters" },
-                              { label: "Sensors & Switches", href: "/products/sensors-switches" },
-                            ].map((p) => (
-                              <a key={p.label} href={p.href} className="navbar14_dropdown-link w-dropdown-link"
-                                style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "0.5rem", color: "#111111" }}>
-                                <span style={{ fontWeight: "bold", color: "#111111" }}>{p.label}</span>
-                                <span style={{ color: "rgba(0,0,0,0.3)", fontSize: "12px", flexShrink: 0 }}>›</span>
-                              </a>
-                            ))}
+                          <div style={{ display: "flex", flexDirection: "column", gap: "0.35rem" }}>
+                            {productsTree.map((cat) => {
+                              const isActive = cat.slug === activeCategory.slug;
+                              return (
+                                <a
+                                  key={cat.slug}
+                                  href={`/products/${cat.slug}`}
+                                  onMouseEnter={() => {
+                                    setActiveCategorySlug(cat.slug);
+                                    setActiveFamilySlug("all");
+                                  }}
+                                  className="navbar14_dropdown-link w-dropdown-link"
+                                  style={{
+                                    display: "flex",
+                                    alignItems: "center",
+                                    justifyContent: "space-between",
+                                    gap: "0.5rem",
+                                    padding: "0.45rem 0.65rem",
+                                    borderRadius: "6px",
+                                    backgroundColor: isActive ? "rgba(198, 32, 63, 0.08)" : "transparent",
+                                    color: isActive ? "#C6203F" : "#111111",
+                                    textDecoration: "none",
+                                  }}
+                                >
+                                  <span style={{ fontWeight: isActive ? 700 : 600, color: isActive ? "#C6203F" : "#111111", fontSize: "13px" }}>
+                                    {cat.name}
+                                  </span>
+                                  <span style={{ color: isActive ? "#C6203F" : "rgba(0,0,0,0.3)", fontSize: "12px", flexShrink: 0 }}>›</span>
+                                </a>
+                              );
+                            })}
                           </div>
                           <div style={{ marginTop: "1rem", paddingTop: "0.75rem", borderTop: "1px solid rgba(0,0,0,0.08)" }}>
-                            <a href="/products" className="navbar14_dropdown-link w-dropdown-link"
-                              style={{ fontSize: "11px", fontWeight: 700, color: "#C6203F", letterSpacing: "0.05em", display: "flex", alignItems: "center", gap: "0.3rem", padding: "0.25rem 0" }}>
+                            <a
+                              href="/products"
+                              className="navbar14_dropdown-link w-dropdown-link"
+                              style={{ fontSize: "11px", fontWeight: 700, color: "#C6203F", letterSpacing: "0.05em", display: "flex", alignItems: "center", gap: "0.3rem", padding: "0.25rem 0.65rem" }}
+                            >
                               BROWSE ALL PRODUCTS →
                             </a>
                           </div>
                         </div>
+
                         {/* Divider */}
                         <div style={{ width: "1px", backgroundColor: "rgba(0,0,0,0.08)", flexShrink: 0 }} />
+
                         {/* Column 2: Families */}
-                        <div style={{ width: "200px", flexShrink: 0 }}>
+                        <div style={{ width: "210px", flexShrink: 0 }}>
                           <div style={{ fontSize: "10px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(0,0,0,0.4)", marginBottom: "0.75rem" }}>
                             Families
                           </div>
-                          <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
-                            {[
-                              { label: "All", count: "21 models", href: "/products/digital-displays" },
-                              { label: "Made in USA (with SDK)", count: "8 models", href: "/products/digital-displays/made-in-usa" },
-                              { label: "Non-Touch Screen", count: "8 models", href: "/products/digital-displays/non-touch" },
-                              { label: "Touch Screen", count: "1 model", href: "/products/digital-displays/touch-screen" },
-                            ].map((f) => (
-                              <a key={f.label} href={f.href} className="navbar14_dropdown-link w-dropdown-link"
-                                style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "0.5rem", color: "#111111" }}>
-                                <div style={{ display: "flex", flexDirection: "column", gap: "0.1rem" }}>
-                                  <span style={{ fontWeight: "bold", color: "#111111" }}>{f.label}</span>
-                                  <span style={{ fontSize: "12px", color: "rgba(0,0,0,0.5)" }}>{f.count}</span>
-                                </div>
-                                <span style={{ color: "rgba(0,0,0,0.3)", fontSize: "12px", flexShrink: 0 }}>›</span>
-                              </a>
-                            ))}
+                          <div style={{ display: "flex", flexDirection: "column", gap: "0.35rem" }}>
+                            {/* "All" Option */}
+                            <a
+                              href={`/products/${activeCategory.slug}`}
+                              onMouseEnter={() => setActiveFamilySlug("all")}
+                              className="navbar14_dropdown-link w-dropdown-link"
+                              style={{
+                                display: "flex",
+                                alignItems: "center",
+                                justifyContent: "space-between",
+                                gap: "0.5rem",
+                                padding: "0.45rem 0.65rem",
+                                borderRadius: "6px",
+                                backgroundColor: activeFamilySlug === "all" ? "rgba(198, 32, 63, 0.08)" : "transparent",
+                                color: activeFamilySlug === "all" ? "#C6203F" : "#111111",
+                                textDecoration: "none",
+                              }}
+                            >
+                              <div style={{ display: "flex", flexDirection: "column", gap: "0.1rem" }}>
+                                <span style={{ fontWeight: activeFamilySlug === "all" ? 700 : 600, color: activeFamilySlug === "all" ? "#C6203F" : "#111111", fontSize: "13px" }}>
+                                  All
+                                </span>
+                                <span style={{ fontSize: "11px", color: activeFamilySlug === "all" ? "#C6203F" : "rgba(0,0,0,0.5)" }}>
+                                  {displayedModelsTotal} models
+                                </span>
+                              </div>
+                              <span style={{ color: activeFamilySlug === "all" ? "#C6203F" : "rgba(0,0,0,0.3)", fontSize: "12px", flexShrink: 0 }}>›</span>
+                            </a>
+
+                            {/* Subcategory Options */}
+                            {families.map((fam) => {
+                              const isFamActive = activeFamilySlug === fam.slug;
+                              const totalSubModels = fam.models.length;
+                              return (
+                                <a
+                                  key={fam.slug}
+                                  href={`/products/${activeCategory.slug}/${fam.slug}`}
+                                  onMouseEnter={() => setActiveFamilySlug(fam.slug)}
+                                  className="navbar14_dropdown-link w-dropdown-link"
+                                  style={{
+                                    display: "flex",
+                                    alignItems: "center",
+                                    justifyContent: "space-between",
+                                    gap: "0.5rem",
+                                    padding: "0.45rem 0.65rem",
+                                    borderRadius: "6px",
+                                    backgroundColor: isFamActive ? "rgba(198, 32, 63, 0.08)" : "transparent",
+                                    color: isFamActive ? "#C6203F" : "#111111",
+                                    textDecoration: "none",
+                                  }}
+                                >
+                                  <div style={{ display: "flex", flexDirection: "column", gap: "0.1rem" }}>
+                                    <span style={{ fontWeight: isFamActive ? 700 : 600, color: isFamActive ? "#C6203F" : "#111111", fontSize: "13px" }}>
+                                      {fam.name}
+                                    </span>
+                                    <span style={{ fontSize: "11px", color: isFamActive ? "#C6203F" : "rgba(0,0,0,0.5)" }}>
+                                      {totalSubModels} {totalSubModels === 1 ? "model" : "models"}
+                                    </span>
+                                  </div>
+                                  <span style={{ color: isFamActive ? "#C6203F" : "rgba(0,0,0,0.3)", fontSize: "12px", flexShrink: 0 }}>›</span>
+                                </a>
+                              );
+                            })}
                           </div>
                         </div>
+
                         {/* Divider */}
                         <div style={{ width: "1px", backgroundColor: "rgba(0,0,0,0.08)", flexShrink: 0 }} />
+
                         {/* Column 3: Models */}
-                        <div style={{ flex: 1 }}>
+                        <div style={{ flex: 1, minWidth: "300px" }}>
                           <div style={{ fontSize: "10px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(0,0,0,0.4)", marginBottom: "0.75rem" }}>
-                            Models &nbsp;·&nbsp; <span style={{ color: "#C6203F" }}>Made in USA (with SDK)</span>
+                            Models &nbsp;·&nbsp; <span style={{ color: "#C6203F" }}>{activeFamilyObj ? activeFamilyObj.name : `All ${activeCategory.name}`}</span>
                           </div>
-                          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.5rem 1.5rem" }}>
-                            {[
-                              "C3 - 3.5\" Color display", "C3t / C3I",
-                              "C4.3", "CT - 7\" Resistive Touch",
-                              "D7", "M2.3",
-                              "NST", "R2s - 2\" Round LCD",
-                              "R3 - 3\" Round Touch", "R3s - 2\" Round 2.8\" LCD",
-                              "T5 - 5\" PCAP Display", "T71 - 7\" PCAP Digital",
-                            ].map((model) => (
-                              <a key={model} href="/products/digital-displays/made-in-usa" className="navbar14_dropdown-link w-dropdown-link"
-                                style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "0.3rem", color: "#111111" }}>
-                                <span style={{ fontWeight: "bold", color: "#111111", fontSize: "12px", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{model}</span>
+                          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.4rem 1.25rem", maxHeight: "320px", overflowY: "auto" }}>
+                            {displayedModels.map((model) => (
+                              <a
+                                key={model.product_id || model.slug}
+                                href={`/products/${model.slug}`}
+                                className="navbar14_dropdown-link w-dropdown-link"
+                                style={{
+                                  display: "flex",
+                                  alignItems: "center",
+                                  justifyContent: "space-between",
+                                  gap: "0.3rem",
+                                  padding: "0.35rem 0.5rem",
+                                  borderRadius: "4px",
+                                  color: "#111111",
+                                  textDecoration: "none",
+                                }}
+                              >
+                                <span style={{ fontWeight: 600, color: "#111111", fontSize: "12px", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+                                  {model.product_name}
+                                </span>
                                 <span style={{ color: "rgba(0,0,0,0.3)", fontSize: "11px", flexShrink: 0 }}>›</span>
                               </a>
                             ))}
+                            {displayedModels.length === 0 && (
+                              <div style={{ color: "rgba(0,0,0,0.4)", fontSize: "12px", padding: "0.5rem" }}>
+                                No models listed in this family.
+                              </div>
+                            )}
                           </div>
                         </div>
                       </div>

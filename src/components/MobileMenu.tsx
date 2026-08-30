@@ -1,13 +1,14 @@
 "use client";
 
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
+import { fetchProductsTree, ApiProductCategory } from "@/lib/products";
 
 interface MobileMenuProps {
   isOpen: boolean;
   onClose: () => void;
 }
 
-const productLinks = [
+const DEFAULT_PRODUCT_LINKS = [
   { label: "Digital Displays", href: "/products/digital-displays" },
   { label: "Gauges", href: "/products/gauges" },
   { label: "Instrument Clusters", href: "/products/instrument-clusters" },
@@ -25,6 +26,20 @@ const companyLinks = [
 ];
 
 export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
+  const [productLinks, setProductLinks] = useState(DEFAULT_PRODUCT_LINKS);
+
+  useEffect(() => {
+    fetchProductsTree().then((data) => {
+      if (data && data.length > 0) {
+        setProductLinks(
+          data.map((cat) => ({
+            label: cat.name,
+            href: `/products/${cat.slug}`,
+          }))
+        );
+      }
+    });
+  }, []);
   useEffect(() => {
     if (isOpen) {
       document.body.style.overflow = "hidden";
