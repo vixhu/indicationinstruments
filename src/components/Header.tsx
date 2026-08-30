@@ -223,16 +223,14 @@ export default function Header() {
         >
           <style dangerouslySetInnerHTML={{ __html: `
             .navbar14_dropdown-link {
-              background-color: rgba(0, 0, 0, 0.08) !important;
+              transition: all 0.15s ease;
             }
             .navbar14_dropdown-link:hover {
               background-color: #C6203F !important;
-            }
-            .navbar14_dropdown-list.w--open a span {
-              color: #111111 !important;
+              color: #ffffff !important;
             }
             .navbar14_dropdown-link:hover span {
-              color: #111111 !important;
+              color: #ffffff !important;
             }
             .navbar14_mobile-spacer {
               display: none;
@@ -399,21 +397,24 @@ export default function Header() {
                     <nav
                       className="navbar14_dropdown-list w-dropdown-list"
                       style={{
-                        width: "920px",
-                        padding: "1.5rem",
+                        width: "min(1280px, calc(100vw - 2rem))",
+                        maxWidth: "1280px",
+                        padding: "1.75rem 2rem",
                         backgroundColor: "#ffffff",
                         color: "#111111",
-                        borderRadius: "14px",
+                        borderRadius: "16px",
                         border: "1px solid rgba(0,0,0,0.08)",
-                        boxShadow: "0 16px 48px rgba(0,0,0,0.14)",
+                        boxShadow: "0 20px 50px rgba(0,0,0,0.14)",
                         zIndex: 999999,
                         position: "absolute",
                         top: "100%",
-                        left: 0,
+                        left: "-360px",
                         marginTop: "0.5rem",
+                        boxSizing: "border-box",
+                        overflowX: "hidden",
                       }}
                     >
-                      <div style={{ display: "flex", gap: "1.5rem" }}>
+                      <div style={{ display: "flex", gap: "1.75rem", width: "100%", boxSizing: "border-box" }}>
                         {/* Column 1: Products */}
                         <div style={{ width: "190px", flexShrink: 0 }}>
                           <div style={{ fontSize: "10px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(0,0,0,0.4)", marginBottom: "0.75rem" }}>
@@ -436,26 +437,26 @@ export default function Header() {
                                     alignItems: "center",
                                     justifyContent: "space-between",
                                     gap: "0.5rem",
-                                    padding: "0.45rem 0.65rem",
-                                    borderRadius: "6px",
-                                    backgroundColor: isActive ? "rgba(198, 32, 63, 0.08)" : "transparent",
-                                    color: isActive ? "#C6203F" : "#111111",
+                                    padding: "0.6rem 0.85rem",
+                                    borderRadius: "8px",
+                                    backgroundColor: isActive ? "#C6203F" : "rgba(0, 0, 0, 0.05)",
+                                    color: isActive ? "#ffffff" : "#111111",
                                     textDecoration: "none",
                                   }}
                                 >
-                                  <span style={{ fontWeight: isActive ? 700 : 600, color: isActive ? "#C6203F" : "#111111", fontSize: "13px" }}>
+                                  <span style={{ fontWeight: isActive ? 700 : 600, color: isActive ? "#ffffff" : "#111111", fontSize: "13px" }}>
                                     {cat.name}
                                   </span>
-                                  <span style={{ color: isActive ? "#C6203F" : "rgba(0,0,0,0.3)", fontSize: "12px", flexShrink: 0 }}>›</span>
+                                  <span style={{ color: isActive ? "#ffffff" : "rgba(0,0,0,0.3)", fontSize: "12px", flexShrink: 0 }}>›</span>
                                 </a>
                               );
                             })}
                           </div>
-                          <div style={{ marginTop: "1rem", paddingTop: "0.75rem", borderTop: "1px solid rgba(0,0,0,0.08)" }}>
+                          <div style={{ marginTop: "1.25rem", paddingTop: "0.85rem", borderTop: "1px solid rgba(0,0,0,0.08)" }}>
                             <a
                               href="/products"
                               className="navbar14_dropdown-link w-dropdown-link"
-                              style={{ fontSize: "11px", fontWeight: 700, color: "#C6203F", letterSpacing: "0.05em", display: "flex", alignItems: "center", gap: "0.3rem", padding: "0.25rem 0.65rem" }}
+                              style={{ fontSize: "11px", fontWeight: 700, color: "#C6203F", letterSpacing: "0.05em", display: "flex", alignItems: "center", gap: "0.3rem", padding: "0.25rem 0.5rem", backgroundColor: "transparent" }}
                             >
                               BROWSE ALL PRODUCTS →
                             </a>
@@ -466,11 +467,20 @@ export default function Header() {
                         <div style={{ width: "1px", backgroundColor: "rgba(0,0,0,0.08)", flexShrink: 0 }} />
 
                         {/* Column 2: Families */}
-                        <div style={{ width: "210px", flexShrink: 0 }}>
+                        <div style={{ width: "250px", flexShrink: 0 }}>
                           <div style={{ fontSize: "10px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(0,0,0,0.4)", marginBottom: "0.75rem" }}>
                             Families
                           </div>
-                          <div style={{ display: "flex", flexDirection: "column", gap: "0.35rem" }}>
+                          <div style={{
+                            display: "flex",
+                            flexDirection: "column",
+                            gap: "0.35rem",
+                            maxHeight: "560px",
+                            overflowY: "auto",
+                            overflowX: "hidden",
+                            scrollbarWidth: "none",
+                            paddingRight: "2px",
+                          }}>
                             {/* "All" Option */}
                             <a
                               href={`/products/${activeCategory.slug}`}
@@ -481,22 +491,22 @@ export default function Header() {
                                 alignItems: "center",
                                 justifyContent: "space-between",
                                 gap: "0.5rem",
-                                padding: "0.45rem 0.65rem",
-                                borderRadius: "6px",
-                                backgroundColor: activeFamilySlug === "all" ? "rgba(198, 32, 63, 0.08)" : "transparent",
-                                color: activeFamilySlug === "all" ? "#C6203F" : "#111111",
+                                padding: "0.6rem 0.85rem",
+                                borderRadius: "8px",
+                                backgroundColor: activeFamilySlug === "all" ? "#C6203F" : "rgba(0, 0, 0, 0.05)",
+                                color: activeFamilySlug === "all" ? "#ffffff" : "#111111",
                                 textDecoration: "none",
                               }}
                             >
                               <div style={{ display: "flex", flexDirection: "column", gap: "0.1rem" }}>
-                                <span style={{ fontWeight: activeFamilySlug === "all" ? 700 : 600, color: activeFamilySlug === "all" ? "#C6203F" : "#111111", fontSize: "13px" }}>
+                                <span style={{ fontWeight: activeFamilySlug === "all" ? 700 : 600, color: activeFamilySlug === "all" ? "#ffffff" : "#111111", fontSize: "13px" }}>
                                   All
                                 </span>
-                                <span style={{ fontSize: "11px", color: activeFamilySlug === "all" ? "#C6203F" : "rgba(0,0,0,0.5)" }}>
+                                <span style={{ fontSize: "11px", color: activeFamilySlug === "all" ? "rgba(255, 255, 255, 0.85)" : "rgba(0,0,0,0.5)" }}>
                                   {displayedModelsTotal} models
                                 </span>
                               </div>
-                              <span style={{ color: activeFamilySlug === "all" ? "#C6203F" : "rgba(0,0,0,0.3)", fontSize: "12px", flexShrink: 0 }}>›</span>
+                              <span style={{ color: activeFamilySlug === "all" ? "#ffffff" : "rgba(0,0,0,0.3)", fontSize: "12px", flexShrink: 0 }}>›</span>
                             </a>
 
                             {/* Subcategory Options */}
@@ -514,22 +524,22 @@ export default function Header() {
                                     alignItems: "center",
                                     justifyContent: "space-between",
                                     gap: "0.5rem",
-                                    padding: "0.45rem 0.65rem",
-                                    borderRadius: "6px",
-                                    backgroundColor: isFamActive ? "rgba(198, 32, 63, 0.08)" : "transparent",
-                                    color: isFamActive ? "#C6203F" : "#111111",
+                                    padding: "0.6rem 0.85rem",
+                                    borderRadius: "8px",
+                                    backgroundColor: isFamActive ? "#C6203F" : "rgba(0, 0, 0, 0.05)",
+                                    color: isFamActive ? "#ffffff" : "#111111",
                                     textDecoration: "none",
                                   }}
                                 >
                                   <div style={{ display: "flex", flexDirection: "column", gap: "0.1rem" }}>
-                                    <span style={{ fontWeight: isFamActive ? 700 : 600, color: isFamActive ? "#C6203F" : "#111111", fontSize: "13px" }}>
+                                    <span style={{ fontWeight: isFamActive ? 700 : 600, color: isFamActive ? "#ffffff" : "#111111", fontSize: "13px" }}>
                                       {fam.name}
                                     </span>
-                                    <span style={{ fontSize: "11px", color: isFamActive ? "#C6203F" : "rgba(0,0,0,0.5)" }}>
+                                    <span style={{ fontSize: "11px", color: isFamActive ? "rgba(255, 255, 255, 0.85)" : "rgba(0,0,0,0.5)" }}>
                                       {totalSubModels} {totalSubModels === 1 ? "model" : "models"}
                                     </span>
                                   </div>
-                                  <span style={{ color: isFamActive ? "#C6203F" : "rgba(0,0,0,0.3)", fontSize: "12px", flexShrink: 0 }}>›</span>
+                                  <span style={{ color: isFamActive ? "#ffffff" : "rgba(0,0,0,0.3)", fontSize: "12px", flexShrink: 0 }}>›</span>
                                 </a>
                               );
                             })}
@@ -540,11 +550,20 @@ export default function Header() {
                         <div style={{ width: "1px", backgroundColor: "rgba(0,0,0,0.08)", flexShrink: 0 }} />
 
                         {/* Column 3: Models */}
-                        <div style={{ flex: 1, minWidth: "300px" }}>
+                        <div style={{ flex: 1, minWidth: 0, overflowX: "hidden" }}>
                           <div style={{ fontSize: "10px", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(0,0,0,0.4)", marginBottom: "0.75rem" }}>
                             Models &nbsp;·&nbsp; <span style={{ color: "#C6203F" }}>{activeFamilyObj ? activeFamilyObj.name : `All ${activeCategory.name}`}</span>
                           </div>
-                          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.4rem 1.25rem", maxHeight: "320px", overflowY: "auto" }}>
+                          <div style={{
+                            display: "grid",
+                            gridTemplateColumns: "repeat(auto-fill, minmax(215px, 1fr))",
+                            gap: "0.45rem 0.75rem",
+                            maxHeight: "560px",
+                            overflowY: "auto",
+                            overflowX: "hidden",
+                            scrollbarWidth: "none",
+                            paddingRight: "2px",
+                          }}>
                             {displayedModels.map((model) => (
                               <a
                                 key={model.product_id || model.slug}
@@ -554,14 +573,16 @@ export default function Header() {
                                   display: "flex",
                                   alignItems: "center",
                                   justifyContent: "space-between",
-                                  gap: "0.3rem",
-                                  padding: "0.35rem 0.5rem",
-                                  borderRadius: "4px",
+                                  gap: "0.45rem",
+                                  padding: "0.55rem 0.8rem",
+                                  borderRadius: "8px",
+                                  backgroundColor: "rgba(0, 0, 0, 0.05)",
                                   color: "#111111",
                                   textDecoration: "none",
+                                  boxSizing: "border-box",
                                 }}
                               >
-                                <span style={{ fontWeight: 600, color: "#111111", fontSize: "12px", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+                                <span style={{ fontWeight: 600, color: "#111111", fontSize: "12.5px", lineHeight: "1.35", whiteSpace: "normal", wordBreak: "break-word" }}>
                                   {model.product_name}
                                 </span>
                                 <span style={{ color: "rgba(0,0,0,0.3)", fontSize: "11px", flexShrink: 0 }}>›</span>
@@ -608,158 +629,63 @@ export default function Header() {
                       className="navbar14_dropdown-list w-dropdown-list"
                       style={{
                         width: "320px",
-                        padding: "1.5rem",
+                        padding: "1.25rem",
                         backgroundColor: "#ffffff",
                         color: "#111111",
                         borderRadius: "14px",
                         border: "1px solid rgba(0,0,0,0.08)",
                         boxShadow: "0 16px 48px rgba(0,0,0,0.14)",
+                        zIndex: 999999,
+                        position: "absolute",
+                        top: "100%",
+                        left: 0,
+                        marginTop: "0.5rem",
+                        boxSizing: "border-box",
                       }}
                     >
-                      {" "}
                       <div
                         style={{
                           display: "flex",
                           flexDirection: "column",
-                          gap: "0.5rem",
-                          alignItems: "flex-start",
-                          textAlign: "left"
+                          gap: "0.35rem",
+                          alignItems: "stretch",
+                          width: "100%",
                         }}
                       >
-                        {" "}
-                        <a
-                          href="/company-profile"
-                          className="navbar14_dropdown-link w-dropdown-link"
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: "0.2rem",
-                          }}
-                        >
-                          {" "}
-                          <span
-                            style={{ fontWeight: "bold", color: "#111111" }}
+                        {[
+                          { title: "Company Profile", subtitle: "Our story since 1976", href: "/company-profile" },
+                          { title: "Our Markets", subtitle: "Global footprint", href: "/company/markets" },
+                          { title: "Quality & Certifications", subtitle: "IATF 16949 - ISO 14001", href: "/quality" },
+                          { title: "Catalogues", subtitle: "Product catalogs and brochures", href: "/catalogues" },
+                          { title: "Careers", subtitle: "Open roles", href: "/careers" },
+                          { title: "Blogs", subtitle: "Latest news and insights", href: "/blog" },
+                          { title: "Annual Returns", subtitle: "Financial reports", href: "/annual-returns" },
+                        ].map((item) => (
+                          <a
+                            key={item.title}
+                            href={item.href}
+                            className="navbar14_dropdown-link w-dropdown-link"
+                            style={{
+                              display: "flex",
+                              flexDirection: "column",
+                              gap: "0.15rem",
+                              padding: "0.55rem 0.85rem",
+                              borderRadius: "8px",
+                              backgroundColor: "rgba(0, 0, 0, 0.05)",
+                              color: "#111111",
+                              textDecoration: "none",
+                              boxSizing: "border-box",
+                              width: "100%",
+                            }}
                           >
-                            Company Profile
-                          </span>{" "}
-                          <span style={{ fontSize: "12px", opacity: 0.6 }}>
-                            Our story since 1976
-                          </span>{" "}
-                        </a>{" "}
-                        <a
-                          href="/company/markets"
-                          className="navbar14_dropdown-link w-dropdown-link"
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: "0.2rem",
-                          }}
-                        >
-                          {" "}
-                          <span
-                            style={{ fontWeight: "bold", color: "#111111" }}
-                          >
-                            Our Markets
-                          </span>{" "}
-                          <span style={{ fontSize: "12px", opacity: 0.6 }}>
-                            Global footprint
-                          </span>{" "}
-                        </a>{" "}
-                        <a
-                          href="/quality"
-                          className="navbar14_dropdown-link w-dropdown-link"
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: "0.2rem",
-                          }}
-                        >
-                          {" "}
-                          <span
-                            style={{ fontWeight: "bold", color: "#111111" }}
-                          >
-                            Quality &amp; Certifications
-                          </span>{" "}
-                          <span style={{ fontSize: "12px", opacity: 0.6 }}>
-                            IATF 16949 - ISO 14001
-                          </span>{" "}
-                        </a>{" "}
-                        <a
-                          href="/catalogues"
-                          className="navbar14_dropdown-link w-dropdown-link"
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: "0.2rem",
-                          }}
-                        >
-                          {" "}
-                          <span
-                            style={{ fontWeight: "bold", color: "#111111" }}
-                          >
-                            Catalogues
-                          </span>{" "}
-                          <span style={{ fontSize: "12px", opacity: 0.6 }}>
-                            Product catalogs and brochures
-                          </span>{" "}
-                        </a>{" "}
-                        <a
-                          href="/careers"
-                          className="navbar14_dropdown-link w-dropdown-link"
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: "0.2rem",
-                          }}
-                        >
-                          {" "}
-                          <span
-                            style={{ fontWeight: "bold", color: "#111111" }}
-                          >
-                            Careers
-                          </span>{" "}
-                          <span style={{ fontSize: "12px", opacity: 0.6 }}>
-                            Open roles
-                          </span>{" "}
-                        </a>{" "}
-                        <a
-                          href="/blog"
-                          className="navbar14_dropdown-link w-dropdown-link"
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: "0.2rem",
-                          }}
-                        >
-                          {" "}
-                          <span
-                            style={{ fontWeight: "bold", color: "#111111" }}
-                          >
-                            Blogs
-                          </span>{" "}
-                          <span style={{ fontSize: "12px", opacity: 0.6 }}>
-                            Latest news and insights
-                          </span>{" "}
-                        </a>{" "}
-                        <a
-                          href="/annual-returns"
-                          className="navbar14_dropdown-link w-dropdown-link"
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: "0.2rem",
-                          }}
-                        >
-                          {" "}
-                          <span
-                            style={{ fontWeight: "bold", color: "#111111" }}
-                          >
-                            Annual Returns
-                          </span>{" "}
-                          <span style={{ fontSize: "12px", opacity: 0.6 }}>
-                            Financial reports
-                          </span>{" "}
-                        </a>{" "}
+                            <span style={{ fontWeight: 600, fontSize: "13px", color: "#111111" }}>
+                              {item.title}
+                            </span>
+                            <span style={{ fontSize: "11px", opacity: 0.65 }}>
+                              {item.subtitle}
+                            </span>
+                          </a>
+                        ))}
                       </div>
                     </nav>{" "}
                   </div>{" "}
