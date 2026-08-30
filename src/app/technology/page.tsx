@@ -89,7 +89,7 @@ export default function TechnologyPage() {
         <section
           style={{
             position: "relative",
-            paddingTop: "3rem",
+            paddingTop: "clamp(4.5rem, 7vw, 6.5rem)",
             paddingBottom: "4rem",
             borderBottom: "1px solid rgba(0, 0, 0, 0.08)",
             backgroundColor: "#ffffff"
@@ -383,58 +383,45 @@ export default function TechnologyPage() {
                   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "2rem" }}>
                     <div style={{ backgroundColor: "#ffffff", borderRadius: "16px", border: "1px solid rgba(0,0,0,0.08)", overflow: "hidden", display: "flex", flexDirection: "column", boxShadow: "0 4px 20px rgba(0,0,0,0.04)" }}>
                       <div style={{ width: "100%", aspectRatio: "4/3", overflow: "hidden", backgroundColor: "rgba(198, 32, 63, 0.05)" }}>
-                        <img src="/assets/technology%20page/exp1.png" alt="Chief Technology Officer" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top center" }} />
+                        <img src="/assets/technology%20page/exp1.png" alt="Anuj Garg - Chief Technology Officer" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top center" }} />
                       </div>
                       <div style={{ padding: "1.5rem" }}>
-                        <h3 style={{ fontSize: "1.25rem", fontWeight: 700, marginBottom: "0.25rem", color: "#111111" }}>Leadership</h3>
-                        <div style={{ fontSize: "0.95rem", color: "#C6203F", fontWeight: 600 }}>Chief Technology Officer</div>
+                        <h3 style={{ fontSize: "1.25rem", fontWeight: 700, marginBottom: "0.25rem", color: "#111111" }}>Anuj Garg</h3>
+                        <div style={{ fontSize: "0.95rem", color: "#C6203F", fontWeight: 600, marginBottom: "0.25rem" }}>Chief Technology Officer</div>
+                        <div style={{ fontSize: "0.85rem", color: "rgba(17,17,17,0.65)" }}>Engineering Tech. Centre (Faridabad)</div>
                       </div>
                     </div>
                     <div style={{ backgroundColor: "#ffffff", borderRadius: "16px", border: "1px solid rgba(0,0,0,0.08)", overflow: "hidden", display: "flex", flexDirection: "column", boxShadow: "0 4px 20px rgba(0,0,0,0.04)" }}>
                       <div style={{ width: "100%", aspectRatio: "4/3", overflow: "hidden", backgroundColor: "rgba(198, 32, 63, 0.05)" }}>
-                        <img src="/assets/technology%20page/exp2.png" alt="Head of Technology Centre" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top center" }} />
+                        <img src="/assets/technology%20page/exp2.png" alt="Ranjit Abhyankar - Head of Tech Centre" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top center" }} />
                       </div>
                       <div style={{ padding: "1.5rem" }}>
-                        <h3 style={{ fontSize: "1.25rem", fontWeight: 700, marginBottom: "0.25rem", color: "#111111" }}>Leadership</h3>
-                        <div style={{ fontSize: "0.95rem", color: "#C6203F", fontWeight: 600 }}>Head of Tech Centre</div>
+                        <h3 style={{ fontSize: "1.25rem", fontWeight: 700, marginBottom: "0.25rem", color: "#111111" }}>Ranjit Abhyankar</h3>
+                        <div style={{ fontSize: "0.95rem", color: "#C6203F", fontWeight: 600, marginBottom: "0.25rem" }}>Head of Tech Centre</div>
+                        <div style={{ fontSize: "0.85rem", color: "rgba(17,17,17,0.65)" }}>Engineering Tech. Centre (Faridabad)</div>
                       </div>
                     </div>
                   </div>
                 </div>
 
                 {/* Column 2: Advisory & Strategy */}
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "4rem", alignItems: "flex-start" }}>
-                  <div>
-                    <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1rem" }}>
-                      <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
-                        <div className="icon-embed-custom w-embed">
-                          <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
-                            <circle cx={2} cy={2} r={2} fill="currentColor" />
-                          </svg>
-                        </div>
-                        <div className="t-label-1-rg text-weight-semibold">ADVISORY</div>
+                <div style={{ maxWidth: "800px" }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1rem" }}>
+                    <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none' }}>
+                      <div className="icon-embed-custom w-embed">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 4 4" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true" role="img">
+                          <circle cx={2} cy={2} r={2} fill="currentColor" />
+                        </svg>
                       </div>
-                    </div>
-                    <h2 style={{ fontSize: "2rem", fontWeight: 700, marginBottom: "1.5rem", lineHeight: 1.2, color: "#111111" }}>
-                      Technology Strategy Advisory
-                    </h2>
-                    <p style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.05rem", lineHeight: 1.7, margin: 0 }}>
-                      We have appointed Peter Osterberg, an internationally respected former Tier-1 executive with expertise in vehicle electronics and software platforms, as our Technology Strategy Consultant, to help formulate our long-term technology and product roadmap.
-                    </p>
-                  </div>
-
-                  {/* Advisory Member */}
-                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(260px, 1fr))", gap: "2rem" }}>
-                    <div style={{ backgroundColor: "#ffffff", borderRadius: "16px", border: "1px solid rgba(0,0,0,0.08)", overflow: "hidden", display: "flex", flexDirection: "column", boxShadow: "0 4px 20px rgba(0,0,0,0.04)" }}>
-                      <div style={{ width: "100%", aspectRatio: "4/3", overflow: "hidden", backgroundColor: "rgba(198, 32, 63, 0.05)" }}>
-                        <img src="/assets/technology%20page/strat1.png" alt="Technology Strategy Consultant" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top center" }} />
-                      </div>
-                      <div style={{ padding: "1.5rem" }}>
-                        <h3 style={{ fontSize: "1.25rem", fontWeight: 700, marginBottom: "0.25rem", color: "#111111" }}>Peter Osterberg</h3>
-                        <div style={{ fontSize: "0.95rem", color: "#C6203F", fontWeight: 600 }}>Technology Strategy Consultant</div>
-                      </div>
+                      <div className="t-label-1-rg text-weight-semibold">ADVISORY</div>
                     </div>
                   </div>
+                  <h2 style={{ fontSize: "2rem", fontWeight: 700, marginBottom: "1.5rem", lineHeight: 1.2, color: "#111111" }}>
+                    Technology Strategy Advisory
+                  </h2>
+                  <p style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.05rem", lineHeight: 1.7, margin: 0 }}>
+                    We have appointed Peter Osterberg, an internationally respected former Tier-1 executive with expertise in vehicle electronics and software platforms, as our Technology Strategy Consultant, to help formulate our long-term technology and product roadmap.
+                  </p>
                 </div>
 
               </div>
