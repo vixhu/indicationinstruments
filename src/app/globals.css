@@ -705,13 +705,82 @@ body {
   margin: 0 auto !important;
 }
 
+@media screen and (max-width: 991px) {
+  .case-studies-slider {
+    overflow: visible !important;
+  }
+
+  .case-studies-slider .swiper-wrapper {
+    display: flex !important;
+    flex-direction: column !important;
+    transform: none !important;
+    height: auto !important;
+    width: 100% !important;
+    gap: 2rem !important;
+  }
+
+  .case-studies-slider .swiper-slide {
+    width: 100% !important;
+    max-width: 100% !important;
+    opacity: 1 !important;
+    transform: none !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .case-studies-slider .swiper-slide-duplicate,
+  .case-studies-slider .swiper-notification {
+    display: none !important;
+  }
+
+  .case-studies-slider .markets-cards-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: none !important;
+    gap: 1.25rem !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .case-studies-slider .markets-cards-grid > div {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 200px !important;
+    max-height: 200px !important;
+    aspect-ratio: auto !important;
+    flex: 0 0 auto !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .case-studies-slider-slide_component {
+    padding: 1rem 1rem 0.5rem !important;
+    gap: 0.85rem !important;
+  }
+
+  .case-studies-slider-navigation,
+  .case-studies-pagination,
+  .markets-nav-row {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    height: 0 !important;
+    overflow: hidden !important;
+  }
+}
+
 .case-studies-slider .markets-cards-grid > div {
   position: relative;
-  width: 100% !important;
-  max-width: 100% !important;
-  aspect-ratio: 1 / 1 !important;
   overflow: hidden;
   margin: 0 auto;
+}
+
+@media screen and (min-width: 992px) {
+  .case-studies-slider .markets-cards-grid > div {
+    width: 100% !important;
+    max-width: 100% !important;
+    aspect-ratio: 1 / 1 !important;
+  }
 }
 
 .case-studies-slider .markets-cards-grid img {
@@ -1566,10 +1635,21 @@ body {
   body:has(.home-hero) .the-problem-video-wrapper,
   body:has(.home-hero) .solution_video,
   body:has(.home-hero) .solution_video-scale-wrapper,
-  body:has(.home-hero) .case-studies-slider .markets-cards-grid > div {
+  body:has(.home-hero) .case-studies-slider .markets-cards-grid {
     display: flex !important;
-    justify-content: center !important;
-    align-items: center !important;
+    flex-direction: column !important;
+    grid-template-columns: none !important;
+  }
+
+  body:has(.home-hero) .case-studies-slider .markets-cards-grid > div {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 200px !important;
+    max-height: 200px !important;
+    aspect-ratio: auto !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
   }
 
   body:has(.home-hero) .automated-section .automated_item-mid img,

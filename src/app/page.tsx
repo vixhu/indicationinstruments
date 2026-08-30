@@ -5874,17 +5874,7 @@ export default function Page() {
                         >
                           Automotive
                         </h3>
-                        <div
-                          className="markets-cards-grid"
-                          style={{
-                            display: "grid",
-                            gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
-                            gap: "1.5rem",
-                            width: "100%",
-                            maxWidth: "1180px",
-                            margin: "0 auto",
-                          }}
-                        >
+                        <div className="markets-cards-grid">
                           <div
                             style={{
                               position: "relative",
@@ -6230,17 +6220,7 @@ export default function Page() {
                         >
                           Off Road
                         </h3>
-                        <div
-                          className="markets-cards-grid"
-                          style={{
-                            display: "grid",
-                            gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
-                            gap: "1.5rem",
-                            width: "100%",
-                            maxWidth: "1180px",
-                            margin: "0 auto",
-                          }}
-                        >
+                        <div className="markets-cards-grid">
                           <div
                             style={{
                               position: "relative",
@@ -6692,17 +6672,7 @@ export default function Page() {
                         >
                           Speciality
                         </h3>
-                        <div
-                          className="markets-cards-grid"
-                          style={{
-                            display: "grid",
-                            gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
-                            gap: "1.5rem",
-                            width: "100%",
-                            maxWidth: "1180px",
-                            margin: "0 auto",
-                          }}
-                        >
+                        <div className="markets-cards-grid">
                           <div
                             style={{
                               position: "relative",
@@ -7260,17 +7230,7 @@ export default function Page() {
                         >
                           Non Mobility
                         </h3>
-                        <div
-                          className="markets-cards-grid"
-                          style={{
-                            display: "grid",
-                            gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
-                            gap: "1.5rem",
-                            width: "100%",
-                            maxWidth: "1180px",
-                            margin: "0 auto",
-                          }}
-                        >
+                        <div className="markets-cards-grid">
                           <div
                             style={{
                               position: "relative",
@@ -7638,7 +7598,7 @@ export default function Page() {
                 <style
                   dangerouslySetInnerHTML={{
                     __html:
-                      "\n.case-studies-slider .swiper-slide {\n  transition: transform 0.6s cubic-bezier(0.42, 0, 0.2, 1), opacity 0.6s cubic-bezier(0.42, 0, 0.2, 1);\n  opacity: 0.5;\n}\n.case-studies-slider .swiper-slide-active {\n  opacity: 1;\n}\n.case-studies-slider-navigation {\n  display: flex !important;\n  flex-direction: row !important;\n  align-items: center !important;\n  gap: 1rem !important;\n}\n.case-studies-slider-navigation-item {\n  display: flex !important;\n  align-items: center !important;\n}\n",
+                      "\n.case-studies-slider .swiper-slide {\n  transition: transform 0.6s cubic-bezier(0.42, 0, 0.2, 1), opacity 0.6s cubic-bezier(0.42, 0, 0.2, 1);\n  opacity: 0.5;\n}\n.case-studies-slider .swiper-slide-active {\n  opacity: 1;\n}\n.case-studies-slider-navigation {\n  display: flex !important;\n  flex-direction: row !important;\n  align-items: center !important;\n  gap: 1rem !important;\n}\n.case-studies-slider-navigation-item {\n  display: flex !important;\n  align-items: center !important;\n}\n@media screen and (max-width: 991px) {\n  .case-studies-slider .swiper-slide {\n    opacity: 1 !important;\n    transform: none !important;\n  }\n  .case-studies-slider-navigation {\n    display: none !important;\n  }\n}\n",
                   }}
                 />
               </div>

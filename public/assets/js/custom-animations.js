@@ -62,6 +62,9 @@ setTimeout(() => {
   const slides = Array.from(document.querySelectorAll(".case-studies-slider .swiper-slide"));
   if (!slider || !slides.length || typeof Swiper === "undefined") return;
 
+  // Mobile: keep original items stacked, no clones and no carousel
+  if (isMobileLayout()) return;
+
   // Duplicate slides 3 times (to extend infinite loop)
   for (let i = 0; i < 3; i++) {
     slides.forEach(slide => {
