@@ -707,7 +707,9 @@ body {
 .btn-icon-icon svg,
 .btn-icon-icon svg path,
 .case-studies-slider-navigation-item svg,
-.case-studies-slider-navigation-item svg path {
+.case-studies-slider-navigation-item svg path,
+.newsletter-button svg path,
+.button-text-13-icon svg path {
   color: #ffffff !important;
   fill: #ffffff !important;
 }
@@ -729,6 +731,41 @@ body {
   .case-studies-slider-navigation-item.is-next-button {
     right: 1rem !important;
   }
+}
+
+/* Match Smartsupp launcher: 56px circle, 20px from bottom/right */
+.floating-whatsapp-btn {
+  position: fixed !important;
+  /* 20px chat offset + 56px chat button + 8px gap */
+  bottom: 84px !important;
+  right: 20px !important;
+  width: 56px !important;
+  height: 56px !important;
+  box-sizing: border-box !important;
+  border-radius: 50% !important;
+  background-color: #25D366 !important;
+  color: #ffffff !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2) !important;
+  z-index: 999999 !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.floating-whatsapp-btn:hover {
+  transform: scale(1.06) !important;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45) !important;
+}
+
+.floating-whatsapp-btn svg {
+  width: 28px !important;
+  height: 28px !important;
+  display: block !important;
+  fill: #ffffff !important;
+  color: #ffffff !important;
 }
 
 .navbar14_container {
