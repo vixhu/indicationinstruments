@@ -2625,7 +2625,7 @@ export default function Page() {
                     display: "flex",
                     flexDirection: "column",
                     gap: "2rem",
-                    maxWidth: "800px",
+                    maxWidth: "950px",
                     margin: "0 auto",
                   }}
                 >
@@ -2923,21 +2923,25 @@ export default function Page() {
 
                   {/* 7. Leadership cards row */}
                   <div
+                    className="about-us-leadership-grid"
                     style={{
                       display: "grid",
                       gridTemplateColumns:
-                        "repeat(auto-fit, minmax(200px, 1fr))",
-                      gap: "1.5rem",
-                      marginTop: "2rem",
+                        "repeat(3, minmax(0, 1fr))",
+                      gap: "1.75rem",
+                      marginTop: "2.5rem",
+                      width: "100%",
                     }}
                   >
                     <div
+                      className="about-us-leadership-card"
                       style={{
                         position: "relative",
                         overflow: "hidden",
-                        borderRadius: "8px",
+                        borderRadius: "10px",
                         aspectRatio: "1/1",
                         backgroundColor: "#222",
+                        width: "100%",
                       }}
                     >
                       <img
@@ -2980,12 +2984,14 @@ export default function Page() {
                     </div>
 
                     <div
+                      className="about-us-leadership-card"
                       style={{
                         position: "relative",
                         overflow: "hidden",
-                        borderRadius: "8px",
+                        borderRadius: "10px",
                         aspectRatio: "1/1",
                         backgroundColor: "#222",
+                        width: "100%",
                       }}
                     >
                       <img
@@ -3028,12 +3034,14 @@ export default function Page() {
                     </div>
 
                     <div
+                      className="about-us-leadership-card"
                       style={{
                         position: "relative",
                         overflow: "hidden",
-                        borderRadius: "8px",
+                        borderRadius: "10px",
                         aspectRatio: "1/1",
                         backgroundColor: "#222",
+                        width: "100%",
                       }}
                     >
                       <img
@@ -3077,11 +3085,12 @@ export default function Page() {
                   </div>
 
                   <div
+                    className="about-team-feature-box"
                     style={{
-                      marginTop: "4rem",
+                      marginTop: "3rem",
                       backgroundColor: "transparent",
                       color: "#0C0C0C",
-                      padding: "3rem",
+                      padding: "2rem 1.5rem",
                       position: "relative",
                       overflow: "hidden",
                     }}
@@ -3167,26 +3176,28 @@ export default function Page() {
                         above competitors.
                       </p>
                       <div
+                        className="about-stats-grid"
                         style={{
                           display: "grid",
                           gridTemplateColumns:
-                            "repeat(auto-fit, minmax(min(100%, 240px), 1fr))",
+                            "repeat(4, minmax(0, 1fr))",
                           borderTop: "1px dashed rgba(12,12,12,0.18)",
                           borderLeft: "1px dashed rgba(12,12,12,0.18)",
                           marginTop: "2rem",
+                          width: "100%",
                         }}
                       >
                         <div
                           style={{
                             minWidth: 0,
-                            padding: "1.5rem",
+                            padding: "1.25rem 1rem",
                             borderRight: "1px dashed rgba(12,12,12,0.18)",
                             borderBottom: "1px dashed rgba(12,12,12,0.18)",
                           }}
                         >
                           <div
                             className="t-label-1-rg text-weight-semibold"
-                            style={{ opacity: 0.55, marginBottom: "1rem" }}
+                            style={{ opacity: 0.55, marginBottom: "0.75rem" }}
                           >
                             01
                           </div>
@@ -3194,8 +3205,8 @@ export default function Page() {
                             style={{
                               color: "#C6203F",
                               marginBottom: "0.25rem",
-                              fontSize: "clamp(2rem, 5vw, 3.5rem)",
-                              lineHeight: 1,
+                              fontSize: "clamp(1.5rem, 2.2vw, 2.35rem)",
+                              lineHeight: 1.1,
                               fontWeight: 600,
                               whiteSpace: "nowrap",
                             }}
@@ -3215,14 +3226,14 @@ export default function Page() {
                         <div
                           style={{
                             minWidth: 0,
-                            padding: "1.5rem",
+                            padding: "1.25rem 1rem",
                             borderRight: "1px dashed rgba(12,12,12,0.18)",
                             borderBottom: "1px dashed rgba(12,12,12,0.18)",
                           }}
                         >
                           <div
                             className="t-label-1-rg text-weight-semibold"
-                            style={{ opacity: 0.55, marginBottom: "1rem" }}
+                            style={{ opacity: 0.55, marginBottom: "0.75rem" }}
                           >
                             02
                           </div>
@@ -3230,8 +3241,8 @@ export default function Page() {
                             style={{
                               color: "#C6203F",
                               marginBottom: "0.25rem",
-                              fontSize: "clamp(2rem, 5vw, 3.5rem)",
-                              lineHeight: 1,
+                              fontSize: "clamp(1.5rem, 2.2vw, 2.35rem)",
+                              lineHeight: 1.1,
                               fontWeight: 600,
                               whiteSpace: "nowrap",
                             }}
@@ -3251,14 +3262,14 @@ export default function Page() {
                         <div
                           style={{
                             minWidth: 0,
-                            padding: "1.5rem",
+                            padding: "1.25rem 1rem",
                             borderRight: "1px dashed rgba(12,12,12,0.18)",
                             borderBottom: "1px dashed rgba(12,12,12,0.18)",
                           }}
                         >
                           <div
                             className="t-label-1-rg text-weight-semibold"
-                            style={{ opacity: 0.55, marginBottom: "1rem" }}
+                            style={{ opacity: 0.55, marginBottom: "0.75rem" }}
                           >
                             03
                           </div>
@@ -3266,8 +3277,8 @@ export default function Page() {
                             style={{
                               color: "#C6203F",
                               marginBottom: "0.25rem",
-                              fontSize: "clamp(2rem, 5vw, 3.5rem)",
-                              lineHeight: 1,
+                              fontSize: "clamp(1.5rem, 2.2vw, 2.35rem)",
+                              lineHeight: 1.1,
                               fontWeight: 600,
                               whiteSpace: "nowrap",
                             }}
@@ -3287,14 +3298,14 @@ export default function Page() {
                         <div
                           style={{
                             minWidth: 0,
-                            padding: "1.5rem",
+                            padding: "1.25rem 1rem",
                             borderRight: "1px dashed rgba(12,12,12,0.18)",
                             borderBottom: "1px dashed rgba(12,12,12,0.18)",
                           }}
                         >
                           <div
                             className="t-label-1-rg text-weight-semibold"
-                            style={{ opacity: 0.55, marginBottom: "1rem" }}
+                            style={{ opacity: 0.55, marginBottom: "0.75rem" }}
                           >
                             04
                           </div>
@@ -3302,8 +3313,8 @@ export default function Page() {
                             style={{
                               color: "#C6203F",
                               marginBottom: "0.25rem",
-                              fontSize: "clamp(2rem, 5vw, 3.5rem)",
-                              lineHeight: 1,
+                              fontSize: "clamp(1.5rem, 2.2vw, 2.35rem)",
+                              lineHeight: 1.1,
                               fontWeight: 600,
                               whiteSpace: "nowrap",
                             }}

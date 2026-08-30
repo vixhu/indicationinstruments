@@ -149,6 +149,47 @@ body {
   }
 }
 
+.about-us-leadership-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 1.75rem !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.about-us-leadership-card {
+  position: relative !important;
+  width: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  background-color: #222;
+}
+
+.about-us-leadership-card img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
+.about-stats-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  width: 100% !important;
+}
+
+@media screen and (max-width: 991px) {
+  .about-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .about-stats-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
 @media screen and (max-width: 767px) {
   .about-us-leadership-grid {
     display: flex !important;
