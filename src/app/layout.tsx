@@ -52,6 +52,8 @@ export default function RootLayout({
           {`
             var _smartsupp = _smartsupp || {};
             _smartsupp.key = '86cb7a57c6f98b1850e4f40c817d98d2083ffcfd';
+            _smartsupp.offsetX = 16;
+            _smartsupp.offsetY = 16;
             window.smartsupp||(function(d) {
               var s,c,o=smartsupp=function(){ o._.push(arguments)};o._=[];
               s=d.getElementsByTagName('script')[0];c=d.createElement('script');

@@ -871,13 +871,15 @@ body {
   }
 }
 
-/* Match Smartsupp launcher: distinct gap between WhatsApp and Chatbot */
+/* Match Smartsupp launcher: exact same 60px circle and right: 16px alignment with clean gap */
 .floating-whatsapp-btn {
   position: fixed !important;
-  bottom: 98px !important;
-  right: 20px !important;
-  width: 56px !important;
-  height: 56px !important;
+  bottom: 86px !important;
+  right: 16px !important;
+  width: 60px !important;
+  height: 60px !important;
+  padding: 0 !important;
+  border: 0 !important;
   box-sizing: border-box !important;
   border-radius: 50% !important;
   background-color: #25D366 !important;
@@ -889,6 +891,7 @@ body {
   z-index: 999999 !important;
   cursor: pointer !important;
   text-decoration: none !important;
+  overflow: hidden !important;
   transition: transform 0.2s ease, box-shadow 0.2s ease !important;
 }
 
@@ -898,37 +901,11 @@ body {
 }
 
 .floating-whatsapp-btn svg {
-  width: 30px !important;
-  height: 30px !important;
+  width: 32px !important;
+  height: 32px !important;
   display: block !important;
   fill: #ffffff !important;
   color: #ffffff !important;
-}
-
-@media screen and (max-width: 991px) {
-  .floating-whatsapp-btn {
-    bottom: 96px !important;
-    right: 20px !important;
-    width: 54px !important;
-    height: 54px !important;
-  }
-  .floating-whatsapp-btn svg {
-    width: 28px !important;
-    height: 28px !important;
-  }
-}
-
-@media screen and (max-width: 767px) {
-  .floating-whatsapp-btn {
-    bottom: 86px !important;
-    right: 16px !important;
-    width: 48px !important;
-    height: 48px !important;
-  }
-  .floating-whatsapp-btn svg {
-    width: 26px !important;
-    height: 26px !important;
-  }
 }
 
 @media screen and (max-width: 991px) {
