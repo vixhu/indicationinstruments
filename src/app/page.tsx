@@ -79,17 +79,6 @@ export default function Page() {
                     <div
                       data-reveal-group
                       className="btn-group"
-                      style={{
-                        display: "flex",
-                        gap: "1rem",
-                        flexWrap: "wrap",
-                        marginTop: "1.5rem",
-                        alignItems: "flex-start",
-                        justifyContent: "flex-start",
-                        marginLeft: 0,
-                        paddingLeft: 0,
-                        width: "100%",
-                      }}
                     >
                       <a
                         href="/products"
