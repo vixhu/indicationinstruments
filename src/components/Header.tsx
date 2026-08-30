@@ -169,14 +169,17 @@ export default function Header() {
                     gap: "1.5rem",
                   }}
                 >
-                  {" "}
                   <a
                     href="/"
-                    aria-current="page"
-                    className="navbar14_link w-nav-link w--current" style={{ color: "#111111" }}
+                    className="navbar14_link w-nav-link"
+                    style={{
+                      color: "#111111",
+                      fontWeight: 500,
+                      textDecoration: "none",
+                    }}
                   >
                     Home
-                  </a>{" "}
+                  </a>
                   <div
                     data-delay={0}
                     data-hover="false"
