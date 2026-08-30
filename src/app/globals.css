@@ -1010,3 +1010,22 @@ body {
   animation: cell-ripple var(--duration, 400ms) ease-in-out var(--delay, 0ms);
 }
 
+/* Badge label styles: White text and white dot on red background */
+.label:not(.is-green):not(.is-magenta):not(.is-blue),
+.label.is-black {
+  background-color: #C6203F !important;
+  color: #ffffff !important;
+}
+
+.label:not(.is-green):not(.is-magenta):not(.is-blue) .t-label-1-rg,
+.label.is-black .t-label-1-rg,
+.label:not(.is-green):not(.is-magenta):not(.is-blue) .icon-embed-custom,
+.label.is-black .icon-embed-custom,
+.label:not(.is-green):not(.is-magenta):not(.is-blue) svg,
+.label.is-black svg,
+.label:not(.is-green):not(.is-magenta):not(.is-blue) circle,
+.label.is-black circle {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+}
+

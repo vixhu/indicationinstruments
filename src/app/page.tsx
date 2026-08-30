@@ -5259,7 +5259,7 @@ export default function Page() {
                       className="label"
                       style={{
                         backgroundColor: "#C6203F",
-                        color: "#000",
+                        color: "#ffffff",
                         padding: "0.5rem 1rem",
                         borderRadius: "4px",
                         display: "inline-flex",
