@@ -56,7 +56,76 @@ body {
   }
 }
 
+/* Desktop: full-bleed cover video hero */
+.home-hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+}
+
+.home-hero-video-wrapper,
+.home-hero_video-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.home-hero video,
+.main-hero-bg-media-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-hero_component {
+  position: relative;
+  height: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 2;
+}
+
 @media screen and (max-width: 767px) {
+  .home-hero {
+    min-height: 75vh !important;
+    height: auto !important;
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+  }
+
+  .home-hero_component {
+    min-height: 75vh !important;
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+  }
+
+  .home-hero_top {
+    min-height: auto !important;
+    padding-top: clamp(4.5rem, 12vh, 7rem) !important;
+    padding-bottom: clamp(4.5rem, 12vh, 7rem) !important;
+  }
+
+  .home-hero-video-wrapper,
+  .home-hero_video-bg,
+  .main-hero-bg-cover,
+  .main-hero-bg-media-video {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+
   .home-hero_bottom {
     display: none !important;
   }
@@ -802,6 +871,112 @@ body {
 @media screen and (max-width: 480px) {
   .home-mobile-stats-grid {
     grid-template-columns: 1fr !important;
+  }
+}
+
+.home-hero_heading {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+  width: 100% !important;
+}
+
+.home-hero_heading .hero-heading-wrapper {
+  width: 100% !important;
+  text-align: left !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+.home-hero_heading h1 {
+  text-align: left !important;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+.home-hero_heading .btn-group {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+  padding-left: 0 !important;
+  width: 100% !important;
+  gap: 1rem !important;
+  margin-top: 1.5rem !important;
+  transform: none !important;
+}
+
+.home-hero_heading .btn-group .btn-icon-link {
+  margin-left: 0 !important;
+  align-self: flex-start !important;
+}
+
+/* Product Category Headers: desktop vs mobile */
+.automated_item-mobile-header {
+  display: none !important;
+}
+
+@media screen and (max-width: 991px) {
+  .automated_header {
+    display: none !important;
+  }
+
+  .automated_item {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .automated_item-mobile-header {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    margin-bottom: 1.75rem !important;
+    width: 100% !important;
+    order: 1 !important;
+  }
+
+  .automated_item-mobile-header .label {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    align-self: center !important;
+  }
+
+  .automated_item-mobile-header h2 {
+    text-align: center !important;
+    margin: 0 auto !important;
+    color: #111111 !important;
+    font-size: clamp(1.75rem, 5vw, 2.25rem) !important;
+  }
+
+  .automated_item-mid {
+    order: 2 !important;
+    margin-bottom: 1.5rem !important;
+    width: 100% !important;
+  }
+
+  .automated_item-left {
+    order: 3 !important;
+    margin-bottom: 1.5rem !important;
+    width: 100% !important;
+  }
+
+  .automated_item-left p {
+    text-align: left !important;
+  }
+
+  .automated-item-right {
+    order: 4 !important;
+    width: 100% !important;
   }
 }
 

@@ -56,9 +56,9 @@ export default function Page() {
                   playsInline
                   autoPlay
                   muted
+                  loop
                   data-wf-ignore="true"
                   preload="auto"
-                  data-object-fit="cover"
                   className="main-hero-bg-media-video w-background-video w-background-video-atom"
                 />
               </div>
@@ -77,10 +77,19 @@ export default function Page() {
                       </h1>
                     </div>
                     <div
-                      data-distance="-2em"
                       data-reveal-group
-                      className="btn-group hide-tablet"
-                      style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}
+                      className="btn-group"
+                      style={{
+                        display: "flex",
+                        gap: "1rem",
+                        flexWrap: "wrap",
+                        marginTop: "1.5rem",
+                        alignItems: "flex-start",
+                        justifyContent: "flex-start",
+                        marginLeft: 0,
+                        paddingLeft: 0,
+                        width: "100%",
+                      }}
                     >
                       <a
                         href="/products"
@@ -156,167 +165,6 @@ export default function Page() {
                       <a
                         href="/lets-talk"
                         className="btn-icon-link w-inline-block"
-                      >
-                        <div className="btn-icon-content">
-                          <div className="btn-icon-content__mask">
-                            <span
-                              data-button-anim-target
-                              className="btn-icon-content__text"
-                            >
-                              Talk to our Team
-                            </span>
-                          </div>
-                          <div
-                            data-icon-size="normal"
-                            className="btn-icon-icon"
-                          >
-                            <div
-                              data-button-anim-target
-                              className="btn-icon-icon__bg"
-                            />
-                            <div className="btn-icon-icon__wrap">
-                              <div className="btn-icon-icon__list">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  viewBox="0 0 10 8"
-                                  fill="none"
-                                  data-button-anim-target
-                                  className="btn-icon-icon__arrow"
-                                >
-                                  <path
-                                    d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  viewBox="0 0 10 8"
-                                  fill="none"
-                                  data-button-anim-target
-                                  className="btn-icon-icon__arrow"
-                                >
-                                  <path
-                                    d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  viewBox="0 0 10 8"
-                                  fill="none"
-                                  data-button-anim-target
-                                  className="btn-icon-icon__arrow"
-                                >
-                                  <path
-                                    d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                            </div>
-                          </div>
-                          <div
-                            data-button-anim-target
-                            className="btn-icon-content__bg"
-                          />
-                        </div>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div className="home-hero_row max-width-full">
-                  <div className="home-hero_subtext padding-section-small">
-                    <div
-                      id="w-node-be8b1185-00f8-2cd1-7a66-4d3fa68f74d9-a68f749a"
-                      className="home-hero_subtext-text padding-bottom"
-                    >
-                      <p
-                        data-once
-                        data-reveal="true"
-                        className="t-paragraph-1-rg"
-                      ></p>
-                    </div>
-                    <div
-                      className="margin-top margin-24"
-                      style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}
-                    >
-                      <a
-                        href="/products"
-                        className="btn-icon-link hide-desktop w-inline-block"
-                      >
-                        <div className="btn-icon-content">
-                          <div className="btn-icon-content__mask">
-                            <span
-                              data-button-anim-target
-                              className="btn-icon-content__text"
-                            >
-                              Explore products
-                            </span>
-                          </div>
-                          <div
-                            data-icon-size="normal"
-                            className="btn-icon-icon"
-                          >
-                            <div
-                              data-button-anim-target
-                              className="btn-icon-icon__bg"
-                            />
-                            <div className="btn-icon-icon__wrap">
-                              <div className="btn-icon-icon__list">
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  viewBox="0 0 10 8"
-                                  fill="none"
-                                  data-button-anim-target
-                                  className="btn-icon-icon__arrow"
-                                >
-                                  <path
-                                    d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  viewBox="0 0 10 8"
-                                  fill="none"
-                                  data-button-anim-target
-                                  className="btn-icon-icon__arrow"
-                                >
-                                  <path
-                                    d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                                <svg
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="100%"
-                                  viewBox="0 0 10 8"
-                                  fill="none"
-                                  data-button-anim-target
-                                  className="btn-icon-icon__arrow"
-                                >
-                                  <path
-                                    d="M7.62096 4.84513L0 4.84513L0 3.15487L7.62096 3.15487L5.72173 0.875L7.56099 0.875L10 3.70519V4.29481L7.56099 7.125H5.72173L7.62096 4.84513Z"
-                                    fill="currentColor"
-                                  />
-                                </svg>
-                              </div>
-                            </div>
-                          </div>
-                          <div
-                            data-button-anim-target
-                            className="btn-icon-content__bg"
-                          />
-                        </div>
-                      </a>
-                      <a
-                        href="/lets-talk"
-                        className="btn-icon-link hide-desktop w-inline-block"
                       >
                         <div className="btn-icon-content">
                           <div className="btn-icon-content__mask">
@@ -408,6 +256,43 @@ export default function Page() {
                 <div className="automated-component">
                   <CategoryHeader />
                   <div className="automated_item" data-category="Digital Displays">
+                    <div className="automated_item-mobile-header">
+                      <div
+                        className="label"
+                        style={{
+                          backgroundColor: "#C6203F",
+                          color: "#ffffff",
+                          padding: "0.4rem 0.9rem",
+                          borderRadius: "4px",
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: "0.5rem",
+                          width: "fit-content",
+                          marginBottom: "0.75rem",
+                          marginLeft: "auto",
+                          marginRight: "auto",
+                        }}
+                      >
+                        <div className="icon-embed-custom w-embed">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="4"
+                            height="4"
+                            viewBox="0 0 4 4"
+                            fill="none"
+                            aria-hidden="true"
+                          >
+                            <circle cx={2} cy={2} r={2} fill="currentColor" />
+                          </svg>
+                        </div>
+                        <div className="t-label-1-rg text-weight-semibold" style={{ fontSize: "0.75rem", letterSpacing: "1px" }}>
+                          CATEGORIES
+                        </div>
+                      </div>
+                      <h2 className="t-heading-2-md" style={{ color: "#111111", fontWeight: "700", margin: "0 auto", textAlign: "center" }}>
+                        Digital Displays
+                      </h2>
+                    </div>
                     <div data-reveal="true" className="automated_item-left">
                       <p className="t-paragraph-2-rg">
                         Precision digital readouts and display solutions for
@@ -736,6 +621,11 @@ export default function Page() {
                   </div>
                   <div className="automated_border" />
                   <div className="automated_item" data-category="Instrument Clusters">
+                    <div className="automated_item-mobile-header">
+                      <h2 className="t-heading-2-md" style={{ color: "#111111", fontWeight: "700", margin: "0 auto", textAlign: "center" }}>
+                        Instrument Clusters
+                      </h2>
+                    </div>
                     <div data-reveal="true" className="automated_item-left">
                       <p className="t-paragraph-2-rg">
                         Fully integrated cluster solutions combining multiple
@@ -1137,6 +1027,11 @@ export default function Page() {
                   </div>
                   <div className="automated_border" />
                   <div className="automated_item" data-category="Gauges">
+                    <div className="automated_item-mobile-header">
+                      <h2 className="t-heading-2-md" style={{ color: "#111111", fontWeight: "700", margin: "0 auto", textAlign: "center" }}>
+                        Gauges
+                      </h2>
+                    </div>
                     <div data-reveal="true" className="automated_item-left">
                       <p className="t-paragraph-2-rg">
                         Reliable analogue and digital gauges for accurate
@@ -1462,6 +1357,11 @@ export default function Page() {
                   </div>
                   <div className="automated_border" />
                   <div className="automated_item" data-category="Sensors & Switches">
+                    <div className="automated_item-mobile-header">
+                      <h2 className="t-heading-2-md" style={{ color: "#111111", fontWeight: "700", margin: "0 auto", textAlign: "center" }}>
+                        Sensors & Switches
+                      </h2>
+                    </div>
                     <div data-reveal="true" className="automated_item-left">
                       <p className="t-paragraph-2-rg">
                         High-durability sensors and switches designed for
