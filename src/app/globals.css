@@ -862,15 +862,61 @@ body {
   }
 }
 
-@media screen and (max-width: 767px) {
-  .home-mobile-stats-grid {
-    grid-template-columns: repeat(2, 1fr) !important;
+@media screen and (max-width: 991px) {
+  .solution_content-item,
+  body:has(.home-hero) .solution_content-item {
+    height: auto !important;
+    min-height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
   }
-}
 
-@media screen and (max-width: 480px) {
-  .home-mobile-stats-grid {
-    grid-template-columns: 1fr !important;
+  .home-mobile-stats-grid,
+  body:has(.home-hero) .home-mobile-stats-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: auto !important;
+    margin: 0 !important;
+  }
+
+  .home-mobile-stats-grid > div,
+  body:has(.home-hero) .home-mobile-stats-grid > div {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+    padding: 0.85rem 0.35rem !important;
+    min-height: auto !important;
+    height: auto !important;
+    border-right: 1px dashed rgba(0,0,0,0.12) !important;
+  }
+
+  .home-mobile-stats-grid > div:nth-child(3n) {
+    border-right: none !important;
+  }
+
+  .home-mobile-stats-grid > div:nth-child(-n+3) {
+    border-bottom: 1px dashed rgba(0,0,0,0.12) !important;
+  }
+
+  .home-mobile-stats-grid > div:nth-child(n+4) {
+    border-bottom: none !important;
+  }
+
+  .home-mobile-stats-grid h3 {
+    font-size: clamp(1.05rem, 3.5vw, 1.4rem) !important;
+    margin-bottom: 0.2rem !important;
+    line-height: 1.15 !important;
+  }
+
+  .home-mobile-stats-grid p {
+    font-size: clamp(0.65rem, 2vw, 0.78rem) !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+    margin: 0 !important;
   }
 }
 
@@ -1588,17 +1634,6 @@ body {
     display: flex !important;
     flex-direction: column !important;
     gap: 1.5rem !important;
-  }
-
-  body:has(.home-hero) .home-mobile-stats-grid {
-    display: grid !important;
-    grid-template-columns: 1fr 1fr !important;
-  }
-
-  body:has(.home-hero) .home-mobile-stats-grid > div {
-    align-items: flex-start !important;
-    text-align: left !important;
-    padding: 1.5rem 1rem !important;
   }
 
   body:has(.home-hero) .circle-bg-gradient {

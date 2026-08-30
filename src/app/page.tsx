@@ -4851,7 +4851,7 @@ export default function Page() {
                         </div>
                       </div>
                     </div>
-                    <div style={{ marginTop: "2rem" }}></div>
+                    <div style={{ marginTop: "1rem" }}></div>
                     <div
                       className="solution_content-item"
                       style={{
@@ -4875,7 +4875,7 @@ export default function Page() {
                             justifyContent: "center",
                             alignItems: "center",
                             width: "100%",
-                            padding: "3rem 1.5rem",
+                            padding: "0.85rem 0.35rem",
                             textAlign: "center",
                             borderRight: "1px dashed rgba(0,0,0,0.1)",
                             borderBottom: "1px dashed rgba(0,0,0,0.1)",
@@ -4885,7 +4885,7 @@ export default function Page() {
                             className="t-heading-3-md"
                             style={{
                               color: "#C6203F",
-                              marginBottom: "0.5rem",
+                              marginBottom: "0.25rem",
                               fontWeight: "700",
                             }}
                           >
@@ -4896,7 +4896,7 @@ export default function Page() {
                             style={{
                               color: "#C6203F",
                               opacity: 0.8,
-                              lineHeight: "1.4",
+                              lineHeight: "1.25",
                               margin: 0,
                             }}
                           >
@@ -4912,8 +4912,9 @@ export default function Page() {
                             justifyContent: "center",
                             alignItems: "center",
                             width: "100%",
-                            padding: "3rem 1.5rem",
+                            padding: "0.85rem 0.35rem",
                             textAlign: "center",
+                            borderRight: "1px dashed rgba(0,0,0,0.1)",
                             borderBottom: "1px dashed rgba(0,0,0,0.1)",
                           }}
                         >
@@ -4921,7 +4922,7 @@ export default function Page() {
                             className="t-heading-3-md"
                             style={{
                               color: "#C6203F",
-                              marginBottom: "0.5rem",
+                              marginBottom: "0.25rem",
                               fontWeight: "700",
                             }}
                           >
@@ -4932,7 +4933,7 @@ export default function Page() {
                             style={{
                               color: "#C6203F",
                               opacity: 0.8,
-                              lineHeight: "1.4",
+                              lineHeight: "1.25",
                               margin: 0,
                             }}
                           >
@@ -4948,9 +4949,8 @@ export default function Page() {
                             justifyContent: "center",
                             alignItems: "center",
                             width: "100%",
-                            padding: "3rem 1.5rem",
+                            padding: "0.85rem 0.35rem",
                             textAlign: "center",
-                            borderRight: "1px dashed rgba(0,0,0,0.1)",
                             borderBottom: "1px dashed rgba(0,0,0,0.1)",
                           }}
                         >
@@ -4958,7 +4958,7 @@ export default function Page() {
                             className="t-heading-3-md"
                             style={{
                               color: "#C6203F",
-                              marginBottom: "0.5rem",
+                              marginBottom: "0.25rem",
                               fontWeight: "700",
                             }}
                           >
@@ -4969,7 +4969,7 @@ export default function Page() {
                             style={{
                               color: "#C6203F",
                               opacity: 0.8,
-                              lineHeight: "1.4",
+                              lineHeight: "1.25",
                               margin: 0,
                             }}
                           >
@@ -4985,17 +4985,16 @@ export default function Page() {
                             justifyContent: "center",
                             alignItems: "center",
                             width: "100%",
-                            padding: "3rem 1.5rem",
+                            padding: "0.85rem 0.35rem",
                             textAlign: "center",
                             borderRight: "1px dashed rgba(0,0,0,0.1)",
-                            borderBottom: "1px dashed rgba(0,0,0,0.1)",
                           }}
                         >
                           <h3
                             className="t-heading-3-md"
                             style={{
                               color: "#C6203F",
-                              marginBottom: "0.5rem",
+                              marginBottom: "0.25rem",
                               fontWeight: "700",
                             }}
                           >
@@ -5006,7 +5005,7 @@ export default function Page() {
                             style={{
                               color: "#C6203F",
                               opacity: 0.8,
-                              lineHeight: "1.4",
+                              lineHeight: "1.25",
                               margin: 0,
                             }}
                           >
@@ -5022,17 +5021,16 @@ export default function Page() {
                             justifyContent: "center",
                             alignItems: "center",
                             width: "100%",
-                            padding: "3rem 1.5rem",
+                            padding: "0.85rem 0.35rem",
                             textAlign: "center",
                             borderRight: "1px dashed rgba(0,0,0,0.1)",
-                            borderBottom: "1px dashed rgba(0,0,0,0.1)",
                           }}
                         >
                           <h3
                             className="t-heading-3-md"
                             style={{
                               color: "#C6203F",
-                              marginBottom: "0.5rem",
+                              marginBottom: "0.25rem",
                               fontWeight: "700",
                             }}
                           >
@@ -5043,7 +5041,7 @@ export default function Page() {
                             style={{
                               color: "#C6203F",
                               opacity: 0.8,
-                              lineHeight: "1.4",
+                              lineHeight: "1.25",
                               margin: 0,
                             }}
                           >
@@ -5059,7 +5057,7 @@ export default function Page() {
                             justifyContent: "center",
                             alignItems: "center",
                             width: "100%",
-                            padding: "3rem 1.5rem",
+                            padding: "0.85rem 0.35rem",
                             textAlign: "center",
                           }}
                         >
@@ -5067,7 +5065,7 @@ export default function Page() {
                             className="t-heading-3-md"
                             style={{
                               color: "#C6203F",
-                              marginBottom: "0.5rem",
+                              marginBottom: "0.25rem",
                               fontWeight: "700",
                             }}
                           >
@@ -5078,7 +5076,7 @@ export default function Page() {
                             style={{
                               color: "#C6203F",
                               opacity: 0.8,
-                              lineHeight: "1.4",
+                              lineHeight: "1.25",
                               margin: 0,
                             }}
                           >
@@ -5089,7 +5087,7 @@ export default function Page() {
                         </div>
                       </div>
                     </div>
-                    <div style={{ marginTop: "2rem" }}></div>
+                    <div style={{ marginTop: "1rem" }}></div>
                     <a href="#" className="btn-icon-link w-inline-block">
                       <div className="btn-icon-content is-medium is-black">
                         <div className="btn-icon-content__mask">
