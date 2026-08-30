@@ -88,75 +88,27 @@ setTimeout(() => {
       320: {
         slidesPerView: 1,
         spaceBetween: 24,
-        allowTouchMove: true,   // swipe OK
+        allowTouchMove: true,
       },
       // tablet
       768: {
         slidesPerView: 1,
         spaceBetween: 32,
-        allowTouchMove: true,   // swipe OK
+        allowTouchMove: true,
       },
       // desktop ≥ 1024
       1024: {
         slidesPerView: 1.5,
         spaceBetween: 120,
-        allowTouchMove: true,  // ⛔ brak dragowania, tylko strzałki
+        allowTouchMove: true,
       },
       1921: {
         slidesPerView: 2.2,
         spaceBetween: 120,
-        allowTouchMove: true,  // ⛔ brak dragowania
+        allowTouchMove: true,
       },
     },
-
-    on: {
-      init: positionArrows,
-      slideChange: positionArrows,
-      resize: positionArrows,
-    }
   });
-
-  // ---------- ARROW POSITIONING (2.5rem OUTSIDE the slide, only > 991px) ----------
-  function positionArrows() {
-    const prevButton = document.querySelector('.case-studies-slider-navigation .is-prev-button');
-    const nextButton = document.querySelector('.case-studies-slider-navigation .is-next-button');
-
-    // If mobile/tablet (<= 991px) → reset and exit
-    if (window.innerWidth <= 991) {
-      if (prevButton) prevButton.style.left = "";
-      if (nextButton) nextButton.style.left = "";
-      return;
-    }
-
-    const activeSlide = document.querySelector('.case-studies-slider .swiper-slide-active');
-    const wrapper = document.querySelector('.case-studies-slider-wrapper');
-
-    if (!activeSlide || !wrapper) return;
-
-    const slideRect = activeSlide.getBoundingClientRect();
-    const wrapperRect = wrapper.getBoundingClientRect();
-
-    const leftEdge = slideRect.left - wrapperRect.left;
-    const rightEdge = slideRect.right - wrapperRect.left;
-
-    // convert 2.5rem → px
-    const offset = 2.5 * parseFloat(getComputedStyle(document.documentElement).fontSize);
-
-    prevButton.style.position = "absolute";
-    nextButton.style.position = "absolute";
-
-    // LEFT ARROW — 2.5rem OUTSIDE
-    prevButton.style.left = `${leftEdge - offset - prevButton.offsetWidth}px`;
-
-    // RIGHT ARROW — 2.5rem OUTSIDE
-    nextButton.style.left = `${rightEdge + offset}px`;
-
-    prevButton.style.pointerEvents = "auto";
-    nextButton.style.pointerEvents = "auto";
-  }
-
-  // fire once after initialization (fix for async layout shifts)
-  setTimeout(positionArrows, 250);
 });
 
 

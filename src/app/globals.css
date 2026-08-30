@@ -651,12 +651,65 @@ body {
   object-fit: cover !important;
 }
 
-@media screen and (min-width: 992px) {
+.case-studies-slider-wrapper {
+  position: relative !important;
+}
+
+.case-studies-slider-navigation {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  pointer-events: none !important;
+  z-index: 100 !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.case-studies-slider-navigation-item {
+  position: absolute !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  z-index: 100 !important;
+  pointer-events: auto !important;
+  cursor: pointer !important;
+  width: 3.25rem !important;
+  height: 3.25rem !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background-color: #C6203F !important;
+  color: #ffffff !important;
+  border-radius: 4px !important;
+  opacity: 0.9 !important;
+  transition: opacity 0.2s ease, transform 0.2s ease !important;
+}
+
+.case-studies-slider-navigation-item:hover {
+  opacity: 1 !important;
+  transform: translateY(-50%) scale(1.05) !important;
+}
+
+.case-studies-slider-navigation-item.is-prev-button {
+  left: max(1.25rem, calc(50% - 590px - 4.25rem)) !important;
+  right: auto !important;
+}
+
+.case-studies-slider-navigation-item.is-next-button {
+  right: max(1.25rem, calc(50% - 590px - 4.25rem)) !important;
+  left: auto !important;
+}
+
+@media screen and (max-width: 991px) {
   .case-studies-slider-navigation-item.is-prev-button {
-    left: 2rem !important;
+    left: 1rem !important;
   }
   .case-studies-slider-navigation-item.is-next-button {
-    right: 2rem !important;
+    right: 1rem !important;
   }
 }
 
