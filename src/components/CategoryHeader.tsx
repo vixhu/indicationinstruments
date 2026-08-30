@@ -46,7 +46,7 @@ export default function CategoryHeader() {
   return (
     <div className="automated_header" ref={headerRef} style={{ paddingBottom: "1.5rem" }}>
       <div className="padding-global">
-        <div className="container-large">
+        <div className="container-large" style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
           <div
             className="label"
             style={{
@@ -59,6 +59,8 @@ export default function CategoryHeader() {
               gap: "0.5rem",
               width: "fit-content",
               marginBottom: "1rem",
+              marginLeft: "auto",
+              marginRight: "auto",
             }}
           >
             <div className="icon-embed-custom w-embed">
@@ -76,10 +78,10 @@ export default function CategoryHeader() {
               </svg>
             </div>
             <div className="t-label-1-rg text-weight-semibold">
-              OUR PRODUCT CATEGORIES
+              CATEGORIES
             </div>
           </div>
-          <h2 data-reveal="true" className="t-heading-3-md" style={{ transition: "all 0.3s ease" }}>
+          <h2 data-reveal="true" className="t-heading-3-md" style={{ textAlign: "center", transition: "all 0.3s ease", margin: 0 }}>
             {activeCategory}
           </h2>
         </div>

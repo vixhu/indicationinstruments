@@ -573,16 +573,16 @@ body {
   display: grid !important;
   grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   justify-content: center;
-  gap: 1rem !important;
+  gap: 1.5rem !important;
   width: 100% !important;
-  max-width: 860px !important;
+  max-width: 1180px !important;
   margin: 0 auto !important;
 }
 
 .case-studies-slider .markets-cards-grid > div {
   position: relative;
   width: 100% !important;
-  max-width: 270px;
+  max-width: 100% !important;
   aspect-ratio: 1 / 1 !important;
   overflow: hidden;
   margin: 0 auto;
@@ -592,6 +592,15 @@ body {
   width: 100% !important;
   height: 100% !important;
   object-fit: cover !important;
+}
+
+@media screen and (min-width: 992px) {
+  .case-studies-slider-navigation-item.is-prev-button {
+    left: 2rem !important;
+  }
+  .case-studies-slider-navigation-item.is-next-button {
+    right: 2rem !important;
+  }
 }
 
 .navbar14_container {

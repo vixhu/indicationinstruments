@@ -38,7 +38,7 @@ export default function Page() {
             />
           </div>
         </div>
-        
+
         <main className="main-wrapper max-width-full">
           <section
             data-theme-trigger="top"
@@ -5253,47 +5253,64 @@ export default function Page() {
           >
             <div className="padding-global padding-section-medium">
               <div className="container-large">
-                <div className="team-heading" style={{ paddingBottom: "4rem" }}>
-                  <div className="team-heading-left">
-                    <div
-                      className="label"
-                      style={{
-                        backgroundColor: "#C6203F",
-                        color: "#ffffff",
-                        padding: "0.5rem 1rem",
-                        borderRadius: "4px",
-                        display: "inline-flex",
-                        alignItems: "center",
-                        gap: "0.5rem",
-                        width: "fit-content",
-                      }}
-                    >
-                      <div className="icon-embed-custom w-embed">
-                        <svg
-                          xmlns="http://www.w3.org/2000/svg"
-                          width="100%"
-                          height="100%"
-                          viewBox="0 0 4 4"
-                          fill="none"
-                          preserveAspectRatio="xMidYMid meet"
-                          aria-hidden="true"
-                          role="img"
-                        >
-                          <circle cx={2} cy={2} r={2} fill="currentColor" />
-                        </svg>
-                      </div>
-                      <div className="t-label-1-rg text-weight-semibold">
-                        GLOBAL PRESENCE
-                      </div>
+                <div
+                  style={{
+                    paddingBottom: "3.5rem",
+                    display: "flex",
+                    flexDirection: "column",
+                    alignItems: "flex-start",
+                    gap: "1.25rem",
+                    width: "100%",
+                    maxWidth: "100%",
+                  }}
+                >
+                  <div
+                    className="label"
+                    style={{
+                      backgroundColor: "#C6203F",
+                      color: "#ffffff",
+                      padding: "0.5rem 1rem",
+                      borderRadius: "4px",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      gap: "0.5rem",
+                      width: "fit-content",
+                    }}
+                  >
+                    <div className="icon-embed-custom w-embed">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="100%"
+                        height="100%"
+                        viewBox="0 0 4 4"
+                        fill="none"
+                        preserveAspectRatio="xMidYMid meet"
+                        aria-hidden="true"
+                        role="img"
+                      >
+                        <circle cx={2} cy={2} r={2} fill="currentColor" />
+                      </svg>
                     </div>
-                    <h2
-                      className="t-heading-3-md"
-                      style={{ marginTop: "1rem" }}
-                    >
-                      Engineered in India, Served Worldwide. All under one roof
-                      of standards — 200,000 sq ft strong.
-                    </h2>
+                    <div className="t-label-1-rg text-weight-semibold">
+                      GLOBAL PRESENCE
+                    </div>
                   </div>
+                  <h2
+                    className="t-heading-3-md"
+                    style={{
+                      margin: 0,
+                      textAlign: "left",
+                      lineHeight: "1.25",
+                      fontSize: "clamp(1.5rem, 2.1vw, 2.35rem)",
+                      maxWidth: "100%",
+                    }}
+                  >
+                    Engineered in India, Served Worldwide.
+                    <br />
+                    <span style={{ display: "inline-block", maxWidth: "100%" }}>
+                      All under one roof of standards 200,000 sq ft strong.
+                    </span>
+                  </h2>
                 </div>
                 <div
                   style={{
@@ -5302,6 +5319,7 @@ export default function Page() {
                     gap: "3rem",
                   }}
                 >
+                  {/* Plant 1 */}
                   <div
                     style={{
                       display: "flex",
@@ -5317,6 +5335,37 @@ export default function Page() {
                         backgroundColor: "#111",
                       }}
                     >
+                      <div
+                        style={{
+                          position: "absolute",
+                          top: "12px",
+                          left: "12px",
+                          zIndex: 10,
+                          backgroundColor: "#C6203F",
+                          color: "#ffffff",
+                          padding: "0.3rem 0.75rem",
+                          borderRadius: "4px",
+                          fontSize: "0.75rem",
+                          fontWeight: 600,
+                          letterSpacing: "0.05em",
+                          textTransform: "uppercase",
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: "0.4rem",
+                          boxShadow: "0 2px 8px rgba(0,0,0,0.3)",
+                        }}
+                      >
+                        <span
+                          style={{
+                            width: "5px",
+                            height: "5px",
+                            borderRadius: "50%",
+                            backgroundColor: "#ffffff",
+                            display: "inline-block",
+                          }}
+                        />
+                        Plant
+                      </div>
                       <img
                         src="/assets/indication/offices/IILIndicationInstrumentsLtd.webp"
                         loading="lazy"
@@ -5404,10 +5453,12 @@ export default function Page() {
                         className="t-paragraph-3-rg"
                         style={{ opacity: 0.6 }}
                       >
-                        India
+                        Manufacturing Plant • Faridabad, India
                       </div>
                     </div>
                   </div>
+
+                  {/* Plant 2 */}
                   <div
                     style={{
                       display: "flex",
@@ -5423,6 +5474,37 @@ export default function Page() {
                         backgroundColor: "#111",
                       }}
                     >
+                      <div
+                        style={{
+                          position: "absolute",
+                          top: "12px",
+                          left: "12px",
+                          zIndex: 10,
+                          backgroundColor: "#C6203F",
+                          color: "#ffffff",
+                          padding: "0.3rem 0.75rem",
+                          borderRadius: "4px",
+                          fontSize: "0.75rem",
+                          fontWeight: 600,
+                          letterSpacing: "0.05em",
+                          textTransform: "uppercase",
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: "0.4rem",
+                          boxShadow: "0 2px 8px rgba(0,0,0,0.3)",
+                        }}
+                      >
+                        <span
+                          style={{
+                            width: "5px",
+                            height: "5px",
+                            borderRadius: "50%",
+                            backgroundColor: "#ffffff",
+                            display: "inline-block",
+                          }}
+                        />
+                        Plant
+                      </div>
                       <img
                         src="/assets/indication/offices/IILNewManufacturingPlant-2.webp"
                         loading="lazy"
@@ -5510,10 +5592,12 @@ export default function Page() {
                         className="t-paragraph-3-rg"
                         style={{ opacity: 0.6 }}
                       >
-                        India
+                        Manufacturing Plant • Faridabad, India
                       </div>
                     </div>
                   </div>
+
+                  {/* Tech Center Faridabad */}
                   <div
                     style={{
                       display: "flex",
@@ -5529,6 +5613,37 @@ export default function Page() {
                         backgroundColor: "#111",
                       }}
                     >
+                      <div
+                        style={{
+                          position: "absolute",
+                          top: "12px",
+                          left: "12px",
+                          zIndex: 10,
+                          backgroundColor: "#C6203F",
+                          color: "#ffffff",
+                          padding: "0.3rem 0.75rem",
+                          borderRadius: "4px",
+                          fontSize: "0.75rem",
+                          fontWeight: 600,
+                          letterSpacing: "0.05em",
+                          textTransform: "uppercase",
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: "0.4rem",
+                          boxShadow: "0 2px 8px rgba(0,0,0,0.3)",
+                        }}
+                      >
+                        <span
+                          style={{
+                            width: "5px",
+                            height: "5px",
+                            borderRadius: "50%",
+                            backgroundColor: "#ffffff",
+                            display: "inline-block",
+                          }}
+                        />
+                        Tech Center
+                      </div>
                       <img
                         src="/assets/indication/offices/IILNewManufacturingPlant-3.webp"
                         loading="lazy"
@@ -5616,10 +5731,12 @@ export default function Page() {
                         className="t-paragraph-3-rg"
                         style={{ opacity: 0.6 }}
                       >
-                        India
+                        Tech Center • Faridabad, India
                       </div>
                     </div>
                   </div>
+
+                  {/* Tech Center Bengaluru */}
                   <div
                     style={{
                       display: "flex",
@@ -5635,6 +5752,37 @@ export default function Page() {
                         backgroundColor: "#111",
                       }}
                     >
+                      <div
+                        style={{
+                          position: "absolute",
+                          top: "12px",
+                          left: "12px",
+                          zIndex: 10,
+                          backgroundColor: "#C6203F",
+                          color: "#ffffff",
+                          padding: "0.3rem 0.75rem",
+                          borderRadius: "4px",
+                          fontSize: "0.75rem",
+                          fontWeight: 600,
+                          letterSpacing: "0.05em",
+                          textTransform: "uppercase",
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: "0.4rem",
+                          boxShadow: "0 2px 8px rgba(0,0,0,0.3)",
+                        }}
+                      >
+                        <span
+                          style={{
+                            width: "5px",
+                            height: "5px",
+                            borderRadius: "50%",
+                            backgroundColor: "#ffffff",
+                            display: "inline-block",
+                          }}
+                        />
+                        Tech Center
+                      </div>
                       <img
                         src="/assets/indication/offices/IILNewManufacturingPlant-4.webp"
                         loading="lazy"
@@ -5722,7 +5870,7 @@ export default function Page() {
                         className="t-paragraph-3-rg"
                         style={{ opacity: 0.6 }}
                       >
-                        India
+                        Tech Center • Bengaluru, India
                       </div>
                     </div>
                   </div>
@@ -5817,9 +5965,9 @@ export default function Page() {
                           style={{
                             display: "grid",
                             gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
-                            gap: "1rem",
+                            gap: "1.5rem",
                             width: "100%",
-                            maxWidth: "860px",
+                            maxWidth: "1180px",
                             margin: "0 auto",
                           }}
                         >
@@ -6173,9 +6321,9 @@ export default function Page() {
                           style={{
                             display: "grid",
                             gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
-                            gap: "1rem",
+                            gap: "1.5rem",
                             width: "100%",
-                            maxWidth: "860px",
+                            maxWidth: "1180px",
                             margin: "0 auto",
                           }}
                         >
@@ -6635,9 +6783,9 @@ export default function Page() {
                           style={{
                             display: "grid",
                             gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
-                            gap: "1rem",
+                            gap: "1.5rem",
                             width: "100%",
-                            maxWidth: "860px",
+                            maxWidth: "1180px",
                             margin: "0 auto",
                           }}
                         >
@@ -7203,9 +7351,9 @@ export default function Page() {
                           style={{
                             display: "grid",
                             gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
-                            gap: "1rem",
+                            gap: "1.5rem",
                             width: "100%",
-                            maxWidth: "860px",
+                            maxWidth: "1180px",
                             margin: "0 auto",
                           }}
                         >
@@ -7585,7 +7733,7 @@ export default function Page() {
 
           <FaqSection />
         </main>
-        
+
       </div>
       {/*≡ƒñÖ https://slater.app/17512.js*/}
       {/*Text animation script BACKUP
