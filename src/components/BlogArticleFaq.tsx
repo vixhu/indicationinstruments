@@ -25,10 +25,12 @@ export default function BlogArticleFaq({
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <div className="blog-article-faq" style={{ margin: "3rem 0" }}>
-      <h2 style={{ fontSize: "clamp(1.85rem, 3.2vw, 2.4rem)", fontWeight: 800, marginBottom: "1.5rem", color: "#111111" }}>
-        {heading || "Frequently Asked Questions"}
-      </h2>
+    <div className="blog-article-faq" style={{ margin: "0 0" }}>
+      {heading !== null && (
+        <h2 style={{ fontSize: "clamp(1.85rem, 3.2vw, 2.4rem)", fontWeight: 800, marginBottom: "1.5rem", color: "#111111" }}>
+          {heading || "Frequently Asked Questions"}
+        </h2>
+      )}
       <div className="blog-article-faq-list">
         {items.map((faq, idx) => {
           const isOpen = openIndex === idx;
@@ -93,7 +95,7 @@ export default function BlogArticleFaq({
                   font: "inherit",
                 }}
               >
-                <span className="t-paragraph-2-rg is-question" style={{ fontWeight: 600, color: "#111", margin: 0, fontSize: "1.1rem" }}>
+                <span className="t-heading-6-rg text-weight-semibold is-question" style={{ color: "#111", margin: 0 }}>
                   {cleanQuestionText(faq.q)}
                 </span>
                 <span
@@ -124,7 +126,7 @@ export default function BlogArticleFaq({
               >
                 <div style={{ overflow: "hidden", backgroundColor: "#ffffff" }}>
                   <div style={{ padding: "0 1.5rem 1.25rem 1.5rem" }}>
-                    <p className="t-paragraph-2-rg" style={{ color: "#111111", margin: 0, lineHeight: "1.65", fontSize: "1.05rem" }}>
+                    <p className="t-paragraph-3-rg" style={{ color: "#111111", margin: 0, lineHeight: "1.65" }}>
                       {cleanAnswerText(faq.a)}
                     </p>
                   </div>

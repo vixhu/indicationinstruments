@@ -9,10 +9,10 @@ interface MobileMenuProps {
 }
 
 const DEFAULT_PRODUCT_LINKS = [
-  { label: "Digital Displays", href: "/products/digital-displays" },
-  { label: "Gauges", href: "/products/gauges" },
-  { label: "Instrument Clusters", href: "/products/instrument-clusters" },
-  { label: "Sensors & Switches", href: "/products/sensors-switches" },
+  { label: "Digital Displays", href: "/digital-displays" },
+  { label: "Gauges", href: "/gauges" },
+  { label: "Instrument Clusters", href: "/instrument-clusters" },
+  { label: "Sensors & Switches", href: "/sensors-switches" },
 ];
 
 const companyLinks = [
@@ -34,7 +34,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
         setProductLinks(
           data.map((cat) => ({
             label: cat.name,
-            href: `/products/${cat.slug}`,
+            href: `/${cat.slug}`,
           }))
         );
       }

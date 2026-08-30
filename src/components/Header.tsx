@@ -426,7 +426,7 @@ export default function Header() {
                               return (
                                 <a
                                   key={cat.slug}
-                                  href={`/products/${cat.slug}`}
+                                  href={`/${cat.slug}`}
                                   onMouseEnter={() => {
                                     setActiveCategorySlug(cat.slug);
                                     setActiveFamilySlug("all");
@@ -483,7 +483,7 @@ export default function Header() {
                           }}>
                             {/* "All" Option */}
                             <a
-                              href={`/products/${activeCategory.slug}`}
+                              href={`/${activeCategory.slug}`}
                               onMouseEnter={() => setActiveFamilySlug("all")}
                               className="navbar14_dropdown-link w-dropdown-link"
                               style={{
@@ -516,7 +516,7 @@ export default function Header() {
                               return (
                                 <a
                                   key={fam.slug}
-                                  href={`/products/${activeCategory.slug}/${fam.slug}`}
+                                  href={`/${activeCategory.slug}#${fam.slug}`}
                                   onMouseEnter={() => setActiveFamilySlug(fam.slug)}
                                   className="navbar14_dropdown-link w-dropdown-link"
                                   style={{
