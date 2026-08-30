@@ -67,7 +67,23 @@ body {
 }
 
 .automated-section {
-  background-color: #f1f7f6 !important;
+  background-color: #ffffff !important;
+  background-image: radial-gradient(rgba(0, 0, 0, 0.12) 1.25px, transparent 1.25px) !important;
+  background-size: 24px 24px !important;
+}
+
+.automated-component,
+.automated_item,
+.automated-platform-item,
+.automated-platform-section-mask {
+  background-color: transparent !important;
+}
+
+.automated_header {
+  background-color: rgba(255, 255, 255, 0.85) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-bottom: none !important;
 }
 
 .automated-section .automated_item {

@@ -397,7 +397,11 @@ export default function Page() {
           <div
             data-theme="light"
             className="automated-section"
-            style={{ backgroundColor: "#f1f7f6" }}
+            style={{
+              backgroundColor: "#ffffff",
+              backgroundImage: "radial-gradient(rgba(0, 0, 0, 0.12) 1.25px, transparent 1.25px)",
+              backgroundSize: "24px 24px",
+            }}
           >
             <div className="padding-global">
               <div className="container-large">

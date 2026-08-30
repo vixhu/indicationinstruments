@@ -44,7 +44,16 @@ export default function CategoryHeader() {
   }, []);
 
   return (
-    <div className="automated_header" ref={headerRef} style={{ paddingBottom: "1.5rem" }}>
+    <div
+      className="automated_header"
+      ref={headerRef}
+      style={{
+        paddingBottom: "1.5rem",
+        backgroundColor: "rgba(255, 255, 255, 0.85)",
+        backdropFilter: "blur(12px)",
+        WebkitBackdropFilter: "blur(12px)",
+      }}
+    >
       <div className="padding-global">
         <div className="container-large" style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
           <div
