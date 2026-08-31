@@ -150,7 +150,9 @@ export function getFlatFamilies(category: ApiProductCategory): Array<{ name: str
 
 export async function fetchProductsTree(): Promise<ApiProductCategory[]> {
   try {
-    const res = await fetch(`${PRODUCTS_API_BASE}/products/`, {
+    const isBrowser = typeof window !== 'undefined';
+    const url = isBrowser ? '/api/products' : `${PRODUCTS_API_BASE}/products/`;
+    const res = await fetch(url, {
       next: { revalidate: 60 },
     });
     if (!res.ok) return [];
