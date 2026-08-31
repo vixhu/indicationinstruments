@@ -36,10 +36,10 @@ export default function RootLayout({
         <FloatingWhatsApp />
         <Footer />
         <Script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js" strategy="beforeInteractive" />
-        <Script src="https://cdn.prod.website-files.com/68e8e0e331c43752caa6f5a4/js/trilo-bio.schunk.36b8fb49256177c8.js" />
-        <Script src="https://cdn.prod.website-files.com/68e8e0e331c43752caa6f5a4/js/trilo-bio.schunk.6464d1ab52d65e2a.js" />
-        <Script src="https://cdn.prod.website-files.com/68e8e0e331c43752caa6f5a4/js/trilo-bio.schunk.82b4eb44cf823282.js" />
-        <Script src="https://cdn.prod.website-files.com/68e8e0e331c43752caa6f5a4/js/trilo-bio.dd6ffa44.a08cfb08bac74cd0.js" />
+        <Script src="/js/indication.schunk.36b8fb49256177c8.js" />
+        <Script src="/js/indication.schunk.6464d1ab52d65e2a.js" />
+        <Script src="/js/indication.schunk.82b4eb44cf823282.js" />
+        <Script src="/js/indication.dd6ffa44.a08cfb08bac74cd0.js" />
         <Script src="https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js" strategy="beforeInteractive" />
         <Script src="https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js" strategy="beforeInteractive" />
         <Script src="https://cdn.prod.website-files.com/gsap/3.15.0/SplitText.min.js" strategy="beforeInteractive" />
