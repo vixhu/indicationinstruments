@@ -11,7 +11,7 @@ interface ProductDetailClientProps {
 
 export default function ProductDetailClient({ data, slug }: ProductDetailClientProps) {
   const [formSubmitted, setFormSubmitted] = useState(false);
-  const [activeAccordion, setActiveAccordion] = useState<number | null>(0);
+  const [activeAccordion, setActiveAccordion] = useState<number | null>(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -26,7 +26,7 @@ export default function ProductDetailClient({ data, slug }: ProductDetailClientP
           // Use a very generous threshold for the last item, or a standard one for others
           const isLastItem = id === sectionIds[sectionIds.length - 1];
           const currentThreshold = isLastItem ? window.innerHeight * 0.85 : window.innerHeight * 0.6;
-          
+
           if (rect.top <= currentThreshold) {
             activeId = id;
           }
@@ -254,6 +254,18 @@ export default function ProductDetailClient({ data, slug }: ProductDetailClientP
     .home-hero .t-heading-1-md,
     .home-hero .t-paragraph-1-rg {
       text-align: left !important;
+    }
+    .hide-desktop {
+      display: none !important;
+    }
+  }
+  @media screen and (max-width: 991px) {
+    .home-hero .btn-group.hide-tablet {
+      display: none !important;
+    }
+    .home-hero .margin-top.margin-24 > .btn-icon-link.hide-desktop,
+    .home-hero .margin-top.margin-24.hide-desktop > .button.scroll-to {
+      width: fit-content !important;
     }
   }
 `,
@@ -570,6 +582,13 @@ export default function ProductDetailClient({ data, slug }: ProductDetailClientP
                         className="team-heading-left"
                         style={{ display: "block", width: "100%" }}
                       >
+                        <div className="hide-desktop" style={{ width: "100%", display: "flex", justifyContent: "center", marginBottom: "2rem" }}>
+                          <img
+                            src={data.featuredImage}
+                            alt={data.title}
+                            style={{ width: "100%", maxWidth: "400px", height: "auto", objectFit: "contain", borderRadius: "16px", boxShadow: "0 10px 30px rgba(0,0,0,0.1)" }}
+                          />
+                        </div>
                         <div className="label is-black">
                           <div className="icon-embed-custom w-embed" style={{ color: "white" }}>
                             <svg
@@ -670,11 +689,9 @@ export default function ProductDetailClient({ data, slug }: ProductDetailClientP
                             <div className="robot_grid-item-bottom-line">
                               <div className="robot_grid-item-bottom-line-vertical is-left hide-tablet" />
                             </div>
-                            <div className="robot_grid-item-accordion-content">
-                              <div className="robot_grid-item-image-outer">
-                                <div className="t-paragraph-3-rg hide-desktop">
-                                  {hl.description}
-                                </div>
+                            <div className="robot_grid-item-accordion-content" style={{ position: "relative" }}>
+                              <div className="t-paragraph-3-rg hide-desktop" style={{ paddingTop: "1rem", paddingBottom: "1rem" }}>
+                                {hl.description}
                               </div>
                             </div>
                           </div>
@@ -845,7 +862,7 @@ export default function ProductDetailClient({ data, slug }: ProductDetailClientP
                           )}
 
                           <a
-                            href="#request-datasheet"
+                            href="/contact"
                             className="btn-icon-link is-sticky-left w-inline-block"
                           >
                             <div className="btn-icon-content is-medium is-black">
@@ -1175,7 +1192,7 @@ export default function ProductDetailClient({ data, slug }: ProductDetailClientP
             className="cta-section"
             style={{
               backgroundColor: "#0C0C0C",
-              marginBottom: "8rem",
+              marginBottom: "2rem",
               position: "relative",
               zIndex: 1,
               overflow: "hidden",
@@ -1271,7 +1288,8 @@ export default function ProductDetailClient({ data, slug }: ProductDetailClientP
                           gap: "1rem",
                         }}
                       >
-                        <div
+                        <a
+                          href="mailto:sales@indicationinstruments.com"
                           style={{
                             display: "flex",
                             alignItems: "center",
@@ -1280,6 +1298,7 @@ export default function ProductDetailClient({ data, slug }: ProductDetailClientP
                             border: "1px solid rgba(255,255,255,0.1)",
                             borderRadius: "10px",
                             background: "rgba(255,255,255,0.04)",
+                            textDecoration: "none",
                           }}
                         >
                           <svg
@@ -1319,9 +1338,10 @@ export default function ProductDetailClient({ data, slug }: ProductDetailClientP
                               sales@indicationinstruments.com
                             </p>
                           </div>
-                        </div>
+                        </a>
 
-                        <div
+                        <a
+                          href="tel:+919810607901"
                           style={{
                             display: "flex",
                             alignItems: "center",
@@ -1330,6 +1350,7 @@ export default function ProductDetailClient({ data, slug }: ProductDetailClientP
                             border: "1px solid rgba(255,255,255,0.1)",
                             borderRadius: "10px",
                             background: "rgba(255,255,255,0.04)",
+                            textDecoration: "none",
                           }}
                         >
                           <svg
@@ -1368,7 +1389,7 @@ export default function ProductDetailClient({ data, slug }: ProductDetailClientP
                               +91 9810607901
                             </p>
                           </div>
-                        </div>
+                        </a>
                       </div>
                     </div>
 
@@ -1381,13 +1402,13 @@ export default function ProductDetailClient({ data, slug }: ProductDetailClientP
                           Request the datasheet
                         </h3>
                         <p className="l4a-datasheet__intro">
-                          We’ll send the technical documentation and CAD drawings to your inbox.
+                          We’ll send the product datasheet directly to your inbox.
                         </p>
                       </div>
                       {formSubmitted ? (
                         <div style={{ padding: "2rem", backgroundColor: "rgba(198, 32, 63, 0.1)", borderRadius: "8px", border: "1px solid #C6203F", textAlign: "center" }}>
-                          <h4 style={{ color: "#ffffff", fontWeight: 700, marginBottom: "0.5rem" }}>Thank you!</h4>
-                          <p style={{ color: "rgba(255,255,255,0.8)", fontSize: "14px" }}>
+                          <h4 style={{ color: "#C6203F", fontWeight: 700, marginBottom: "0.5rem" }}>Thank you!</h4>
+                          <p style={{ color: "#333333", fontSize: "14px" }}>
                             Your request for {data.title} datasheet has been received. Our team will contact you shortly.
                           </p>
                         </div>
