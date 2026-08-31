@@ -1,5 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
+import BackgroundRippleEffect from "@/components/ui/background-ripple-effect";
 
 export const metadata: Metadata = {
   title: "Company Profile | Indication Instruments",
@@ -131,12 +132,29 @@ export default function CompanyProfilePage() {
             paddingTop: "6rem",
             paddingBottom: "4rem",
             borderBottom: "1px solid rgba(0, 0, 0, 0.08)",
-            backgroundColor: "#ffffff"
+            backgroundColor: "#ffffff",
+            overflow: "hidden",
           }}
         >
+          <BackgroundRippleEffect />
+          <div
+            style={{
+              position: "absolute",
+              top: "10%",
+              left: "50%",
+              transform: "translate(-50%, -50%)",
+              width: "750px",
+              height: "450px",
+              background:
+                "radial-gradient(ellipse at center, rgba(198, 32, 63, 0.05) 0%, transparent 65%)",
+              pointerEvents: "none",
+              zIndex: 0,
+            }}
+          />
+          <div style={{ position: "relative", zIndex: 10, width: "100%", pointerEvents: "none" }}>
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
+              <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", pointerEvents: "auto" }}>
                 <div className="label is-black" style={{ backgroundColor: '#C6203F', color: '#fff', border: 'none', alignSelf: 'flex-start' }}>
                   <div className="icon-embed-custom w-embed">
                     <svg
@@ -208,6 +226,7 @@ export default function CompanyProfilePage() {
                 </div>
               </div>
             </div>
+          </div>
           </div>
         </section>
 

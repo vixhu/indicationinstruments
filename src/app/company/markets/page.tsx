@@ -258,7 +258,7 @@ export default function MarketsPage() {
         }}
       >
         {/* Interactive Background Ripple Effect */}
-        <BackgroundRippleEffect />
+        <BackgroundRippleEffect rows={30} cols={32} />
 
         {/* Subtle Ambient Radial Glow */}
         <div
@@ -276,7 +276,7 @@ export default function MarketsPage() {
           }}
         />
 
-        <div style={{ position: "relative", zIndex: 10, width: "100%" }}>
+        <div style={{ position: "relative", zIndex: 10, width: "100%", pointerEvents: "none" }}>
           <SectionWrap>
             <div
               style={{
@@ -285,6 +285,7 @@ export default function MarketsPage() {
                 alignItems: "flex-start",
                 gap: "1.5rem",
                 maxWidth: "900px",
+                pointerEvents: "auto",
               }}
             >
               <div

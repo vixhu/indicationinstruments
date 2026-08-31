@@ -1,5 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
+import BackgroundRippleEffect from "@/components/ui/background-ripple-effect";
 
 export const metadata: Metadata = {
   title: "Quality Certificates | Indication Instruments",
@@ -117,7 +118,22 @@ export default function QualityPage() {
           overflow: "hidden",
         }}
       >
-        <div style={{ position: "relative", zIndex: 10, width: "100%" }}>
+        <BackgroundRippleEffect />
+        <div
+          style={{
+            position: "absolute",
+            top: "10%",
+            left: "50%",
+            transform: "translate(-50%, -50%)",
+            width: "750px",
+            height: "450px",
+            background:
+              "radial-gradient(ellipse at center, rgba(198, 32, 63, 0.05) 0%, transparent 65%)",
+            pointerEvents: "none",
+            zIndex: 0,
+          }}
+        />
+        <div style={{ position: "relative", zIndex: 10, width: "100%", pointerEvents: "none" }}>
           <div className="padding-global">
             <div
               className="container-large"
@@ -130,6 +146,7 @@ export default function QualityPage() {
                   alignItems: "flex-start",
                   gap: "1.5rem",
                   maxWidth: "900px",
+                  pointerEvents: "auto",
                 }}
               >
                 {/* Red Label Pill */}

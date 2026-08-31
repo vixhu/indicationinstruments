@@ -22,7 +22,7 @@ export const BackgroundRippleEffect = ({
     <div
       ref={ref}
       className={cn(
-        "absolute inset-0 h-full w-full overflow-hidden pointer-events-auto",
+        "absolute inset-0 z-[1] h-full w-full overflow-hidden pointer-events-auto",
         "[--cell-border-color:rgba(198,32,63,0.12)] [--cell-fill-color:rgba(198,32,63,0.02)] [--cell-shadow-color:rgba(198,32,63,0.1)]"
       )}
     >

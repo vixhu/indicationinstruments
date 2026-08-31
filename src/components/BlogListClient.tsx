@@ -2,6 +2,7 @@
 
 import React, { useState, useMemo } from "react";
 import { BlogItem, BlogCategory, resolveMediaUrl } from "@/lib/blogs";
+import BackgroundRippleEffect from "@/components/ui/background-ripple-effect";
 
 interface Props {
   initialBlogs: BlogItem[];
@@ -54,14 +55,32 @@ export default function BlogListClient({ initialBlogs, categories }: Props) {
       <section
         className="blogs-hero-section"
         style={{
+          position: "relative",
           padding: "8rem 0 4rem 0",
           borderBottom: "1px solid rgba(0, 0, 0, 0.08)",
-          backgroundColor: "#fbfcfd",
+          backgroundColor: "#ffffff",
+          overflow: "hidden",
         }}
       >
+        <BackgroundRippleEffect />
+        <div
+          style={{
+            position: "absolute",
+            top: "10%",
+            left: "50%",
+            transform: "translate(-50%, -50%)",
+            width: "750px",
+            height: "450px",
+            background:
+              "radial-gradient(ellipse at center, rgba(198, 32, 63, 0.05) 0%, transparent 65%)",
+            pointerEvents: "none",
+            zIndex: 0,
+          }}
+        />
+        <div style={{ position: "relative", zIndex: 10, width: "100%", pointerEvents: "none" }}>
         <div className="padding-global">
           <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-            <div style={{ maxWidth: "800px" }}>
+            <div style={{ maxWidth: "800px", pointerEvents: "auto" }}>
               <div
                 className="label is-black"
                 style={{
@@ -116,6 +135,7 @@ export default function BlogListClient({ initialBlogs, categories }: Props) {
               </p>
             </div>
           </div>
+        </div>
         </div>
       </section>
 
