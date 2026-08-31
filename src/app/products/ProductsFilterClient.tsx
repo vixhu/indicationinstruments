@@ -5,6 +5,7 @@ import { ApiProductCategory, ApiProduct, getFlatFamilies, getAllProductsFromNode
 
 interface ProductsFilterClientProps {
   categories: ApiProductCategory[];
+  hideCategoryHeading?: boolean;
 }
 
 function isUpcoming(product: ApiProduct, upcoming?: ApiProduct[]) {
@@ -101,7 +102,7 @@ function MobileAccordion({
           display: 'flex', 
           alignItems: 'center', 
           justifyContent: 'space-between',
-          borderBottom: (isMainHeading && !isLast) ? '1px solid rgba(0,0,0,0.08)' : 'none', 
+          borderBottom: isMainHeading ? '1px solid rgba(0,0,0,0.08)' : 'none', 
           paddingBottom: isMainHeading ? '1rem' : '0',
           cursor: isMobile ? 'pointer' : 'default'
         }}
@@ -130,9 +131,33 @@ function MobileAccordion({
   );
 }
 
-export default function ProductsFilterClient({ categories }: ProductsFilterClientProps) {
+export default function ProductsFilterClient({ categories, hideCategoryHeading = false }: ProductsFilterClientProps) {
   return (
     <>
+      <style dangerouslySetInnerHTML={{ __html: `
+        .products-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+          gap: 2rem;
+        }
+        .product-card {
+          background: #ffffff;
+          border: 1px solid rgba(0,0,0,0.08);
+          border-radius: 12px;
+          transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+          display: flex;
+          flex-direction: column;
+          text-decoration: none;
+          color: inherit;
+          position: relative;
+          overflow: hidden;
+        }
+        .product-card:hover {
+          transform: translateY(-4px);
+          box-shadow: 0 12px 24px rgba(0,0,0,0.06);
+          border-color: rgba(198,32,63,0.3);
+        }
+      `}} />
       <main className="main-wrapper max-width-full">
         {[...categories].sort((a, b) => a.name.localeCompare(b.name)).map((category: ApiProductCategory, categoryIndex: number) => {
           const families = getFlatFamilies(category)
@@ -160,46 +185,86 @@ export default function ProductsFilterClient({ categories }: ProductsFilterClien
               key={category.id}
               className="padding-global"
               style={{
-                paddingTop: "1.75rem",
-                paddingBottom: "1.75rem"
+                paddingTop: hideCategoryHeading ? "4rem" : "1.75rem",
+                paddingBottom: "4rem"
               }}
             >
               <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
-                <MobileAccordion id={category.slug} title={category.name} count={total} isMainHeading={true} isLast={categoryIndex === categories.length - 1}>
-                  {ungrouped.length > 0 && (
-                    <div style={{ marginTop: 0, marginBottom: "2rem" }}>
-                      <div className="products-grid">
-                        {ungrouped.map((product, index) => (
-                          <ProductTile
-                            key={product.product_id || product.slug}
-                            product={product}
-                            index={index}
-                            upcoming={isUpcoming(product, category.upcoming)}
-                            familyName={category.name}
-                          />
-                        ))}
-                      </div>
-                    </div>
-                  )}
-
-                  {families.map((family) => (
-                    <MobileAccordion key={family.slug} id={family.slug} title={family.name}>
-                      <div style={{ marginTop: 0, marginBottom: 0 }}>
+                {hideCategoryHeading ? (
+                  <>
+                    {ungrouped.length > 0 && (
+                      <div style={{ marginTop: "2rem", marginBottom: "2rem" }}>
                         <div className="products-grid">
-                          {[...family.models].sort((a, b) => a.product_name.localeCompare(b.product_name)).map((product, index) => (
-                          <ProductTile
-                            key={product.product_id || product.slug}
-                            product={product}
-                            index={index}
-                            upcoming={false}
-                            familyName={family.name}
-                          />
-                        ))}
+                          {ungrouped.map((product, index) => (
+                            <ProductTile
+                              key={product.product_id || product.slug}
+                              product={product}
+                              index={index}
+                              upcoming={isUpcoming(product, category.upcoming)}
+                              familyName={category.name}
+                            />
+                          ))}
                         </div>
                       </div>
-                    </MobileAccordion>
-                  ))}
-                </MobileAccordion>
+                    )}
+
+                    {families.map((family, familyIndex) => (
+                      <div key={family.slug} style={{ marginTop: familyIndex === 0 && ungrouped.length === 0 ? "0" : "3.5rem" }}>
+                        <MobileAccordion id={family.slug} title={family.name} isMainHeading={true} isLast={familyIndex === families.length - 1}>
+                          <div style={{ marginTop: 0, marginBottom: 0 }}>
+                            <div className="products-grid">
+                              {[...family.models].sort((a, b) => a.product_name.localeCompare(b.product_name)).map((product, index) => (
+                              <ProductTile
+                                key={product.product_id || product.slug}
+                                product={product}
+                                index={index}
+                                upcoming={false}
+                                familyName={family.name}
+                              />
+                            ))}
+                            </div>
+                          </div>
+                        </MobileAccordion>
+                      </div>
+                    ))}
+                  </>
+                ) : (
+                  <MobileAccordion id={category.slug} title={category.name} count={total} isMainHeading={true} isLast={categoryIndex === categories.length - 1}>
+                    {ungrouped.length > 0 && (
+                      <div style={{ marginTop: 0, marginBottom: "2rem" }}>
+                        <div className="products-grid">
+                          {ungrouped.map((product, index) => (
+                            <ProductTile
+                              key={product.product_id || product.slug}
+                              product={product}
+                              index={index}
+                              upcoming={isUpcoming(product, category.upcoming)}
+                              familyName={category.name}
+                            />
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {families.map((family) => (
+                      <MobileAccordion key={family.slug} id={family.slug} title={family.name}>
+                        <div style={{ marginTop: 0, marginBottom: 0 }}>
+                          <div className="products-grid">
+                            {[...family.models].sort((a, b) => a.product_name.localeCompare(b.product_name)).map((product, index) => (
+                            <ProductTile
+                              key={product.product_id || product.slug}
+                              product={product}
+                              index={index}
+                              upcoming={false}
+                              familyName={family.name}
+                            />
+                          ))}
+                          </div>
+                        </div>
+                      </MobileAccordion>
+                    ))}
+                  </MobileAccordion>
+                )}
               </div>
             </section>
           );
