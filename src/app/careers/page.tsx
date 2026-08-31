@@ -53,19 +53,19 @@ export default function CareersPage() {
           }}
         >
           {/* Background Video */}
-          <video 
-            src="/assets/indication/indication%20video.mp4" 
+          <video
+            src="/assets/indication/indication%20video.mp4"
             autoPlay
             muted
             loop
             playsInline
-            style={{ 
-              position: "absolute", 
-              top: 0, 
-              left: 0, 
-              width: "100%", 
-              height: "100%", 
-              objectFit: "cover", 
+            style={{
+              position: "absolute",
+              top: 0,
+              left: 0,
+              width: "100%",
+              height: "100%",
+              objectFit: "cover",
               zIndex: 0,
               opacity: 0.6
             }}
@@ -96,18 +96,15 @@ export default function CareersPage() {
 
                 <h1
                   data-reveal="true"
+                  className="t-heading-1-md"
                   style={{
-                    fontSize: "clamp(2.5rem, 6vw, 4.5rem)",
-                    fontWeight: 800,
-                    lineHeight: 1.1,
-                    letterSpacing: "-0.02em",
                     color: "#ffffff",
                     margin: 0,
                     textShadow: "0 4px 16px rgba(0,0,0,0.4)"
                   }}
                 >
-                  Shape the Future of <br />
-                  <span style={{ color: "#ff4d6d" }}>Lab Automation.</span>
+                  Shaping the Future of <br />
+                  <span className="text-brand-red whitespace-nowrap">Vehicle Instrumentation.</span>
                 </h1>
 
                 <p
@@ -146,7 +143,7 @@ export default function CareersPage() {
           <div className="padding-global">
             <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(350px, 1fr))", gap: "4rem", alignItems: "center" }}>
-                
+
                 {/* Left Content */}
                 <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
                   <div style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
@@ -158,7 +155,7 @@ export default function CareersPage() {
                     </div>
                   </div>
                   <h2 data-reveal="true" style={{ fontSize: "2.25rem", fontWeight: 700, lineHeight: 1.2, color: "#111111", margin: 0 }}>
-                    Driven by Innovation,<br/> Rooted in Family Values.
+                    Driven by Innovation,<br /> Rooted in Family Values.
                   </h2>
                   <p data-reveal="true" style={{ color: "rgba(17, 17, 17, 0.75)", fontSize: "1.1rem", lineHeight: 1.7, margin: 0 }}>
                     As a 100% debt-free company with over 48 years of history, we provide unparalleled stability. Our culture emphasizes ethical practices, diversity, and continuous learning, ensuring everyone has the opportunity to thrive and lead.
@@ -264,7 +261,7 @@ export default function CareersPage() {
                     <h3 style={{ fontSize: "1.3rem", fontWeight: 700, marginBottom: "1.5rem", lineHeight: 1.3 }}>
                       {job.title}
                     </h3>
-                    
+
                     <div style={{ marginTop: "auto" }}>
                       <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "0.5rem", fontSize: "0.9rem", color: "rgba(17, 17, 17, 0.7)" }}>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
@@ -274,7 +271,7 @@ export default function CareersPage() {
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
                         {job.type}
                       </div>
-                      
+
                       <a href={`/careers/${job.slug}`} style={{
                         display: "block",
                         textAlign: "center",

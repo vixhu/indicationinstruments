@@ -102,12 +102,10 @@ export default function BlogListClient({ initialBlogs, categories }: Props) {
               </div>
 
               <h1
+                className="t-heading-1-md"
                 style={{
-                  fontSize: "clamp(2.5rem, 6vw, 4.5rem)",
-                  fontWeight: 800,
-                  lineHeight: 1.1,
-                  letterSpacing: "-0.02em",
                   marginBottom: "1.5rem",
+                  margin: 0,
                 }}
               >
                 Latest <span style={{ color: "#C6203F" }}>Blogs</span>

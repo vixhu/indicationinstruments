@@ -134,15 +134,8 @@ export default function JobDetailsPage({ params }: { params: Promise<{ slug: str
 
                 <h1
                   data-reveal="true"
-                  className="careers-hero-title"
-                  style={{
-                    fontSize: "clamp(2.5rem, 5vw, 4rem)",
-                    fontWeight: 800,
-                    lineHeight: 1.15,
-                    letterSpacing: "-0.02em",
-                    color: "#111111",
-                    margin: 0,
-                  }}
+                  className="careers-hero-title t-heading-1-md"
+                  style={{ margin: 0 }}
                 >
                   {job.title}
                 </h1>

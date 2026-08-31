@@ -248,17 +248,7 @@ export default function TermsPage() {
                   <div className="t-label-1-rg text-weight-semibold">LEGAL</div>
                 </div>
 
-                <h1
-                  data-reveal="true"
-                  style={{
-                    fontSize: "clamp(2.5rem, 5vw, 4rem)",
-                    fontWeight: 800,
-                    lineHeight: 1.1,
-                    letterSpacing: "-0.02em",
-                    color: "#111111",
-                    margin: 0,
-                  }}
-                >
+                <h1 className="t-heading-1-md" style={{ margin: 0 }}>
                   Terms and <span style={{ color: "#C6203F" }}>Conditions</span>
                 </h1>
 

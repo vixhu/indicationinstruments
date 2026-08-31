@@ -82,18 +82,11 @@ export default function CataloguesPage() {
 
                 <h1
                   data-reveal="true"
-                  className="catalogues-hero-title"
-                  style={{
-                    fontSize: "clamp(2.5rem, 5vw, 4rem)",
-                    fontWeight: 800,
-                    lineHeight: 1.15,
-                    letterSpacing: "-0.02em",
-                    color: "#111111",
-                    margin: 0,
-                  }}
+                  className="catalogues-hero-title t-heading-1-md"
+                  style={{ margin: 0 }}
                 >
                   Browse and request our <br className="catalogues-hero-br" />
-                  <span style={{ color: "#C6203F" }}>latest product catalogues.</span>
+                  <span style={{ color: "#C6203F", whiteSpace: "nowrap" }}>latest product catalogues.</span>
                 </h1>
 
                 <p

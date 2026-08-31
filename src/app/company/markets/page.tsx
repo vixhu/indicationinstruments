@@ -315,19 +315,9 @@ export default function MarketsPage() {
                 </div>
               </div>
 
-              <h1
-                data-reveal="true"
-                style={{
-                  fontSize: "clamp(2.5rem, 5vw, 4rem)",
-                  fontWeight: 800,
-                  lineHeight: 1.15,
-                  letterSpacing: "-0.02em",
-                  color: "#111111",
-                  margin: 0,
-                }}
-              >
-                Built for the industries that <br />
-                <span style={{ color: "#C6203F" }}>keep the world moving.</span>
+              <h1 className="t-heading-1-md" style={{ margin: 0 }}>
+                Built for the industries <br />
+                that <span style={{ color: "#C6203F" }}>keep the world moving.</span>
               </h1>
 
               <p

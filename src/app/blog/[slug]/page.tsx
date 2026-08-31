@@ -293,13 +293,10 @@ export default async function BlogDetailPage({ params }: Props) {
                           </div>
                         </div>
                         <h1
+                          className="t-heading-1-md"
                           style={{
-                            fontSize: "clamp(2.2rem, 4.5vw, 3.6rem)",
-                            fontWeight: 800,
-                            lineHeight: 1.15,
                             marginTop: "1rem",
                             marginBottom: "1.25rem",
-                            letterSpacing: "-0.02em",
                           }}
                         >
                           {blog.title}
