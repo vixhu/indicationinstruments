@@ -161,9 +161,9 @@ export default function QualityPage() {
                   </div>
                 </div>
 
-                <h1 className="t-heading-1-md" style={{ margin: 0 }}>
+                <h1 data-reveal="true" className="t-heading-1-md" style={{ margin: 0 }}>
                   Quality Certificates <br />
-                  <span style={{ color: "#C6203F" }}>&amp; Standards.</span>
+                  <span className="text-brand-red">&amp; Standards.</span>
                 </h1>
 
                 <p

@@ -102,13 +102,14 @@ export default function BlogListClient({ initialBlogs, categories }: Props) {
               </div>
 
               <h1
+                data-reveal="true"
                 className="t-heading-1-md"
                 style={{
                   marginBottom: "1.5rem",
                   margin: 0,
                 }}
               >
-                Latest <span style={{ color: "#C6203F" }}>Blogs</span>
+                Latest <span className="text-brand-red">Blogs</span>
               </h1>
               <p style={{ fontSize: "1.25rem", color: "rgba(17, 17, 17, 0.75)", lineHeight: 1.6 }}>
                 Insights, product updates, and perspectives on the frontier of self-driving laboratories.

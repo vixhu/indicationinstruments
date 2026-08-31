@@ -107,8 +107,8 @@ export default function TechnologyPage() {
                   <div className="t-label-1-rg text-weight-semibold">TECHNOLOGY</div>
                 </div>
 
-                <h1 className="t-heading-1-md" style={{ margin: 0 }}>
-                  Technology Leadership <span style={{ color: "#C6203F" }}>& Innovation At IIL</span>
+                <h1 data-reveal="true" className="t-heading-1-md" style={{ margin: 0 }}>
+                  Technology Leadership <span className="text-brand-red">& Innovation At IIL</span>
                 </h1>
 
                 <p

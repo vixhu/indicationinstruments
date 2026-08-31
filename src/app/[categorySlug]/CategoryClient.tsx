@@ -11,6 +11,9 @@ interface CategoryClientProps {
 
 export default function CategoryClient({ data, categorySlug }: CategoryClientProps) {
   const title = data.name || "Category";
+  const titleParts = title.trim().split(/\s+/);
+  const titleLead = titleParts.slice(0, -1).join(" ");
+  const titleAccent = titleParts[titleParts.length - 1] || title;
 
   return (
     <div style={{ backgroundColor: "#ffffff", color: "#111111", minHeight: "100vh" }}>
@@ -64,8 +67,9 @@ export default function CategoryClient({ data, categorySlug }: CategoryClientPro
                 </div>
               </div>
 
-              <h1 className="t-heading-1-md" style={{ margin: 0 }}>
-                {title}
+              <h1 data-reveal="true" className="t-heading-1-md" style={{ margin: 0 }}>
+                {titleLead ? `${titleLead} ` : ""}
+                <span className="text-brand-red">{titleAccent}</span>
               </h1>
               <p className="t-paragraph-1-rg" style={{ margin: 0, color: "rgba(17, 17, 17, 0.68)" }}>
                 Explore our comprehensive range of high-performance {title.toLowerCase()} engineered for demanding commercial, off-highway, and automotive applications.

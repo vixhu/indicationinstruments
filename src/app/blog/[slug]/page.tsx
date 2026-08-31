@@ -293,6 +293,7 @@ export default async function BlogDetailPage({ params }: Props) {
                           </div>
                         </div>
                         <h1
+                          data-reveal="true"
                           className="t-heading-1-md"
                           style={{
                             marginTop: "1rem",

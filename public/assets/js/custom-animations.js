@@ -308,6 +308,11 @@ setTimeout(() => {
         },
       });
 
+      const isHeroHeading = element.tagName === "H1";
+      const accentChars = isHeroHeading
+        ? textSplit.chars.filter((char) => char.closest(".text-brand-red"))
+        : [];
+
       colorTl.fromTo(
         textSplit.chars,
         {
@@ -329,6 +334,11 @@ setTimeout(() => {
             },
           ],
           stagger: { each: 0.01 },
+          onComplete: () => {
+            if (isHeroHeading && accentChars.length) {
+              gsap.set(accentChars, { color: animateColor });
+            }
+          },
         }
       );
     });

@@ -65,7 +65,7 @@ export default function Page() {
             </div>
             <div className="home-hero_component has-inset">
               <div className="home-hero_top padding-global padding-section-large">
-                <div className="home-hero_row">
+                <div className="home-hero_row" style={{ marginTop: "10vh" }}>
                   <div className="home-hero_heading">
                     <div className="hero-heading-wrapper">
                       <h1
@@ -73,7 +73,7 @@ export default function Page() {
                         data-reveal="true"
                         className="t-heading-1-md"
                       >
-                        Engineering the Intelligence Behind Every Journey.
+                        Engineering the Intelligence Behind <span className="whitespace-nowrap">Every Journey.</span>
                       </h1>
                     </div>
                     <div

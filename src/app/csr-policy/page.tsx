@@ -160,8 +160,8 @@ export default function CsrPolicyPage() {
                   <div className="t-label-1-rg text-weight-semibold">LEGAL</div>
                 </div>
 
-                <h1 className="t-heading-1-md" style={{ margin: 0 }}>
-                  CSR <span style={{ color: "#C6203F" }}>Policy</span>
+                <h1 data-reveal="true" className="t-heading-1-md" style={{ margin: 0 }}>
+                  CSR <span className="text-brand-red">Policy</span>
                 </h1>
 
                 <div

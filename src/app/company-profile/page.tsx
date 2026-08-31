@@ -155,9 +155,9 @@ export default function CompanyProfilePage() {
                   <div className="t-label-1-rg text-weight-semibold">COMPANY PROFILE</div>
                 </div>
 
-                <h1 className="t-heading-1-md" style={{ margin: 0 }}>
+                <h1 data-reveal="true" className="t-heading-1-md" style={{ margin: 0 }}>
                   Engineering Precision for <br />
-                  <span style={{ color: "#C6203F" }}>Clarity and Trust.</span>
+                  <span className="text-brand-red">Clarity and Trust.</span>
                 </h1>
 
                 <p

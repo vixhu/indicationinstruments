@@ -114,8 +114,8 @@ export default async function ProductsPage() {
                 </div>
               </div>
 
-              <h1 className="t-heading-1-md" style={{ margin: 0 }}>
-                All products
+              <h1 data-reveal="true" className="t-heading-1-md" style={{ margin: 0 }}>
+                All <span className="text-brand-red">products</span>
               </h1>
               <p className="t-paragraph-1-rg" style={{ margin: 0, color: "rgba(17, 17, 17, 0.68)" }}>
                 Clusters, displays, gauges, sensors, and switches. Jump to a category or open a model for specifications and datasheets.

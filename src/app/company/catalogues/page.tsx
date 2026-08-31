@@ -86,7 +86,7 @@ export default function CataloguesPage() {
                   style={{ margin: 0 }}
                 >
                   Browse and request our <br className="catalogues-hero-br" />
-                  <span style={{ color: "#C6203F", whiteSpace: "nowrap" }}>latest product catalogues.</span>
+                  <span className="text-brand-red whitespace-nowrap">latest product catalogues.</span>
                 </h1>
 
                 <p

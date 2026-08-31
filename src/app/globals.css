@@ -1881,7 +1881,8 @@ body {
   clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
-.text-brand-red {
+.text-brand-red,
+.text-brand-red * {
   color: #C6203F !important;
 }
 .whitespace-nowrap {

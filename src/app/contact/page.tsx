@@ -110,8 +110,8 @@ export default function ContactPage() {
                   <div className="t-label-1-rg text-weight-semibold" style={{ fontSize: '0.85rem', letterSpacing: '1px' }}>CONTACT US</div>
                 </div>
 
-                <h1 className="t-heading-1-md" style={{ margin: 0 }}>
-                  Let's start a <span style={{ color: "#C6203F" }}>Conversation.</span>
+                <h1 data-reveal="true" className="t-heading-1-md" style={{ margin: 0 }}>
+                  Let's start a <span className="text-brand-red">Conversation.</span>
                 </h1>
 
                 <p

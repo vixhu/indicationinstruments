@@ -151,9 +151,9 @@ export default function AnnualReturnsPage() {
                   </div>
                 </div>
 
-                <h1 className="t-heading-1-md" style={{ margin: 0 }}>
+                <h1 data-reveal="true" className="t-heading-1-md" style={{ margin: 0 }}>
                   Annual Returns for <br />
-                  <span style={{ color: "#C6203F", whiteSpace: "nowrap" }}>Transparency & Compliance.</span>
+                  <span className="text-brand-red whitespace-nowrap">Transparency & Compliance.</span>
                 </h1>
 
                 <p
