@@ -244,7 +244,7 @@ export default function MarketsPage() {
           }
         }
       `}</style>
-      
+
       {/* 1. Hero Section on White Background */}
       <section
         className="markets-hero-section"
@@ -682,7 +682,6 @@ export default function MarketsPage() {
                       fontSize: "0.85rem",
                       fontWeight: 700,
                       letterSpacing: "0.08em",
-                      textTransform: "uppercase",
                       color: "#C6203F",
                       position: "relative",
                       zIndex: 1,
