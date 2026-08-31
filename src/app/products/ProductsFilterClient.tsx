@@ -107,7 +107,7 @@ function MobileAccordion({
         }}
       >
         {isMainHeading ? (
-          <h2 className="t-heading-3-md" style={{ margin: 0, textAlign: 'left' }}>
+          <h2 className="t-heading-3-md" style={{ margin: 0, textAlign: 'left', fontSize: '2.25rem', fontWeight: 600, color: '#111111' }}>
             {title} {count !== undefined && <span style={{ color: "rgba(0,0,0,0.4)", fontWeight: 400 }}>({count})</span>}
           </h2>
         ) : (
@@ -164,7 +164,7 @@ export default function ProductsFilterClient({ categories }: ProductsFilterClien
                 paddingBottom: "1.75rem"
               }}
             >
-              <div className="container-large">
+              <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
                 <MobileAccordion id={category.slug} title={category.name} count={total} isMainHeading={true} isLast={categoryIndex === categories.length - 1}>
                   {ungrouped.length > 0 && (
                     <div style={{ marginTop: 0, marginBottom: "2rem" }}>

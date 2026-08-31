@@ -40,7 +40,7 @@ export default async function ProductsPage() {
             }
             .products-grid {
               display: grid;
-              grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+              grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
               gap: 2rem;
             }
             .product-card {
@@ -81,7 +81,7 @@ export default async function ProductsPage() {
         }}
       >
         <div className="padding-global">
-          <div className="container-large">
+          <div className="container-large" style={{ maxWidth: "1200px", margin: "0 auto" }}>
             <div
               style={{
                 display: "flex",
