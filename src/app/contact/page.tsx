@@ -14,14 +14,18 @@ export default function ContactPage() {
         __html: `
         .contact-form-input {
           width: 100%;
-          padding: 14px 18px;
-          border-radius: 10px;
-          border: 1px solid rgba(0,0,0,0.08);
-          font-size: 0.95rem;
+          padding: 12px 16px;
+          border-radius: 8px;
+          border: 1px solid rgba(0,0,0,0.12);
+          font-size: 0.9rem;
           outline: none;
           transition: all 0.3s ease;
           background-color: #fcfcfc;
           font-family: inherit;
+          color: #111111;
+        }
+        .contact-form-input::placeholder {
+          color: #888888;
         }
         .contact-form-input:hover {
           border-color: rgba(0,0,0,0.15);
@@ -32,15 +36,15 @@ export default function ContactPage() {
           box-shadow: 0 0 0 4px rgba(198, 32, 63, 0.1);
         }
         .contact-form-submit {
-          margin-top: 1.5rem;
-          padding: 16px 32px;
+          margin-top: 1rem;
+          padding: 14px 24px;
           background-color: #C6203F;
           color: #ffffff;
           font-weight: 600;
           letter-spacing: 0.5px;
-          font-size: 1.05rem;
+          font-size: 1rem;
           border: none;
-          border-radius: 10px;
+          border-radius: 8px;
           cursor: pointer;
           transition: all 0.3s ease;
           width: 100%;
@@ -194,36 +198,36 @@ export default function ContactPage() {
                 </div>
 
                 {/* Right Side: Contact Form */}
-                <div style={{ display: "flex", flexDirection: "column", gap: "2rem" }}>
+                <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
                   <div>
-                    <h2 data-reveal="true" style={{ fontSize: "2rem", fontWeight: 700, marginBottom: "0.5rem", color: "#111111" }}>
+                    <h2 data-reveal="true" style={{ fontSize: "1.75rem", fontWeight: 700, marginBottom: "0.25rem", color: "#111111" }}>
                       Send a Message
                     </h2>
-                    <p data-reveal="true" style={{ color: "rgba(17, 17, 17, 0.7)", fontSize: "1.05rem", lineHeight: 1.6, margin: 0 }}>
+                    <p data-reveal="true" style={{ color: "rgba(17, 17, 17, 0.7)", fontSize: "1rem", lineHeight: 1.5, margin: 0 }}>
                       Fill out the form below and the relevant department will get back to you shortly.
                     </p>
                   </div>
 
-                  <form data-reveal="true" style={{ display: 'flex', flexDirection: 'column', gap: '1.75rem', backgroundColor: '#ffffff', padding: '3rem', borderRadius: '20px', border: '1px solid rgba(0,0,0,0.05)', boxShadow: '0 20px 40px rgba(0,0,0,0.06)' }}>
+                  <form data-reveal="true" style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', backgroundColor: '#ffffff', padding: '2rem', borderRadius: '16px', border: '1px solid rgba(0,0,0,0.05)', boxShadow: '0 10px 30px rgba(0,0,0,0.04)' }}>
 
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                      <label style={{ fontSize: '0.75rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Full Name *</label>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
+                      <label style={{ fontSize: '0.7rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Full Name *</label>
                       <input type="text" required placeholder="Akash" className="contact-form-input" />
                     </div>
 
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1.5rem' }}>
-                      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                        <label style={{ fontSize: '0.75rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Email *</label>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem' }}>
+                      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
+                        <label style={{ fontSize: '0.7rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Email *</label>
                         <input type="email" required placeholder="akash@example.com" className="contact-form-input" />
                       </div>
-                      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                        <label style={{ fontSize: '0.75rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Phone</label>
+                      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
+                        <label style={{ fontSize: '0.7rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Phone</label>
                         <input type="tel" placeholder="+91 9876543210" className="contact-form-input" />
                       </div>
                     </div>
 
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                      <label style={{ fontSize: '0.75rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Inquiry Type *</label>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
+                      <label style={{ fontSize: '0.7rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Inquiry Type *</label>
                       <CustomSelect
                         name="inquiry_type"
                         required={true}
@@ -232,9 +236,9 @@ export default function ContactPage() {
                       />
                     </div>
 
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                      <label style={{ fontSize: '0.75rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Message *</label>
-                      <textarea required rows={5} placeholder="Tell us about your project or inquiry..." className="contact-form-input" style={{ resize: 'vertical' }}></textarea>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
+                      <label style={{ fontSize: '0.7rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Message *</label>
+                      <textarea required rows={4} placeholder="Tell us about your project or inquiry..." className="contact-form-input" style={{ resize: 'vertical' }}></textarea>
                     </div>
 
                     <button type="submit" className="contact-form-submit">

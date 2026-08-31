@@ -38,9 +38,9 @@ export default function CustomSelect({ options, placeholder = "Select an option"
           justifyContent: "space-between",
           alignItems: "center",
           backgroundColor: isOpen ? "#fff" : "#fafafa",
-          borderColor: isOpen ? "#004d40" : "rgba(0,0,0,0.1)",
-          boxShadow: isOpen ? "0 0 0 4px rgba(0, 77, 64, 0.1)" : "none",
-          color: selected ? "#333" : "#888" // Dimmer text if no option is selected
+          borderColor: isOpen ? "#C6203F" : "rgba(0,0,0,0.12)",
+          boxShadow: isOpen ? "0 0 0 4px rgba(198, 32, 63, 0.1)" : "none",
+          color: selected ? "#111111" : "#888888" // Dimmer text if no option is selected
         }}
       >
         <span style={{ whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
@@ -89,10 +89,10 @@ export default function CustomSelect({ options, placeholder = "Select an option"
               style={{
                 padding: "1rem 1.25rem",
                 cursor: "pointer",
-                color: "#333",
+                color: "#111111",
                 fontSize: "1rem",
                 transition: "background-color 0.15s ease",
-                backgroundColor: selected === option ? "#f0f5f4" : "transparent"
+                backgroundColor: selected === option ? "rgba(198, 32, 63, 0.05)" : "transparent"
               }}
               onMouseEnter={(e) => {
                 if (selected !== option) e.currentTarget.style.backgroundColor = "#f9f9f9";
