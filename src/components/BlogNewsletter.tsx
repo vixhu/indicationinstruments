@@ -8,27 +8,21 @@ const HUBSPOT_FORM = "21125c05-8824-4bb9-9eb5-4d023c22269e";
 export default function BlogNewsletter({ title, slug }: { title?: string; slug?: string }) {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+  const [errorMessage, setErrorMessage] = useState("");
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!email.trim()) return;
 
     setStatus("loading");
+    setErrorMessage("");
     try {
-      const pageUri =
-        typeof window !== "undefined"
-          ? window.location.href
-          : `https://www.indicationinstruments.com/blog/${slug || ""}`;
-
       const response = await fetch(
-        `https://api.hsforms.com/submissions/v3/integration/submit/${HUBSPOT_PORTAL}/${HUBSPOT_FORM}`,
+        "https://indication-client-api.vichu.xyz/newsletter/subscribe",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            fields: [{ name: "email", value: email.trim() }],
-            context: { pageUri, pageName: title || "Blog Newsletter" },
-          }),
+          body: JSON.stringify({ email: email.trim() }),
         }
       );
 
@@ -36,9 +30,22 @@ export default function BlogNewsletter({ title, slug }: { title?: string; slug?:
         setStatus("success");
         setEmail("");
       } else {
+        const errorData = await response.json().catch(() => ({}));
+        if (response.status === 422 && errorData.detail) {
+          // Fast API validation error format
+          const msg = Array.isArray(errorData.detail)
+            ? errorData.detail.map((e: any) => e.msg).join(", ")
+            : JSON.stringify(errorData.detail);
+          setErrorMessage(msg);
+        } else if (errorData.detail) {
+          setErrorMessage(typeof errorData.detail === 'string' ? errorData.detail : JSON.stringify(errorData.detail));
+        } else {
+          setErrorMessage("Something went wrong. Please try again.");
+        }
         setStatus("error");
       }
-    } catch {
+    } catch (err) {
+      setErrorMessage("Network error. Please try again later.");
       setStatus("error");
     }
   };
@@ -229,7 +236,7 @@ export default function BlogNewsletter({ title, slug }: { title?: string; slug?:
                 fontFamily: "var(--font-funnel-sans), sans-serif",
               }}
             >
-              Something went wrong. Please try again.
+              {errorMessage || "Something went wrong. Please try again."}
             </div>
           )}
 

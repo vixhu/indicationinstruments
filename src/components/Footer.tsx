@@ -1,6 +1,51 @@
-import React from 'react';
+"use client";
+
+import React, { useState } from 'react';
 
 export default function Footer() {
+  const [email, setEmail] = useState("");
+  const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+  const [errorMessage, setErrorMessage] = useState("");
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!email.trim()) return;
+
+    setStatus("loading");
+    setErrorMessage("");
+    try {
+      const response = await fetch(
+        "https://indication-client-api.vichu.xyz/newsletter/subscribe",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: email.trim() }),
+        }
+      );
+
+      if (response.ok) {
+        setStatus("success");
+        setEmail("");
+      } else {
+        const errorData = await response.json().catch(() => ({}));
+        if (response.status === 422 && errorData.detail) {
+          const msg = Array.isArray(errorData.detail)
+            ? errorData.detail.map((e: any) => e.msg).join(", ")
+            : JSON.stringify(errorData.detail);
+          setErrorMessage(msg);
+        } else if (errorData.detail) {
+          setErrorMessage(typeof errorData.detail === 'string' ? errorData.detail : JSON.stringify(errorData.detail));
+        } else {
+          setErrorMessage("Something went wrong. Please try again.");
+        }
+        setStatus("error");
+      }
+    } catch (err) {
+      setErrorMessage("Network error. Please try again later.");
+      setStatus("error");
+    }
+  };
+
   return (
     <footer data-theme="light" className="footer-section">
       <style dangerouslySetInnerHTML={{
@@ -348,40 +393,45 @@ export default function Footer() {
           className="footer-top-newsletter"
         >
           <div className="form-block w-form">
-            <form
-              id="email-form"
-              name="email-form"
-              data-name="Email Form"
-              method="get"
-              className="newsletter-form"
-              data-wf-page-id="690345facff0cc74e96f02ac"
-              data-wf-element-id="0a13feda-581c-2b2b-0a8e-8756bb392404"
-              data-turnstile-sitekey="0x4AAAAAAAQTptj2So4dx43e"
-            >
-              <input
-                className="newsletter-form-input w-input"
-                maxLength={256}
-                name="email"
-                data-name="Email"
-                placeholder="Your email"
-                type="email"
-                id="email"
-                required
-              />
-              <div className="newsletter-form-button-wrapper">
+            {status === "success" ? (
+              <div
+                style={{
+                  padding: "1rem 1.25rem",
+                  backgroundColor: "rgba(34, 197, 94, 0.12)",
+                  border: "1px solid rgba(34, 197, 94, 0.3)",
+                  borderRadius: "6px",
+                  color: "#15803d",
+                  fontWeight: 600,
+                  fontFamily: "var(--font-funnel-sans), sans-serif",
+                  marginBottom: "1rem"
+                }}
+              >
+                ✓ Thank you for subscribing!
+              </div>
+            ) : (
+              <form
+                id="email-form"
+                onSubmit={handleSubmit}
+                className="newsletter-form"
+              >
                 <input
-                  type="submit"
-                  data-wait="Please wait..."
-                  aria-label="Newsletter"
-                  className="newsletter-form-button w-button"
-                  value=""
-                  style={{ color: "transparent" }}
+                  className="newsletter-form-input w-input"
+                  maxLength={256}
+                  name="email"
+                  placeholder="Your email"
+                  type="email"
+                  id="email"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  required
                 />
-                <button
-                  data-w-id="7aebad65-dc75-a2d7-24ef-6c2875ff7861"
-                  aria-label="Newsletter"
-                  className="button-block-13 newsletter-button"
-                >
+                <div className="newsletter-form-button-wrapper">
+                  <button
+                    type="submit"
+                    disabled={status === "loading"}
+                    aria-label="Newsletter"
+                    className="button-block-13 newsletter-button"
+                  >
                   <div className="button-icon-wrap-13">
                     <div className="button-text-13-icon w-embed">
                       <svg
@@ -415,19 +465,25 @@ export default function Footer() {
                 </button>
               </div>
             </form>
-            <p className="t-paragraph-5-rg opacity-40">
+            )}
+            
+            {status === "error" && (
+              <div
+                style={{
+                  marginTop: "0.5rem",
+                  color: "#dc2626",
+                  fontSize: "0.85rem",
+                  fontFamily: "var(--font-funnel-sans), sans-serif",
+                }}
+              >
+                {errorMessage || "Something went wrong. Please try again."}
+              </div>
+            )}
+            
+            <p className="t-paragraph-5-rg opacity-40" style={{ marginTop: '0.5rem' }}>
               By providing this information, you agree to be kept informed
               about Indication Instruments products and services.
             </p>
-            <div className="w-embed w-script" />
-            <div className="success-message w-form-done">
-              <div>Thank you! Your submission has been received!</div>
-            </div>
-            <div className="error-text hide w-form-fail">
-              <div>
-                Oops! Something went wrong while submitting the form.
-              </div>
-            </div>
           </div>
           <div className="t-paragraph-2-rg">
             Get the latest research insights, product updates, and expert application tips delivered straight to your inbox.
