@@ -55,7 +55,7 @@ export default async function JobDetailsPage({ params }: Props) {
           }
           .sticky-form {
             position: sticky;
-            top: 2rem;
+            top: 6.5rem;
             margin-top: 0;
           }
         }
