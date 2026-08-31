@@ -15,7 +15,7 @@ export default function Footer() {
     setErrorMessage("");
     try {
       const response = await fetch(
-        "https://indication-client-api.vichu.xyz/newsletter/subscribe",
+        "/api/newsletter/subscribe",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
