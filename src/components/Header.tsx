@@ -175,9 +175,13 @@ export default function Header() {
     return productsTree.find((c) => c.slug === activeCategorySlug) || productsTree[0] || DEFAULT_PRODUCTS_TREE[0];
   }, [productsTree, activeCategorySlug]);
 
+  const sortedProductsTree = useMemo(() => {
+    return [...productsTree].sort((a, b) => a.name.localeCompare(b.name));
+  }, [productsTree]);
+
   const families = useMemo(() => {
     if (!activeCategory) return [];
-    return getFlatFamilies(activeCategory);
+    return getFlatFamilies(activeCategory).sort((a, b) => a.name.localeCompare(b.name));
   }, [activeCategory]);
 
   const activeFamilyObj = useMemo(() => {
@@ -186,10 +190,13 @@ export default function Header() {
   }, [families, activeFamilySlug]);
 
   const displayedModels = useMemo(() => {
+    let models = [];
     if (activeFamilyObj) {
-      return activeFamilyObj.models;
+      models = [...activeFamilyObj.models];
+    } else {
+      models = activeCategory ? getAllProductsFromNode(activeCategory) : [];
     }
-    return activeCategory ? getAllProductsFromNode(activeCategory) : [];
+    return models.sort((a, b) => a.product_name.localeCompare(b.product_name));
   }, [activeCategory, activeFamilyObj]);
 
   const displayedModelsTotal = useMemo(() => {
@@ -421,7 +428,7 @@ export default function Header() {
                             Products
                           </div>
                           <div style={{ display: "flex", flexDirection: "column", gap: "0.35rem" }}>
-                            {productsTree.map((cat) => {
+                            {sortedProductsTree.map((cat) => {
                               const isActive = cat.slug === activeCategory.slug;
                               return (
                                 <a
