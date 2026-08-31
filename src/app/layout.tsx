@@ -29,6 +29,11 @@ export default function RootLayout({
       <head>
         <link href="/assets/css/indication.shared.e4311248f.min.css" rel="stylesheet" type="text/css" />
         <link href="/assets/indication/favicon.webp" rel="shortcut icon" type="image/x-icon" />
+        <link rel="preconnect" href="https://www.smartsuppchat.com" />
+        <link rel="preconnect" href="https://boot.smartsupp.com" />
+        <link rel="preconnect" href="https://widget-assets.smartsuppcdn.com" />
+        <link rel="dns-prefetch" href="https://www.smartsuppchat.com" />
+        <link rel="preload" as="script" href="https://www.smartsuppchat.com/loader.js" />
       </head>
       <body className="min-h-full flex flex-col">
         <Header />
@@ -47,21 +52,20 @@ export default function RootLayout({
         <Script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js" strategy="beforeInteractive" />
         <Script src="https://rm8grw.csb.app/text-animation3.js" />
         <Script src="/assets/js/custom-animations.js" strategy="afterInteractive" />
-        {/* Smartsupp Live Chat script */}
-        <Script id="smartsupp-script" strategy="afterInteractive">
+        <Script id="smartsupp-config" strategy="beforeInteractive">
           {`
-            var _smartsupp = _smartsupp || {};
-            _smartsupp.key = '86cb7a57c6f98b1850e4f40c817d98d2083ffcfd';
-            _smartsupp.offsetX = 16;
-            _smartsupp.offsetY = 16;
-            window.smartsupp||(function(d) {
-              var s,c,o=smartsupp=function(){ o._.push(arguments)};o._=[];
-              s=d.getElementsByTagName('script')[0];c=d.createElement('script');
-              c.type='text/javascript';c.charset='utf-8';c.async=true;
-              c.src='https://www.smartsuppchat.com/loader.js?';s.parentNode.insertBefore(c,s);
-            })(document);
+            window._smartsupp = window._smartsupp || {};
+            window._smartsupp.key = '86cb7a57c6f98b1850e4f40c817d98d2083ffcfd';
+            window._smartsupp.offsetX = 16;
+            window._smartsupp.offsetY = 16;
+            window.smartsupp = window.smartsupp || function () { window.smartsupp._.push(arguments); };
+            window.smartsupp._ = window.smartsupp._ || [];
           `}
         </Script>
+        <Script
+          src="https://www.smartsuppchat.com/loader.js"
+          strategy="beforeInteractive"
+        />
         <noscript>Powered by <a href="https://www.smartsupp.com" target="_blank" rel="noopener noreferrer">Smartsupp</a></noscript>
       </body>
     </html>
