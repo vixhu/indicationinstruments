@@ -1,12 +1,16 @@
 import React from "react";
 import { Metadata } from "next";
+import { fetchCareers, formatEmploymentType } from "@/lib/careers";
 
-export const metadata: Metadata = {
-  title: "Careers | Indication Instruments",
-  description: "Join Indication Instruments to help engineer the future of displays, instrument clusters, and sensors.",
-};
-
-import { jobsData } from "../../data/jobs";
+export async function generateMetadata(): Promise<Metadata> {
+  const { seo } = await fetchCareers();
+  return {
+    title: seo?.meta_title || "Careers | Indication Instruments",
+    description:
+      seo?.meta_description ||
+      "Join Indication Instruments to help engineer the future of displays, instrument clusters, and sensors.",
+  };
+}
 
 const perks = [
   { title: "Health & Wellness", desc: "Comprehensive health coverage for you and your family." },
@@ -15,7 +19,8 @@ const perks = [
   { title: "Global Opportunities", desc: "Chance to work with international teams across US, UK, and ANZ." },
 ];
 
-export default function CareersPage() {
+export default async function CareersPage() {
+  const { data: jobs } = await fetchCareers();
   return (
     <div style={{ backgroundColor: "#ffffff", color: "#111111" }}>
       {/* Dynamic Background Mesh */}
@@ -243,7 +248,12 @@ export default function CareersPage() {
               </div>
 
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))", gap: "2rem" }}>
-                {jobsData.map((job) => (
+                {jobs.length === 0 && (
+                  <p style={{ gridColumn: "1 / -1", textAlign: "center", color: "rgba(17, 17, 17, 0.7)" }}>
+                    There are no open positions right now. Please check back soon.
+                  </p>
+                )}
+                {jobs.map((job) => (
                   <div key={job.id} style={{
                     backgroundColor: "#ffffff",
                     color: "#111111",
@@ -255,8 +265,15 @@ export default function CareersPage() {
                     flexDirection: "column",
                     transition: "transform 0.2s, box-shadow 0.2s"
                   }}>
-                    <div style={{ color: "#C6203F", fontSize: "0.85rem", fontWeight: 600, marginBottom: "0.5rem", textTransform: "uppercase", letterSpacing: "1px" }}>
-                      {job.department}
+                    <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "0.75rem", marginBottom: "0.5rem" }}>
+                      <div style={{ color: "#C6203F", fontSize: "0.85rem", fontWeight: 600, textTransform: "uppercase", letterSpacing: "1px" }}>
+                        {job.department}
+                      </div>
+                      {job.featured && (
+                        <span style={{ fontSize: "0.7rem", fontWeight: 700, letterSpacing: "0.6px", textTransform: "uppercase", color: "#C6203F", backgroundColor: "rgba(198, 32, 63, 0.08)", padding: "0.25rem 0.5rem", borderRadius: "999px" }}>
+                          Featured
+                        </span>
+                      )}
                     </div>
                     <h3 style={{ fontSize: "1.3rem", fontWeight: 700, marginBottom: "1.5rem", lineHeight: 1.3 }}>
                       {job.title}
@@ -269,7 +286,8 @@ export default function CareersPage() {
                       </div>
                       <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1.5rem", fontSize: "0.9rem", color: "rgba(17, 17, 17, 0.7)" }}>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
-                        {job.type}
+                        {formatEmploymentType(job.employment_type)}
+                        {job.experience_min_years ? ` · ${job.experience_min_years}` : ""}
                       </div>
 
                       <a href={`/careers/${job.slug}`} style={{

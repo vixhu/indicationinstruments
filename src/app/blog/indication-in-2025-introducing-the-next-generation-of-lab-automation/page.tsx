@@ -1,4 +1,10 @@
 import React from 'react';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Indication in 2025: Introducing the Next Generation of Lab Automation | Indication Instruments",
+  description: "What we built, what we learned, and how we’re designing lab automation for biology."
+};
 
 export default function Page() {
   return (
