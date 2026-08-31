@@ -513,6 +513,7 @@ export default function Header() {
                             {families.map((fam) => {
                               const isFamActive = activeFamilySlug === fam.slug;
                               const totalSubModels = fam.models.length;
+                              if (totalSubModels === 0) return null;
                               return (
                                 <a
                                   key={fam.slug}
