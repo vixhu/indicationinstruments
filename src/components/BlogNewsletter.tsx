@@ -26,19 +26,21 @@ export default function BlogNewsletter({ title, slug }: { title?: string; slug?:
         }
       );
 
+      const data = await response.json().catch(() => ({}));
+
       if (response.ok) {
         setStatus("success");
         setEmail("");
       } else {
-        const errorData = await response.json().catch(() => ({}));
-        if (response.status === 422 && errorData.detail) {
-          // Fast API validation error format
-          const msg = Array.isArray(errorData.detail)
-            ? errorData.detail.map((e: any) => e.msg).join(", ")
-            : JSON.stringify(errorData.detail);
+        if (response.status === 422 && data.detail) {
+          const msg = Array.isArray(data.detail)
+            ? data.detail.map((e: any) => e.msg).join(", ")
+            : JSON.stringify(data.detail);
           setErrorMessage(msg);
-        } else if (errorData.detail) {
-          setErrorMessage(typeof errorData.detail === 'string' ? errorData.detail : JSON.stringify(errorData.detail));
+        } else if (data.detail) {
+          setErrorMessage(typeof data.detail === 'string' ? data.detail : JSON.stringify(data.detail));
+        } else if (data.message) {
+          setErrorMessage(data.message);
         } else {
           setErrorMessage("Something went wrong. Please try again.");
         }
@@ -208,6 +210,7 @@ export default function BlogNewsletter({ title, slug }: { title?: string; slug?:
               <input
                 type="email"
                 required
+                maxLength={100}
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Your work email"

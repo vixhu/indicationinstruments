@@ -202,17 +202,17 @@ export default function ContactPage() {
 
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
                       <label style={{ fontSize: '0.7rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Full Name *</label>
-                      <input type="text" required placeholder="Akash" className="contact-form-input" />
+                      <input type="text" required maxLength={100} placeholder="Akash" className="contact-form-input" />
                     </div>
 
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem' }}>
                       <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
                         <label style={{ fontSize: '0.7rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Email *</label>
-                        <input type="email" required placeholder="akash@example.com" className="contact-form-input" />
+                        <input type="email" required maxLength={100} placeholder="akash@example.com" className="contact-form-input" />
                       </div>
                       <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
                         <label style={{ fontSize: '0.7rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Phone</label>
-                        <input type="tel" placeholder="+91 9876543210" className="contact-form-input" />
+                        <input type="tel" maxLength={15} placeholder="+91 9876543210" className="contact-form-input" />
                       </div>
                     </div>
 
@@ -228,7 +228,7 @@ export default function ContactPage() {
 
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
                       <label style={{ fontSize: '0.7rem', fontWeight: 700, color: '#555', textTransform: 'uppercase', letterSpacing: '1px' }}>Message *</label>
-                      <textarea required rows={4} placeholder="Tell us about your project or inquiry..." className="contact-form-input" style={{ resize: 'vertical' }}></textarea>
+                      <textarea required maxLength={1000} rows={4} placeholder="Tell us about your project or inquiry..." className="contact-form-input" style={{ resize: 'vertical' }}></textarea>
                     </div>
 
                     <button type="submit" className="contact-form-submit">

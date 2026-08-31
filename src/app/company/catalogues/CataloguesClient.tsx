@@ -326,15 +326,15 @@ export default function CataloguesClient() {
             <form onSubmit={(e) => { e.preventDefault(); alert("Request submitted successfully!"); closeModal(); }} style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
               <div>
                 <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: 600, fontSize: '0.9rem', color: '#333' }}>Name</label>
-                <input required type="text" placeholder="Nihad" style={{ width: '100%', padding: '0.85rem', borderRadius: '8px', border: '1px solid #ddd', fontSize: '1rem' }} />
+                <input required type="text" maxLength={100} placeholder="Nihad" style={{ width: '100%', padding: '0.85rem', borderRadius: '8px', border: '1px solid #ddd', fontSize: '1rem' }} />
               </div>
               <div>
                 <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: 600, fontSize: '0.9rem', color: '#333' }}>Email Address</label>
-                <input required type="email" placeholder="nihad@example.com" style={{ width: '100%', padding: '0.85rem', borderRadius: '8px', border: '1px solid #ddd', fontSize: '1rem' }} />
+                <input required type="email" maxLength={100} placeholder="nihad@example.com" style={{ width: '100%', padding: '0.85rem', borderRadius: '8px', border: '1px solid #ddd', fontSize: '1rem' }} />
               </div>
               <div>
                 <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: 600, fontSize: '0.9rem', color: '#333' }}>Phone Number</label>
-                <input required type="tel" placeholder="9876543210" pattern="[0-9]{10}" maxLength={10} minLength={10} title="Please enter exactly 10 digits" style={{ width: '100%', padding: '0.85rem', borderRadius: '8px', border: '1px solid #ddd', fontSize: '1rem' }} onInput={(e) => { e.currentTarget.value = e.currentTarget.value.replace(/[^0-9]/g, ''); }} />
+                <input required type="tel" placeholder="9876543210" pattern="[0-9]{10,15}" maxLength={15} minLength={10} title="Please enter between 10 and 15 digits" style={{ width: '100%', padding: '0.85rem', borderRadius: '8px', border: '1px solid #ddd', fontSize: '1rem' }} onInput={(e) => { e.currentTarget.value = e.currentTarget.value.replace(/[^0-9]/g, ''); }} />
               </div>
               
               <div style={{ padding: '1rem', backgroundColor: '#f9f9f9', borderRadius: '8px', fontSize: '0.9rem', color: '#555', marginTop: '0.5rem', border: '1px solid #eee' }}>

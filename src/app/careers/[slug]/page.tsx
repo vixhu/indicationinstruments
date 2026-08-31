@@ -273,22 +273,22 @@ export default function JobDetailsPage({ params }: { params: Promise<{ slug: str
                         
                         <div>
                           <label style={{ display: "block", fontSize: "0.7rem", fontWeight: 600, marginBottom: "0.5rem", color: "#9ca3af", textTransform: "uppercase", letterSpacing: "0.5px" }}>YOUR NAME *</label>
-                          <input type="text" required style={{ width: "100%", padding: "0.75rem", borderRadius: "6px", border: "1px solid #e5e7eb", backgroundColor: "#f3f4f6", fontSize: "0.95rem", outline: "none", color: "#374151" }} placeholder="Arun" />
+                          <input type="text" required maxLength={100} style={{ width: "100%", padding: "0.75rem", borderRadius: "6px", border: "1px solid #e5e7eb", backgroundColor: "#f3f4f6", fontSize: "0.95rem", outline: "none", color: "#374151" }} placeholder="Arun" />
                         </div>
                         
                         <div>
                           <label style={{ display: "block", fontSize: "0.7rem", fontWeight: 600, marginBottom: "0.5rem", color: "#9ca3af", textTransform: "uppercase", letterSpacing: "0.5px" }}>YOUR EMAIL *</label>
-                          <input type="email" required style={{ width: "100%", padding: "0.75rem", borderRadius: "6px", border: "1px solid #e5e7eb", backgroundColor: "#f3f4f6", fontSize: "0.95rem", outline: "none", color: "#374151" }} placeholder="arun@example.com" />
+                          <input type="email" required maxLength={100} style={{ width: "100%", padding: "0.75rem", borderRadius: "6px", border: "1px solid #e5e7eb", backgroundColor: "#f3f4f6", fontSize: "0.95rem", outline: "none", color: "#374151" }} placeholder="arun@example.com" />
                         </div>
 
                         <div>
                           <label style={{ display: "block", fontSize: "0.7rem", fontWeight: 600, marginBottom: "0.5rem", color: "#9ca3af", textTransform: "uppercase", letterSpacing: "0.5px" }}>PHONE</label>
-                          <input type="tel" style={{ width: "100%", padding: "0.75rem", borderRadius: "6px", border: "1px solid #e5e7eb", backgroundColor: "#f3f4f6", fontSize: "0.95rem", outline: "none", color: "#374151" }} placeholder="+91 98765 43210" />
+                          <input type="tel" maxLength={15} style={{ width: "100%", padding: "0.75rem", borderRadius: "6px", border: "1px solid #e5e7eb", backgroundColor: "#f3f4f6", fontSize: "0.95rem", outline: "none", color: "#374151" }} placeholder="+91 98765 43210" />
                         </div>
 
                         <div>
                           <label style={{ display: "block", fontSize: "0.7rem", fontWeight: 600, marginBottom: "0.5rem", color: "#9ca3af", textTransform: "uppercase", letterSpacing: "0.5px" }}>LOCATION</label>
-                          <input type="text" style={{ width: "100%", padding: "0.75rem", borderRadius: "6px", border: "1px solid #e5e7eb", backgroundColor: "#f3f4f6", fontSize: "0.95rem", outline: "none", color: "#374151" }} placeholder="Bangalore, Karnataka" />
+                          <input type="text" maxLength={50} style={{ width: "100%", padding: "0.75rem", borderRadius: "6px", border: "1px solid #e5e7eb", backgroundColor: "#f3f4f6", fontSize: "0.95rem", outline: "none", color: "#374151" }} placeholder="Bangalore, Karnataka" />
                         </div>
 
                         <div>
